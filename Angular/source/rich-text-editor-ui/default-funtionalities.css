@@ -1,0 +1,28 @@
+.control-section {
+    margin: 0 auto;
+    padding: 10px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.sample-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.default-section {
+    width: 100%;
+    max-width: 100%;
+    margin: 10px auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+#defaultRTE {
+    width: 100%;
+    display: block;
+}
+

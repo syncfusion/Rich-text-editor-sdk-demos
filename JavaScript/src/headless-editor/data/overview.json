@@ -1,0 +1,1867 @@
+{
+    "type": "document",
+    "id": "5m9rrgzciftmtjtoa4m",
+    "schemaVersion": 1,
+    "attrs": {},
+    "marks": [],
+    "children": [{
+            "type": "heading",
+            "id": "5nykmklbfuxmtjtoa4m",
+            "attrs": {
+                "level": 2
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "8mvkuvnbik5mtjtoa4m",
+                "attrs": {},
+                "text": "Welcome to the Headless Editor Demo!",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "3mzrabdnqiamtjtoa4m",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "text",
+                    "id": "rc8p9vp37fgmtjtoa4m",
+                    "attrs": {},
+                    "text": "Welcome to the ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "ine1nx0m13mtjtoa4m",
+                    "attrs": {},
+                    "text": "Headless editor",
+                    "marks": [{
+                        "type": "bold",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "a5r5n80zweomtjtoa4m",
+                    "attrs": {},
+                    "text": "! This demo highlights all supported block types and inline formatting options. Each section below explains the purpose of the block and shows how it appears in the editor.",
+                    "marks": [],
+                    "children": []
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "4vsd51pbne8mtjtoa4m",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "fxecrwaz7xmtjtoa4m",
+                "attrs": {},
+                "text": "Paragraph",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "vltwxu2covsmtjtoa4m",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "55kxespltfjmtjtoa4m",
+                "attrs": {},
+                "text": "Paragraph blocks are used for writing regular text. They are the most common block type and support inline formatting to enhance readability and emphasis.",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "heading",
+            "id": "eh5yq9puvgmtjtoa4m",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "h84aou5onivmtjtoa4m",
+                "attrs": {},
+                "text": "Inline Formatting",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "7vochi5q12tmtjtoa4m",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "text",
+                    "id": "r8d5qbj83aqmtjtoa4m",
+                    "attrs": {},
+                    "text": "Use ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "x4hg3pa18zgmtjtoa4m",
+                    "attrs": {},
+                    "text": "bold",
+                    "marks": [{
+                        "type": "bold",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "an747gj8ir8mtjtoa4m",
+                    "attrs": {},
+                    "text": ", ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "05xver4ht6csmtjtoa4m",
+                    "attrs": {},
+                    "text": "italic",
+                    "marks": [{
+                        "type": "italic",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "v4ezgnug6ypmtjtoa4m",
+                    "attrs": {},
+                    "text": ", and ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "ttrnypxqycqmtjtoa4m",
+                    "attrs": {},
+                    "text": "underline",
+                    "marks": [{
+                        "type": "underline",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "fes77ywhlkrmtjtoa4m",
+                    "attrs": {},
+                    "text": " for emphasis; or ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "3mawe4kenofmtjtoa4m",
+                    "attrs": {},
+                    "text": "strikethrough",
+                    "marks": [{
+                        "type": "strikethrough",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "ui0uy47j8tsmtjtoa4m",
+                    "attrs": {},
+                    "text": " to indicate removals or outdated text.",
+                    "marks": [],
+                    "children": []
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "id": "34ipub1j3wamtjtoa4m",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "text",
+                    "id": "4x7705177drmtjtoa4m",
+                    "attrs": {},
+                    "text": "Math and chemistry: E = mc",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "68qbprs932amtjtoa4m",
+                    "attrs": {},
+                    "text": "2",
+                    "marks": [{
+                        "type": "superscript",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "elmn7ifss0lmtjtoa4m",
+                    "attrs": {},
+                    "text": ", H",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "iplakhtre4mtjtoa4m",
+                    "attrs": {},
+                    "text": "2",
+                    "marks": [{
+                        "type": "subscript",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "7mk0w5b5r8hmtjtoa4m",
+                    "attrs": {},
+                    "text": "O - with superscript and subscript. Add inline code ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "5z6bg4w9389mtjtoa4m",
+                    "attrs": {},
+                    "text": "const x = 10;",
+                    "marks": [{
+                        "type": "code",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "r0okrq92ngmtjtoa4m",
+                    "attrs": {},
+                    "text": " and helpful ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "uyvp3f9ckujmtjtoa4m",
+                    "attrs": {},
+                    "text": "links",
+                    "marks": [{
+                        "type": "link",
+                        "attrs": {
+                            "href": "https://ej2.syncfusion.com/documentation/block-editor/getting-started"
+                        }
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "xpfaacosd4mtjtoa4m",
+                    "attrs": {},
+                    "text": " for quick references.",
+                    "marks": [],
+                    "children": []
+                }
+            ]
+        },
+        {
+            "type": "paragraph",
+            "id": "7rsssmrxo6vmtjtoa4m",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "text",
+                    "id": "di2d1gdv3o9mtjtoa4m",
+                    "attrs": {},
+                    "text": "Transform text to ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "41t56y4dthdmtjtoa4m",
+                    "attrs": {},
+                    "text": "uppercase",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "p918iu4mtmmtjtoa4m",
+                    "attrs": {},
+                    "text": " or ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "2n2o4ce4bzymtjtoa4m",
+                    "attrs": {},
+                    "text": "LOWERCASE",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "vqm78uvjc9mtjtoa4m",
+                    "attrs": {},
+                    "text": ". Add ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "xqzy0q0affrmtjtoa4m",
+                    "attrs": {},
+                    "text": "color",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "zb28xty5mfgmtjtoa4m",
+                    "attrs": {},
+                    "text": " or ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "zhbh2oy0kjlmtjtoa4m",
+                    "attrs": {},
+                    "text": "background highlights",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "o0wgdx5m9mmtjtoa4m",
+                    "attrs": {},
+                    "text": " as needed. Mention ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "j41ehmpwdc9mtjtoa4m",
+                    "attrs": {},
+                    "text": " and tag with ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "n88xh24s9jgmtjtoa4m",
+                    "attrs": {},
+                    "text": " to add context.",
+                    "marks": [],
+                    "children": []
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "oe96vse6mcmtjtoa4m",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "f0t2e23m53amtjtoa4m",
+                "attrs": {},
+                "text": "Table Block",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "ndtm6xl7fk8mtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "yoawiwjnm6nmtjtoa4n",
+                "attrs": {},
+                "text": "Table blocks organize data in rows and columns for easy comparison or presentation. They support headers and basic styling",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "table",
+            "id": "8as8mj8as65mtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "tableRow",
+                    "id": "5b59l2qscavmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                            "type": "tableHeader",
+                            "id": "nv6bfa6dsmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "956vqy5ii1omtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "7x98xiz3k0kmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Name",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableHeader",
+                            "id": "3e3ud2bfnoqmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "08pkrbilq19lmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "c33rnx6t1rfmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Age",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableHeader",
+                            "id": "wzzn2fyi3jnmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "rq7w7yn8w1rmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "a30uiu47w0kmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Gender",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableHeader",
+                            "id": "ebiuqibf60omtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "voptdcx9axmmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "rcz0tfjeqvemtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Occupation",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableHeader",
+                            "id": "j3g46u611a9mtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "7jcxlq8ne8cmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "hpmo5clfpkumtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Mode of Transport",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        }
+                    ]
+                },
+                {
+                    "type": "tableRow",
+                    "id": "uvsrgoz16rcmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                            "type": "tableCell",
+                            "id": "7papuho5h1qmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "hwcedcer54tmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "zyz1n3yiaqhmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Selma Rose",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "nngh8cdtdamtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "3236rrnic1kmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "egzawj22e2omtjtoa4n",
+                                    "attrs": {},
+                                    "text": "30",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "ko1gympwlmemtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "tcj4l983z0jmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "we0wjg45a4mtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Female",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "w3g3pqhil9mtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "834y7l698clmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "f1lb7bt2gtsmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Engineer",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "nmx5t8e8ndhmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "nlq55bs5shlmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "s7qtarb59e9mtjtoa4n",
+                                    "attrs": {},
+                                    "text": "🚴",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        }
+                    ]
+                },
+                {
+                    "type": "tableRow",
+                    "id": "gv58p8plbf7mtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                            "type": "tableCell",
+                            "id": "umj4oj9akqimtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "bn7xdt8835lmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "idlcoddj8ejmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Robert",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "4l9xryr5sb8mtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "vq14zqs045gmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "qx1sl3xon1cmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "28",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "4swamjgo33mtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "he6da484nkdmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "xh06qewn9emtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Male",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "cd6tapnwc9imtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "584x4ky09bjmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "4x455n6b179mtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Graphic Designer",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "0padytui045bmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "3uriomaqy2imtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "9ztf82q2ibmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "🚗",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        }
+                    ]
+                },
+                {
+                    "type": "tableRow",
+                    "id": "wokdylkoibmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                            "type": "tableCell",
+                            "id": "rwevglx7m2lmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "e1oetp3mtnmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "k1a4r2icwtnmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "William",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "shlx6x4c58mtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "wbiu2wtgjiomtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "jj8rhahk0mmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "35",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "s2mwt2ri8wqmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "bt9hu8h74uamtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "1cmz7sitp5rmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Male",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "m2k5s5iqwebmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "fpvzdct57zvmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "m5k93tvzaarmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Teacher",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "ped1lrqlzyqmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "e3j1qa9900jmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "gg72rbe79mcmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "🚗",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        }
+                    ]
+                },
+                {
+                    "type": "tableRow",
+                    "id": "4224wprgus8mtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                            "type": "tableCell",
+                            "id": "ya236gil7ypmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "2l5dr9h448gmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "yc54x6iax5omtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Laura Grace",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "9xswjb3c2uhmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "f2scz814w0mmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "nkherdhctemtjtoa4n",
+                                    "attrs": {},
+                                    "text": "42",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "dkz7oreebfnmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "netd1klgremtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "z40hakj4lgmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Female",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "5a2rc3hyvkemtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "bgy4btcycumtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "4sdzup9h1atmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Doctor",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "h39lcz108d4mtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "grayuj4xc88mtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "3bqxbxg6zugmtjtoa4n",
+                                    "attrs": {},
+                                    "text": "🚌",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        }
+                    ]
+                },
+                {
+                    "type": "tableRow",
+                    "id": "ih42zr8qjpmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                            "type": "tableCell",
+                            "id": "0i9dt68qvg2wmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "d0cn6a68j4amtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "c3ijm13t408mtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Andrew James",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "o9eu0r2r6momtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "vfpe9wbnsomtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "mmo7lfrhr2mtjtoa4n",
+                                    "attrs": {},
+                                    "text": "45",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "ap8mcszvib7mtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "ppmga3y3hoqmtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "8h8j4mqocbemtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Male",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "8eu6t0xgy2hmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "06wzbbzu2nn6mtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "vfo2656zee9mtjtoa4n",
+                                    "attrs": {},
+                                    "text": "Lawyer",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        },
+                        {
+                            "type": "tableCell",
+                            "id": "zsv2e51jr5kmtjtoa4n",
+                            "attrs": {
+                                "colspan": 1,
+                                "rowspan": 1
+                            },
+                            "marks": [],
+                            "children": [{
+                                "type": "paragraph",
+                                "id": "t9hehtedllomtjtoa4n",
+                                "attrs": {},
+                                "marks": [],
+                                "children": [{
+                                    "type": "text",
+                                    "id": "hvn6ant62omtjtoa4n",
+                                    "attrs": {},
+                                    "text": "🚕",
+                                    "marks": [],
+                                    "children": []
+                                }]
+                            }]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "ltw4svly8qomtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "qwbqwg98r6jmtjtoa4n",
+                "attrs": {},
+                "text": "Image Block",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "37730xqujm6mtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "a2um6amm73omtjtoa4n",
+                "attrs": {},
+                "text": "Image blocks allow you to insert visuals to support or enhance your content.",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "image",
+            "id": "yhuze2znc1mmtjtoa4n",
+            "attrs": {
+                "src": "https://cdn.syncfusion.com/ej2/richtexteditor-resources/RTE-Overview.png",
+                "alt": "Headless Editor",
+                "title": "Headless Editor",
+                "width": 600,
+                "height": 300,
+                "display": "block",
+                "align": "none",
+                "wrap": "none"
+            },
+            "marks": [],
+            "children": []
+        },
+        {
+            "type": "heading",
+            "id": "0so2g5p4aj6mtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "g89rqykaybcmtjtoa4n",
+                "attrs": {},
+                "text": "Checklist",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "q61brflrhjcmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "rfi0v68p5jmtjtoa4n",
+                "attrs": {},
+                "text": "Checklists help track tasks or steps:",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "taskList",
+            "id": "sbld3u4ddyrmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "taskItem",
+                    "id": "ht5y3mfbp1jmtjtoa4n",
+                    "attrs": {
+                        "checked": true
+                    },
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "7pefdvgg042mtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "hpq0f31lol6mtjtoa4n",
+                            "attrs": {},
+                            "text": "Apply inline formatting",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                },
+                {
+                    "type": "taskItem",
+                    "id": "1fwfwzugaxlmtjtoa4n",
+                    "attrs": {
+                        "checked": false
+                    },
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "f44pe6bwmvlmtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "jdow7tuyhgpmtjtoa4n",
+                            "attrs": {},
+                            "text": "Invite reviewer ",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                },
+                {
+                    "type": "taskItem",
+                    "id": "l3nh3glrcbmtjtoa4n",
+                    "attrs": {
+                        "checked": false
+                    },
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "sgf2dzesn5mtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                                "type": "text",
+                                "id": "6n2lcjpziummtjtoa4n",
+                                "attrs": {},
+                                "text": "Publish guide and share ",
+                                "marks": [],
+                                "children": []
+                            },
+                            {
+                                "type": "text",
+                                "id": "gvlqh34tg4mtjtoa4n",
+                                "attrs": {},
+                                "text": "the link",
+                                "marks": [{
+                                    "type": "link",
+                                    "attrs": {
+                                        "href": "https://ej2.syncfusion.com/documentation/block-editor/getting-started"
+                                    }
+                                }],
+                                "children": []
+                            }
+                        ]
+                    }]
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "pdievsp97fmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "yrdx8f33m1mtjtoa4n",
+                "attrs": {},
+                "text": "Lists",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "avaqkzah4mmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "vriarq3grjmtjtoa4n",
+                "attrs": {},
+                "text": "Lists organize information clearly:",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "heading",
+            "id": "ulheadingmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "ulheadingtxtmtjtoa4n",
+                "attrs": {},
+                "text": "Unordered List",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "bulletList",
+            "id": "yesy2at5fmmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "listItem",
+                    "id": "9k77nb8qsx9mtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "6z0oahzxryamtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "rm5sj9xiszmtjtoa4n",
+                            "attrs": {},
+                            "text": "Concise points for quick scanning",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                },
+                {
+                    "type": "listItem",
+                    "id": "x00e69a2vzjmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "fad1qd52stcmtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "8ea77cs2tnumtjtoa4n",
+                            "attrs": {},
+                            "text": "Great for features or tips",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                },
+                {
+                    "type": "listItem",
+                    "id": "1ojkyz03n4nmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "j72sifl72vmtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "r9eklkq6nlgmtjtoa4n",
+                            "attrs": {},
+                            "text": "Easy to reorder and nest",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "olheadingmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "olheadingtxtmtjtoa4n",
+                "attrs": {},
+                "text": "Ordered List",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "orderedList",
+            "id": "m0m45jf2ydmtjtoa4n",
+            "attrs": {
+                "order": 1,
+                "type": "1"
+            },
+            "marks": [],
+            "children": [{
+                    "type": "listItem",
+                    "id": "9h0rp9xwd4mtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "6369rlfvutwmtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "q0ro2bpfc5jmtjtoa4n",
+                            "attrs": {},
+                            "text": "Start a new document",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                },
+                {
+                    "type": "listItem",
+                    "id": "7fswzhkou1fmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "r7bcybcpydomtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "m6d7eh9j16nmtjtoa4n",
+                            "attrs": {},
+                            "text": "Add structure with headings",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                },
+                {
+                    "type": "listItem",
+                    "id": "mgkm8gzfocmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "c9wttl2rrgmtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "fkxw2nom5q6mtjtoa4n",
+                            "attrs": {},
+                            "text": "Fill in content and review",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "do4nffcb9h6mtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "qth7szwr45dmtjtoa4n",
+                "attrs": {},
+                "text": "Headings",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "d559ihm3r2mtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                    "type": "text",
+                    "id": "8ctkosgq4w4mtjtoa4n",
+                    "attrs": {},
+                    "text": "Headings help organize content into sections. Use different levels ",
+                    "marks": [],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "88inp95vcytmtjtoa4n",
+                    "attrs": {},
+                    "text": "(h1, h2, h3 or h4)",
+                    "marks": [{
+                        "type": "bold",
+                        "attrs": {}
+                    }],
+                    "children": []
+                },
+                {
+                    "type": "text",
+                    "id": "rz5jjh6znfkmtjtoa4n",
+                    "attrs": {},
+                    "text": " to create a hierarchy:",
+                    "marks": [],
+                    "children": []
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "o788rgvj69bmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "27rjvh2lqb4mtjtoa4n",
+                "attrs": {},
+                "text": "Quote",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "b2b0lmjni49mtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "q9ts50fzumtjtoa4n",
+                "attrs": {},
+                "text": "Use quote blocks to emphasize important statements or references.",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "blockquote",
+            "id": "woklun7dromtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "paragraph",
+                "id": "iydsmhuja5mtjtoa4n",
+                "attrs": {},
+                "marks": [],
+                "children": [{
+                    "type": "text",
+                    "id": "fawhgz4rh4kmtjtoa4n",
+                    "attrs": {},
+                    "text": "“Quotes are perfect for highlighting key messages or testimonials.”",
+                    "marks": [],
+                    "children": []
+                }]
+            }]
+        },
+        {
+            "type": "heading",
+            "id": "oxktvy7reqnmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "87mawa3c6i2mtjtoa4n",
+                "attrs": {},
+                "text": "Callout",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "ydgw55vjm08mtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "91eb5jijozkmtjtoa4n",
+                "attrs": {},
+                "text": "Callouts are great for tips, warnings, or notes that need attention.",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "callout",
+            "id": "dahhll4w1fdmtjtoa4n",
+            "attrs": {
+                "variant": "info"
+            },
+            "marks": [],
+            "children": [{
+                "type": "paragraph",
+                "id": "wt67y3me8bmtjtoa4n",
+                "attrs": {},
+                "marks": [],
+                "children": [{
+                        "type": "text",
+                        "id": "zdsfzt8smckmtjtoa4n",
+                        "attrs": {},
+                        "text": "Tip: ",
+                        "marks": [{
+                            "type": "bold",
+                            "attrs": {}
+                        }],
+                        "children": []
+                    },
+                    {
+                        "type": "text",
+                        "id": "6qlm9hx9woymtjtoa4n",
+                        "attrs": {},
+                        "text": "Use the ",
+                        "marks": [],
+                        "children": []
+                    },
+                    {
+                        "type": "text",
+                        "id": "q53ox6u7domtjtoa4n",
+                        "attrs": {},
+                        "text": "/ ",
+                        "marks": [{
+                            "type": "code",
+                            "attrs": {}
+                        }],
+                        "children": []
+                    },
+                    {
+                        "type": "text",
+                        "id": "74vasvfr6qfmtjtoa4n",
+                        "attrs": {},
+                        "text": "command to quickly insert blocks like headings, lists, or code.",
+                        "marks": [],
+                        "children": []
+                    }
+                ]
+            }]
+        },
+        {
+            "type": "heading",
+            "id": "7vel0b7u1rxmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "e9wxogq2rrcmtjtoa4n",
+                "attrs": {},
+                "text": "Code Block",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "njs70q7a3amtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "o3rcb7bxrkamtjtoa4n",
+                "attrs": {},
+                "text": "Use code blocks to display syntax-highlighted code snippets for technical documentation or tutorials.",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "codeBlock",
+            "id": "ltfmeqewgypmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "u413xshdlimtjtoa4n",
+                "attrs": {},
+                "text": "function greet(name) {\n return `Hello, ${name}!`;\n}",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "heading",
+            "id": "bzcx5cetwfsmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "d54s5yf0m7mtjtoa4n",
+                "attrs": {},
+                "text": "Toggle Block",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "7s7ynmwrycmmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "8oz9ykmn3tpmtjtoa4n",
+                "attrs": {},
+                "text": "Toggle blocks are interactive and help manage long or optional content.",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "collapsible",
+            "id": "jmi3m6bpdwamtjtoa4n",
+            "attrs": {
+                "collapsed": true
+            },
+            "marks": [],
+            "children": [{
+                    "type": "collapsibleHeader",
+                    "id": "emt4mipjf3jmtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "0q6iulmw0dkamtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "agyp1rzew8dmtjtoa4n",
+                            "attrs": {},
+                            "text": "Click to expand",
+                            "marks": [{
+                                "type": "bold",
+                                "attrs": {}
+                            }],
+                            "children": []
+                        }]
+                    }]
+                },
+                {
+                    "type": "collapsibleBody",
+                    "id": "w0j4mfap0emtjtoa4n",
+                    "attrs": {},
+                    "marks": [],
+                    "children": [{
+                        "type": "paragraph",
+                        "id": "v7vaa5hx3zdmtjtoa4n",
+                        "attrs": {},
+                        "marks": [],
+                        "children": [{
+                            "type": "text",
+                            "id": "tar7r3kbn5mtjtoa4n",
+                            "attrs": {},
+                            "text": "This is a toggle block. You can hide or show content as needed. Useful for FAQs or detailed sections.",
+                            "marks": [],
+                            "children": []
+                        }]
+                    }]
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "id": "1oeyikq49qpmtjtoa4n",
+            "attrs": {
+                "level": 3
+            },
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "v3q0qhjaxtsmtjtoa4n",
+                "attrs": {},
+                "text": "Divider",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "paragraph",
+            "id": "uqllk3h164mtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": [{
+                "type": "text",
+                "id": "qgg2kbnm3zfmtjtoa4n",
+                "attrs": {},
+                "text": "Dividers are horizontal lines used to separate sections or indicate a break in content.",
+                "marks": [],
+                "children": []
+            }]
+        },
+        {
+            "type": "horizontalRule",
+            "id": "qanxxtdc3fmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": []
+        },
+        {
+            "type": "paragraph",
+            "id": "g4n6u26gtpjmtjtoa4n",
+            "attrs": {},
+            "marks": [],
+            "children": []
+        }
+    ]
+}
