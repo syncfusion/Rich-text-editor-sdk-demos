@@ -1,0 +1,193 @@
+import { createRoot } from 'react-dom/client';
+/**
+ * Rich Text Editor toolbar types sample
+ */
+import { addClass, Browser, removeClass } from '@syncfusion/ej2-base';
+import { ChangeEventArgs as checked, CheckBoxComponent } from '@syncfusion/ej2-react-buttons';
+import { ChangeEventArgs, DropDownListComponent, FieldSettingsModel } from '@syncfusion/ej2-react-dropdowns';
+import { HtmlEditor, Image, Inject, Link, QuickToolbar, RichTextEditorComponent, Toolbar, ToolbarSettingsModel, ToolbarType, EmojiPicker, PasteCleanup, Audio, Video, FormatPainter, Table, ClipBoardCleanup, AutoFormat } from '@syncfusion/ej2-react-richtexteditor';
+import * as React from 'react';
+import * as ReactDOM from 'react-dom';
+import { PropertyPane } from './property-pane';
+import { SampleBase } from './sample-base';
+
+
+export class Type extends SampleBase<{}, {}> {
+
+  private rteObj: RichTextEditorComponent;
+  private listObj: DropDownListComponent;
+  public checkboxObj: CheckBoxComponent;
+
+  // Rich Text Editor items list
+  private items: string[] = ['Bold', 'Italic', 'Underline', 'StrikeThrough', 'SuperScript', 'SubScript', '|',
+    'FontName', 'FontSize', 'FontColor', 'BackgroundColor', '|',
+    'LowerCase', 'UpperCase', '|',
+    'Formats', 'Alignments', 'Blockquote', '|', 'NumberFormatList', 'BulletFormatList', '|',
+    'Outdent', 'Indent', '|', 'CreateLink', 'Image', 'Video', 'Audio', 'CreateTable', '|', 'FormatPainter', 'ClearFormat',
+    '|', 'EmojiPicker', 'Print', '|',
+    'SourceCode', 'FullScreen', '|', 'Undo', 'Redo'];
+
+  //Rich Text Editor ToolbarSettings
+  private toolbarSettings: ToolbarSettingsModel = {
+    type: ToolbarType.Expand,
+    items: this.items,
+    enableFloating: false
+  };
+  public onChange(args: ChangeEventArgs): void {
+    switch (args.value) {
+      case '1':
+        this.rteObj.toolbarSettings.type = ToolbarType.Expand;
+        break;
+      case '2':
+        this.rteObj.toolbarSettings.type = ToolbarType.MultiRow;
+        break;
+      case '3':
+        this.rteObj.toolbarSettings.type = ToolbarType.Scrollable;
+        break;
+      case '4':
+        this.rteObj.toolbarSettings.type = ToolbarType.Popup;
+        break;
+    }
+  }
+  onFloatChange(args: checked): void {
+    this.rteObj.toolbarSettings.enableFloating = args.checked;
+  }
+  private ddlValue: { [key: string]: Object }[] = [
+    { Id: '1', Text: 'Expand' },
+    { Id: '2', Text: 'MultiRow' },
+    { Id: '3', Text: 'Scrollable' },
+    { Id: '4', Text: 'Popup' }
+  ];
+
+  // maps the appropriate column to fields property
+  private fields: FieldSettingsModel = { text: 'Text', value: 'Id' };
+  // set the value to select an item based on mapped value at initial rendering
+  private ddlSelectedValue: string = '1';
+
+  public handleFullScreen(e: any): void {
+    let sbCntEle: HTMLElement = document.querySelector('.sb-content.e-view');
+    let sbHdrEle: HTMLElement = document.querySelector('.sb-header.e-view');
+    let leftBar: HTMLElement;
+    let transformElement: HTMLElement;
+    if (Browser.isDevice) {
+      leftBar = document.querySelector('#right-sidebar');
+      transformElement = document.querySelector('.sample-browser.e-view.e-content-animation');
+    } else {
+      leftBar = document.querySelector('#left-sidebar');
+      transformElement = document.querySelector('#right-pane');
+    }
+    if (e.targetItem === 'Maximize') {
+      if (Browser.isDevice && Browser.isIos) {
+        addClass([sbCntEle, sbHdrEle], ['hide-header']);
+      }
+      addClass([leftBar], ['e-close']);
+      removeClass([leftBar], ['e-open']);
+      if (!Browser.isDevice) { transformElement.style.marginLeft = '0px'; }
+      transformElement.style.transform = 'inherit';
+    } else if (e.targetItem === 'Minimize') {
+      if (Browser.isDevice && Browser.isIos) {
+        removeClass([sbCntEle, sbHdrEle], ['hide-header']);
+      }
+      removeClass([leftBar], ['e-close']);
+      if (!Browser.isDevice) {
+        addClass([leftBar], ['e-open']);
+        transformElement.style.marginLeft = leftBar.offsetWidth + 'px';
+      }
+      transformElement.style.transform = 'translateX(0px)';
+    }
+  }
+
+  public actionCompleteHandler(): void {
+    setTimeout(() => { (this.rteObj as any).toolbarModule.refreshToolbarOverflow(); }, 400);
+  }
+
+  render() {
+    return (
+      <div className='control-pane'>
+        <div className='control-section' id='rteTypes'>
+          <div className='col-lg-8' style={{ paddingBottom: '20px' }}>
+            <RichTextEditorComponent id="typesRTE" ref={(scope) => { this.rteObj = scope; }}
+              floatingToolbarOffset={0} toolbarSettings={this.toolbarSettings}
+              actionBegin={this.handleFullScreen.bind(this)} actionComplete={this.actionCompleteHandler.bind(this)}>
+              <p>The Rich Text Editor is a WYSIWYG ("what you see is what you get") editor useful to create and edit content, and return the valid HTML markup or markdown of the content</p>
+              <p><b>Toolbar</b></p>
+              <ol>
+                <li>
+                  <p>The Toolbar contains commands to align the text, insert a link, insert an image, insert list, undo/redo operations, HTML view, etc </p>
+                </li>
+                <li>
+                  <p>The Toolbar is fully customizable </p>
+                </li>
+              </ol>
+              <p><b>Links</b></p>
+              <ol>
+                <li>
+                  <p>You can insert a hyperlink with its corresponding dialog </p>
+                </li>
+                <li>
+                  <p>Attach a hyperlink to the displayed text. </p>
+                </li>
+                <li>
+                  <p>Customize the quick toolbar based on the hyperlink </p>
+                </li>
+              </ol>
+              <p><b>Validation</b></p>
+              <ul>
+                <li>
+                  <p>The editor’s content can be validated on form submission by applying validation rules and validation message</p>
+                </li>
+              </ul>
+              <p><b>Locale.</b></p>
+              <ul>
+                <li>
+                  <p>The editor provides an option to localize its static strings to adapt the editor to a local language.</p>
+                </li>
+              </ul>
+              <p><b>Image.</b></p>
+              <ol>
+                <li>
+                  <p>Allows you to insert images from an online source as well as the local computer </p>
+                </li>
+                <li>
+                  <p>You can upload an image </p>
+                </li>
+                <li>
+                  <p>Provides an option to customize the quick toolbar for an image </p>
+                </li>
+              </ol>
+              <img alt="Logo" src="https://ej2.syncfusion.com/react/demos/src/rich-text-editor/images/RTEImage-Feather.png" />
+              <Inject services={[Toolbar, Image, Link, HtmlEditor, QuickToolbar, EmojiPicker, PasteCleanup, Audio, Video, FormatPainter, Table, ClipBoardCleanup, AutoFormat]} />
+            </RichTextEditorComponent>
+          </div>
+          <div className='col-lg-4 property-section'>
+            <PropertyPane title='Properties'>
+              <table id="property" title="Properties" style={{ width: '100%', margin: '10px' }}>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div style={{ paddingLeft: '10px', paddingBottom: '10px' }}>
+                        <DropDownListComponent id="types" dataSource={this.ddlValue} ref={(dropdownlist) => { this.listObj = dropdownlist }}
+                          fields={this.fields} change={this.onChange.bind(this)} floatLabelType='Auto'
+                          placeholder="Types" index={0} popupHeight='220px' />
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div style={{ paddingLeft: '10px' }}>
+                        <CheckBoxComponent checked={false} label='Enable Floating' ref={(scope) => { this.checkboxObj = scope; }} change={this.onFloatChange.bind(this)} ></CheckBoxComponent>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </PropertyPane>
+          </div>
+        </div >
+      </div >
+    );
+  }
+}
+
+const root = createRoot(document.getElementById('sample') as Element);
+root.render(<Type />);
