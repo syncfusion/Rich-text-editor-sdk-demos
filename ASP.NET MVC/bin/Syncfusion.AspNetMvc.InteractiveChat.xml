@@ -1,0 +1,3502 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.InteractiveChat</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ActiveView">
+            <summary>
+            Specifies the index of the active view in the AIAssistView component.
+            Determines the currently active and visible view.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.AttachmentSettings">
+            <summary>
+            Specifies the settings for the attachments in the AIAssistView component.
+            Represents the configuration for the uploader associated with footer.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.BannerTemplate">
+            <summary>
+            Specifies the template for the banner in the AIAssistView component.
+            Represents the content or layout used to render the banner. Can be a string or a function.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.BlockTemplate">
+            <summary>
+            Specifies the content template for rendering the thinking block item.
+            Can be a string or function template to customize the block's HTML structure.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.CssClass">
+            <summary>
+            Specifies custom CSS classes for the AIAssistView component. Allows for additional custom styling.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.EnableAttachments">
+            <summary>
+            Specifies whether the attachments is enabled in the AIAssistView component.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.EnableScrollToBottom">
+            <summary>
+            Specifies whether to show a scroll-to-bottom indicator (typically a floating icon/button) when the user has scrolled up away from the latest message in the AI AssistView.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.EnableStreaming">
+            <summary>
+            Specifies whether the prompt response need to be added through streaming in the component.
+            By default the response is not streamed and default value is false
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.FooterTemplate">
+            <summary>
+            Specifies the template for the footer in the AIAssistView component.
+            Defines the content or layout used to render the footer. Can be a string or a function.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.FooterToolbarSettings">
+            <summary>
+            Configuration object for rendering a Syncfusion Toolbar in the footer.
+            This property holds the settings required to initialize and display a custom Syncfusion Toolbar in the input field.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Height">
+            <summary>
+            Specifies the height of the AIAssistView component.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ItemTemplate">
+            <summary>
+            Specifies the content template for rendering the stage item.
+            Can be a string or function template to customize the stage display.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Mentions">
+            <summary>
+            Specifies the collection of mention configurations available in the AssistView.
+            Each mention setting defines a mention character and the behavior of its suggestion popup.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Prompt">
+            <summary>
+            Specifies the text input prompt for the AIAssistView component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptIconCss">
+            <summary>
+            Specifies the CSS class for the prompter avatar in the AIAssistView component. Allows custom styling for the prompt avatar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptItemTemplate">
+            <summary>
+            Specifies the template for rendering prompt items in the AIAssistView component.
+            Defines the content or layout used to render prompt items, and can be either a string or a function.
+            The template context includes prompt text and toolbar items.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptPlaceholder">
+            <summary>
+            Specifies the placeholder text for the prompt input text area in the AIAssistView component.
+            </summary>
+            <value>
+            The default value is "Type prompt for assistance..."
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptSuggestionItemTemplate">
+            <summary>
+            Specifies the template for rendering prompt suggestion items in the AIAssistView component.
+            Defines the content or layout used to render prompt suggestion items, and can be either a string or a function.
+            The template context includes the index and suggestion text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptSuggestions">
+            <summary>
+            Specifies the list of prompt suggestions in the AIAssistView component.
+            Contains suggestions that can be used as prompts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptSuggestionsHeader">
+            <summary>
+            Specifies the header text for the prompt suggestions in the AIAssistView component. Provides a header for the list of suggestions.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptToolbarSettings">
+            <summary>
+            Specifies the settings for the prompt toolbar in the AIAssistView component.
+            Represents the configuration for the toolbar associated with prompt items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Prompts">
+            <summary>
+            Specifies the collection of prompts and their responses in the AIAssistView component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ResponseAnimationTemplate">
+            <summary>
+            Specifies a custom template for rendering the response animation (skeleton/loading) state
+            while a response is being generated in the AIAssistView component.
+            Accepts a string or function to define the HTML structure or rendering logic for the loading
+            experience (e.g., shimmer placeholders, typing indicators, custom structured blocks).
+            The template context includes the loading state, the current thinking-step index (if applicable),
+            and any partial/streamed content available at the time of rendering.
+            If not provided, the component falls back to its default skeleton animation.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ResponseIconCss">
+            <summary>
+            Specifies the CSS class for the responder avatar in the AIAssistView component. Allows custom styling for the responder avatar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ResponseItemTemplate">
+            <summary>
+            Specifies the template for rendering response items in the AIAssistView component.
+            Defines the content or layout used to render response items, and can be either a string or a function.
+            The template context includes the prompt text, response text, and toolbar items.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ResponseToolbarSettings">
+            <summary>
+            Specifies the settings for the response toolbar in the AIAssistView component.
+            Represents the configuration for the toolbar associated with response items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ShowClearButton">
+            <summary>
+            Specifies whether the clear button of text area is displayed in the AIAssistView component.
+            Determines if a button for clearing the prompt text area is shown or hidden.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ShowHeader">
+            <summary>
+            Specifies whether the header is displayed in the AIAssistView component.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.SpeechToTextSettings">
+            <summary>
+            Configuration object for rendering Speech-to-Text in the AssistView footer.
+            This property holds the settings required to initialize and display the Speech-to-Text component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.TelemetrySettings">
+            <summary>
+            Configures telemetry reporting behavior for the AIAssistView component.
+            Accepts a TelemetrySettingsModel object to enable reporting and customize metrics and callbacks.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.TextToSpeechSettings">
+            <summary>
+            Configuration object for rendering Text-to-Speech in the AssistView.
+            This property holds the settings required to control speech synthesis behavior.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ToolbarSettings">
+            <summary>
+            Specifies the toolbar settings for the AIAssistView component.
+            Represents the configuration for toolbar items and actions within the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Views">
+            <summary>
+            Specifies the collection of assist view models in the AIAssistView component.
+            Represents the views available in the assist view.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Width">
+            <summary>
+            Specifies the width of the AIAssistView component.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.AttachmentRemoved">
+            <summary>
+            Event triggered when an attachment is removed.
+            Provides details about the removed file.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.AttachmentRemoving">
+            <summary>
+            Triggers when an uploaded file is being removed.
+            Provides details about the file removal operation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.AttachmentUploadFailure">
+            <summary>
+            Event triggered on attachment upload failure.
+            Provides details about the failed file and error message.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.AttachmentUploadSuccess">
+            <summary>
+            Event triggered on successful attachment upload.
+            Provides details about the uploaded file.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.BeforeAttachmentUpload">
+            <summary>
+            Event triggered before an attachment upload is initiated.
+            Provides details about the file to be uploaded.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.Created">
+            <summary>
+            Event triggers when the component is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.EditableContextClicked">
+            <summary>
+            Event triggered when clickable thinking context item is clicked.
+            Provides context item details and event information for custom handling.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.MentionSelect">
+            <summary>
+            Event triggered when a mention item is selected from the mention popup.
+            Provides details about the selected mention item and allows the selection action to be canceled.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptChanged">
+            <summary>
+            Event triggered when the prompt text changed in the AIAssistView component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.PromptRequest">
+            <summary>
+            Event triggered when a prompt request is made in the AIAssistView component.
+            Provides details about the prompt request, including whether it should be cancelled, the prompt text, output, and toolbar items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.StopRespondingClick">
+            <summary>
+            Triggers when the 'Stop Responding' button is clicked while a prompt request is in progress.
+            This event allows users to handle stopping the response generation and update the UI accordingly.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistView.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewViewBuilder.IconCss(System.String)">
+            <summary>
+            Specifies the icon CSS for the assist view.
+            Represents the CSS class for the icon of the assist view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewViewBuilder.Name(System.String)">
+            <summary>
+            Specifies the name of the assist view.
+            Represents the name displayed in the assist view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewViewBuilder.Type(Syncfusion.EJ2.InteractiveChat.AssistViewType)">
+            <summary>
+            Specifies the type of the assist view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewViewBuilder.ViewTemplate(System.String)">
+            <summary>
+            Specifies the template for the view of the assist view.
+            Represents the template for rendering the view, which can be a string or a function.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettingsBuilder.AttachmentClick(System.String)">
+            <summary>
+            Event raised when a attachment item is clicked in the assistview component either before sending or after the attachment is sent.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettingsBuilder.AllowedFileTypes(System.String)">
+            <summary>
+            Specifies the allowed file types for attachments.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettingsBuilder.AttachmentTemplate(System.String)">
+            <summary>
+            Specifies a custom template for rendering attachments in footer and assistview.
+            Accepts a string or function to define the HTML structure or rendering logic for attachments (e.g., thumbnails, icons, file metadata).
+            If not provided, the default attachments will be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum file size allowed for attachments in bytes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettingsBuilder.MaximumCount(System.Double)">
+            <summary>
+            Specifies the maximum number of attachments allowed per prompt.
+            Limits the number of files that can be uploaded and attached to a single prompt.
+            Must be a positive integer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettingsBuilder.RemoveUrl(System.String)">
+            <summary>
+            Specifies the URL to remove the files from the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettingsBuilder.SaveUrl(System.String)">
+            <summary>
+            Specifies the URL to save the uploaded files.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ActiveView(System.Int32)">
+            <summary>
+            Specifies the index of the active view in the AIAssistView component.
+            Determines the currently active and visible view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.AttachmentSettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings)">
+            <summary>
+            Specifies the settings for the attachments in the AIAssistView component.
+            Represents the configuration for the uploader associated with footer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.BannerTemplate(System.String)">
+            <summary>
+            Specifies the template for the banner in the AIAssistView component.
+            Represents the content or layout used to render the banner. Can be a string or a function.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.BlockTemplate(System.String)">
+            <summary>
+            Specifies the content template for rendering the thinking block item.
+            Can be a string or function template to customize the block's HTML structure.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.CssClass(System.String)">
+            <summary>
+            Specifies custom CSS classes for the AIAssistView component. Allows for additional custom styling.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.EnableAttachments(System.Boolean)">
+            <summary>
+            Specifies whether the attachments is enabled in the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.EnableScrollToBottom(System.Boolean)">
+            <summary>
+            Specifies whether to show a scroll-to-bottom indicator (typically a floating icon/button) when the user has scrolled up away from the latest message in the AI AssistView.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.EnableStreaming(System.Boolean)">
+            <summary>
+            Specifies whether the prompt response need to be added through streaming in the component.
+            By default the response is not streamed and default value is false
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.FooterTemplate(System.String)">
+            <summary>
+            Specifies the template for the footer in the AIAssistView component.
+            Defines the content or layout used to render the footer. Can be a string or a function.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.FooterToolbarSettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettings)">
+            <summary>
+            Configuration object for rendering a Syncfusion Toolbar in the footer.
+            This property holds the settings required to initialize and display a custom Syncfusion Toolbar in the input field.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ItemTemplate(System.String)">
+            <summary>
+            Specifies the content template for rendering the stage item.
+            Can be a string or function template to customize the stage display.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Mentions(System.Object)">
+            <summary>
+            Specifies the collection of mention configurations available in the AssistView.
+            Each mention setting defines a mention character and the behavior of its suggestion popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Prompt(System.String)">
+            <summary>
+            Specifies the text input prompt for the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptIconCss(System.String)">
+            <summary>
+            Specifies the CSS class for the prompter avatar in the AIAssistView component. Allows custom styling for the prompt avatar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptItemTemplate(System.String)">
+            <summary>
+            Specifies the template for rendering prompt items in the AIAssistView component.
+            Defines the content or layout used to render prompt items, and can be either a string or a function.
+            The template context includes prompt text and toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptPlaceholder(System.String)">
+            <summary>
+            Specifies the placeholder text for the prompt input text area in the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptSuggestionItemTemplate(System.String)">
+            <summary>
+            Specifies the template for rendering prompt suggestion items in the AIAssistView component.
+            Defines the content or layout used to render prompt suggestion items, and can be either a string or a function.
+            The template context includes the index and suggestion text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptSuggestions(System.String[])">
+            <summary>
+            Specifies the list of prompt suggestions in the AIAssistView component.
+            Contains suggestions that can be used as prompts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptSuggestionsHeader(System.String)">
+            <summary>
+            Specifies the header text for the prompt suggestions in the AIAssistView component. Provides a header for the list of suggestions.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptToolbarSettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettings)">
+            <summary>
+            Specifies the settings for the prompt toolbar in the AIAssistView component.
+            Represents the configuration for the toolbar associated with prompt items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Prompts(System.Object)">
+            <summary>
+            Specifies the collection of prompts and their responses in the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ResponseAnimationTemplate(System.String)">
+            <summary>
+            Specifies a custom template for rendering the response animation (skeleton/loading) state
+            while a response is being generated in the AIAssistView component.
+            Accepts a string or function to define the HTML structure or rendering logic for the loading
+            experience (e.g., shimmer placeholders, typing indicators, custom structured blocks).
+            The template context includes the loading state, the current thinking-step index (if applicable),
+            and any partial/streamed content available at the time of rendering.
+            If not provided, the component falls back to its default skeleton animation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ResponseIconCss(System.String)">
+            <summary>
+            Specifies the CSS class for the responder avatar in the AIAssistView component. Allows custom styling for the responder avatar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ResponseItemTemplate(System.String)">
+            <summary>
+            Specifies the template for rendering response items in the AIAssistView component.
+            Defines the content or layout used to render response items, and can be either a string or a function.
+            The template context includes the prompt text, response text, and toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ResponseToolbarSettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettings)">
+            <summary>
+            Specifies the settings for the response toolbar in the AIAssistView component.
+            Represents the configuration for the toolbar associated with response items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ShowClearButton(System.Boolean)">
+            <summary>
+            Specifies whether the clear button of text area is displayed in the AIAssistView component.
+            Determines if a button for clearing the prompt text area is shown or hidden.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ShowHeader(System.Boolean)">
+            <summary>
+            Specifies whether the header is displayed in the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.SpeechToTextSettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings)">
+            <summary>
+            Configuration object for rendering Speech-to-Text in the AssistView footer.
+            This property holds the settings required to initialize and display the Speech-to-Text component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.TelemetrySettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettings)">
+            <summary>
+            Configures telemetry reporting behavior for the AIAssistView component.
+            Accepts a TelemetrySettingsModel object to enable reporting and customize metrics and callbacks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.TextToSpeechSettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings)">
+            <summary>
+            Configuration object for rendering Text-to-Speech in the AssistView.
+            This property holds the settings required to control speech synthesis behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.ToolbarSettings(Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettings)">
+            <summary>
+            Specifies the toolbar settings for the AIAssistView component.
+            Represents the configuration for toolbar items and actions within the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Views(System.Collections.Generic.List{Syncfusion.EJ2.InteractiveChat.AIAssistViewView})">
+            <summary>
+            Specifies the collection of assist view models in the AIAssistView component.
+            Represents the views available in the assist view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.AttachmentRemoved(System.String)">
+            <summary>
+            Event triggered when an attachment is removed.
+            Provides details about the removed file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.AttachmentRemoving(System.String)">
+            <summary>
+            Triggers when an uploaded file is being removed.
+            Provides details about the file removal operation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.AttachmentUploadFailure(System.String)">
+            <summary>
+            Event triggered on attachment upload failure.
+            Provides details about the failed file and error message.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.AttachmentUploadSuccess(System.String)">
+            <summary>
+            Event triggered on successful attachment upload.
+            Provides details about the uploaded file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.BeforeAttachmentUpload(System.String)">
+            <summary>
+            Event triggered before an attachment upload is initiated.
+            Provides details about the file to be uploaded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.Created(System.String)">
+            <summary>
+            Event triggers when the component is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.EditableContextClicked(System.String)">
+            <summary>
+            Event triggered when clickable thinking context item is clicked.
+            Provides context item details and event information for custom handling.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.MentionSelect(System.String)">
+            <summary>
+            Event triggered when a mention item is selected from the mention popup.
+            Provides details about the selected mention item and allows the selection action to be canceled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptChanged(System.String)">
+            <summary>
+            Event triggered when the prompt text changed in the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.PromptRequest(System.String)">
+            <summary>
+            Event triggered when a prompt request is made in the AIAssistView component.
+            Provides details about the prompt request, including whether it should be cancelled, the prompt text, output, and toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewBuilder.StopRespondingClick(System.String)">
+            <summary>
+            Triggers when the 'Stop Responding' button is clicked while a prompt request is in progress.
+            This event allows users to handle stopping the response generation and update the UI accordingly.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettingsBuilder.ItemClick(System.String)">
+            <summary>
+            Event raised when a toolbar item is clicked in the footer toolbar of the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items in the footer toolbar of the AIAssistView component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettingsBuilder.ToolbarPosition(Syncfusion.EJ2.InteractiveChat.ToolbarPosition)">
+            <summary>
+            Specifies the position of the footer toolbar in the editor.
+            This property determines whether the toolbar is rendered inline with the content or at the bottom of the edit area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettingsBuilder.ItemClicked(System.String)">
+            <summary>
+            Event raised when a toolbar item is clicked in the prompt toolbar of the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items in the prompt toolbar of the AIAssistView component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the prompt toolbar in the AIAssistView component.
+            Represents the width of the toolbar, which can be set using a string value such as 'auto', '100%', or other CSS width values.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettingsBuilder.ItemClicked(System.String)">
+            <summary>
+            Event raised when a toolbar item is clicked in the response toolbar of the AIAssistView component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items in the response toolbar of the AIAssistView component.
+            Represents an array of items that are rendered in the toolbar, allowing for customization and interaction within the response section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the response toolbar in the AIAssistView component.
+            Represents the width of the toolbar, which can be defined using various CSS units and values such as 'auto', '100%', or pixel-based measurements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.OnError(System.String)">
+            <summary>
+            Event raised when an error occurs during speech recognition.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.OnStart(System.String)">
+            <summary>
+            Event raised when speech recognition starts.
+            Triggered when the user clicks the mic button and begins speaking.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.OnStop(System.String)">
+            <summary>
+            Event raised when speech recognition stops.
+            Triggered when the user stops speaking and clicks the mic button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.TranscriptChanged(System.String)">
+            <summary>
+            Event raised when the transcript changes during speech recognition.
+            Triggered for both interim results (if enabled) and final results.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.AllowInterimResults(System.Boolean)">
+            <summary>
+            Specifies whether interim results should be captured during speech recognition.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.ButtonSettings(System.Object)">
+            <summary>
+            Configuration object for the mic button appearance and behavior.
+            Defines the button text, icons, position, and styling for both start and stop states.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.CssClass(System.String)">
+            <summary>
+            Applies custom CSS classes to the speech-to-text component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies whether the speech-to-text control is disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether speech-to-text functionality is enabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.Lang(System.String)">
+            <summary>
+            Specifies the language for speech recognition using ISO language codes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.ListeningState(System.Object)">
+            <summary>
+            Indicates whether the component is currently listening.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.ShowTooltip(System.Boolean)">
+            <summary>
+            Specifies whether to show tooltip for the mic button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.TooltipSettings(System.Object)">
+            <summary>
+            Configuration object for tooltip appearance and behavior.
+            Defines the tooltip text and position for both listening and stop states.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettingsBuilder.Transcript(System.String)">
+            <summary>
+            Stores the recognized speech transcript.
+            This property is read-only and updated when speech recognition results are received.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettingsBuilder.InputText(System.String)">
+            <summary>
+            Specifies the text content to be converted into speech.
+            Accepts plain string input for synthesis.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettingsBuilder.Language(System.String)">
+            <summary>
+            Specifies the language used for text-to-speech synthesis.
+            Accepts valid ISO language codes such as 'en-US', 'fr-FR', or 'de-DE'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettingsBuilder.SpeechPitch(System.Double)">
+            <summary>
+            Specifies the pitch of the synthesized voice.
+            Accepts numeric values typically between 0 (low) and 2 (high).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettingsBuilder.SpeechRate(System.Double)">
+            <summary>
+            Specifies the speaking rate of the synthesized voice.
+            Accepts numeric values typically between 0.1 (slow) and 10 (fast).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettingsBuilder.Voice(System.Object)">
+            <summary>
+            Specifies the voice used for speech synthesis.
+            Must be a valid SpeechSynthesisVoice from speechSynthesis.getVoices().
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettingsBuilder.Volume(System.Double)">
+            <summary>
+            Specifies the volume level of the synthesized voice.
+            Accepts numeric values between 0 (mute) and 1 (maximum).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettingsBuilder.ItemClicked(System.String)">
+            <summary>
+            Event raised when a toolbar item is clicked in the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items in the component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettingsBuilder.BeforeReport(System.Object)">
+            <summary>
+            Invoked before a telemetry report is delivered.
+            Return a report, null to suppress, or void to keep unchanged.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Enables telemetry reporting for AI interactions.
+            Accepts true to capture reports or false to disable telemetry.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettingsBuilder.Metrics(System.Object)">
+            <summary>
+            Specifies which telemetry metrics are included in reports.
+            Accepts one or more values from the TelemetryMetric type.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewView.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewView.IconCss">
+            <summary>
+            Specifies the icon CSS for the assist view.
+            Represents the CSS class for the icon of the assist view.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewView.Name">
+            <summary>
+            Specifies the name of the assist view.
+            Represents the name displayed in the assist view.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewView.Type">
+            <summary>
+            Specifies the type of the assist view.
+            </summary>
+            <value>
+            The default value is AssistViewType.Assist
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewView.ViewTemplate">
+            <summary>
+            Specifies the template for the view of the assist view.
+            Represents the template for rendering the view, which can be a string or a function.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewView.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewViews.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.AIAssistViewViews.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewViews.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.AttachmentClick">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.AllowedFileTypes">
+            <summary>
+            Specifies the allowed file types for attachments.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.AttachmentTemplate">
+            <summary>
+            Specifies a custom template for rendering attachments in footer and assistview.
+            Accepts a string or function to define the HTML structure or rendering logic for attachments (e.g., thumbnails, icons, file metadata).
+            If not provided, the default attachments will be rendered.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum file size allowed for attachments in bytes.
+            </summary>
+            <value>
+            The default value is 2000000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.MaximumCount">
+            <summary>
+            Specifies the maximum number of attachments allowed per prompt.
+            Limits the number of files that can be uploaded and attached to a single prompt.
+            Must be a positive integer.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.RemoveUrl">
+            <summary>
+            Specifies the URL to remove the files from the server.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.SaveUrl">
+            <summary>
+            Specifies the URL to save the uploaded files.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewAttachmentSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettings.ItemClick">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items in the footer toolbar of the AIAssistView component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettings.ToolbarPosition">
+            <summary>
+            Specifies the position of the footer toolbar in the editor.
+            This property determines whether the toolbar is rendered inline with the content or at the bottom of the edit area.
+            </summary>
+            <value>
+            The default value is ToolbarPosition.Inline
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewFooterToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettings.ItemClicked">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items in the prompt toolbar of the AIAssistView component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettings.Width">
+            <summary>
+            Specifies the width of the prompt toolbar in the AIAssistView component.
+            Represents the width of the toolbar, which can be set using a string value such as 'auto', '100%', or other CSS width values.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewPromptToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettings.ItemClicked">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items in the response toolbar of the AIAssistView component.
+            Represents an array of items that are rendered in the toolbar, allowing for customization and interaction within the response section.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettings.Width">
+            <summary>
+            Specifies the width of the response toolbar in the AIAssistView component.
+            Represents the width of the toolbar, which can be defined using various CSS units and values such as 'auto', '100%', or pixel-based measurements.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewResponseToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.OnError">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.OnStart">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.OnStop">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.TranscriptChanged">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.AllowInterimResults">
+            <summary>
+            Specifies whether interim results should be captured during speech recognition.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.ButtonSettings">
+            <summary>
+            Configuration object for the mic button appearance and behavior.
+            Defines the button text, icons, position, and styling for both start and stop states.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.CssClass">
+            <summary>
+            Applies custom CSS classes to the speech-to-text component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.Disabled">
+            <summary>
+            Specifies whether the speech-to-text control is disabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.Enable">
+            <summary>
+            Specifies whether speech-to-text functionality is enabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.Lang">
+            <summary>
+            Specifies the language for speech recognition using ISO language codes.
+            </summary>
+            <value>
+            The default value is "en-US"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.ListeningState">
+            <summary>
+            Indicates whether the component is currently listening.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.ShowTooltip">
+            <summary>
+            Specifies whether to show tooltip for the mic button.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.TooltipSettings">
+            <summary>
+            Configuration object for tooltip appearance and behavior.
+            Defines the tooltip text and position for both listening and stop states.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.Transcript">
+            <summary>
+            Stores the recognized speech transcript.
+            This property is read-only and updated when speech recognition results are received.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewSpeechToTextSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.InputText">
+            <summary>
+            Specifies the text content to be converted into speech.
+            Accepts plain string input for synthesis.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.Language">
+            <summary>
+            Specifies the language used for text-to-speech synthesis.
+            Accepts valid ISO language codes such as 'en-US', 'fr-FR', or 'de-DE'.
+            </summary>
+            <value>
+            The default value is "en-US"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.SpeechPitch">
+            <summary>
+            Specifies the pitch of the synthesized voice.
+            Accepts numeric values typically between 0 (low) and 2 (high).
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.SpeechRate">
+            <summary>
+            Specifies the speaking rate of the synthesized voice.
+            Accepts numeric values typically between 0.1 (slow) and 10 (fast).
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.Voice">
+            <summary>
+            Specifies the voice used for speech synthesis.
+            Must be a valid SpeechSynthesisVoice from speechSynthesis.getVoices().
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.Volume">
+            <summary>
+            Specifies the volume level of the synthesized voice.
+            Accepts numeric values between 0 (mute) and 1 (maximum).
+            </summary>
+            <value>
+            The default value is 1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTextToSpeechSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettings.ItemClicked">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items in the component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettings.IsComplex">
+            <exclude/>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettings.BeforeReport" -->
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettings.Enable">
+            <summary>
+            Enables telemetry reporting for AI interactions.
+            Accepts true to capture reports or false to disable telemetry.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettings.Metrics">
+            <summary>
+            Specifies which telemetry metrics are included in reports.
+            Accepts one or more values from the TelemetryMetric type.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.AIAssistViewTelemetrySettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.AttachmentSettings">
+            <summary>
+            Specifies the configuration options for attachment handling.
+             Includes save URL, allowed file types, and maximum file size.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.AutoScrollToBottom">
+            <summary>
+            Specifies whether the UI should automatically scroll to the bottom when a new message is added to the Chat UI component.
+            When set to `true`, the chat will automatically scroll to display the latest message, ensuring that users can see new messages without manual intervention.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.CssClass">
+            <summary>
+            Specifies custom CSS classes for the Chat UI component.
+            This property enables the application of additional styling options to customize the visual appearance of the chat interface.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.EmptyChatTemplate">
+            <summary>
+            Specifies the template for rendering the empty state of the Chat UI component.
+            This property can accept either a string or a function to customize the appearance when there are no messages to display in the chat.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.EnableAttachments">
+            <summary>
+            Specifies whether the attachments is enabled in the Chat UI component.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.EnableCompactMode">
+            <summary>
+            Enables the compact mode layout in the Chat UI component.
+            When enabled, all messages are aligned to the left side regardless of the sender, creating a simplified chat view.
+            This mode is useful for dense group conversations or compact displays (e.g., mobile,embedded).
+            Example: `compactMode: true`
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.FooterTemplate">
+            <summary>
+            Specifies the template for the footer area in the Chat UI component.
+            Defines the content or layout used to render the footer, which can be provided as a string or a function.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.HeaderIconCss">
+            <summary>
+            Specifies the CSS class for the header icon in the Chat UI component.
+            This property allows for custom styling of the header icon.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.HeaderText">
+            <summary>
+            Specifies the header text to be displayed in the Chat UI component.
+            This property defines the text that appears in the header, which can indicate the current participant's username or the group name, providing context for the conversation.
+            </summary>
+            <value>
+            The default value is "Chat"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.HeaderToolbar">
+            <summary>
+            Specifies the header toolbar settings for the Chat UI component.
+            Represents the configuration for toolbar items and actions within the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.Height">
+            <summary>
+            Specifies the height of the Chat UI component.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.LoadOnDemand">
+            <summary>
+            Enables on-demand loading of messages, typically triggered as the user scrolls through the chat history.
+            When set to `true`, older messages will load progressively, improving performance for large message histories by avoiding initial loading of all messages.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.MentionTriggerChar">
+            <summary>
+            Specifies the character that triggers the @mention suggestion popup in the chat input.
+            The trigger character must be a single character, such as '@' or '#', and is case-sensitive in the input.
+            </summary>
+            <value>
+            The default value is "@"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.MentionUsers">
+            <summary>
+            Specifies the list of users available for mention in the chat UI.
+            This property defines an array of user objects that populate the @mention suggestion popup when the mention trigger character is typed.
+            When typing the `mentionTriggerChar` (e.g., '@') followed by characters filters this list to show matching users.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.MessageTemplate">
+            <summary>
+            Specifies the template for rendering individual messages in the Chat UI component.
+            This property can accept either a string or a function to customize the appearance of messages. The template context includes message and index.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.MessageToolbarSettings">
+            <summary>
+            Specifies the settings for the message toolbar in the Chat UI component.
+            Configures the toolbar options associated with each message such as Reply, Forward, Copy, Pin, and Delete.
+            If 'items' is not provided, default toolbar actions ['Copy', 'Reply', 'Pin', 'Delete'] will be rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.Messages">
+            <summary>
+            Specifies a collection of messages within the Chat UI component.
+            Each message is represented by a MessageModel object, containing properties such as text, author, timestamp, and status.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.Placeholder">
+            <summary>
+            Specifies the placeholder text for the message input textarea in the Chat UI component.
+            </summary>
+            <value>
+            The default value is "Type your message…"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.ShowFooter">
+            <summary>
+            Specifies whether to show or hide footer in the Chat UI component.
+            When set to `true`, the footer will be visible in the Chat UI component. If `false`, the footer will be hidden.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.ShowHeader">
+            <summary>
+            Specifies whether the header is displayed in the Chat UI component.
+            This property controls the visibility of the header, allowing users to show or hide it as needed.
+            When set to `false`, the header will be hidden from view.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.ShowTimeBreak">
+            <summary>
+            Specifies whether time breaks are enabled for grouping chat messages by date.
+            When set to `true`, messages will be grouped based on their timestamp, creating date-wise separators within the chat.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.ShowTimeStamp">
+            <summary>
+            Specifies whether timestamps are displayed alongside each message in the Chat UI component.
+            When set to true, timestamps will appear with each message, helping users track the timing of conversations.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.SuggestionTemplate">
+            <summary>
+            Specifies the template for rendering suggestion items in the Chat UI component.
+            Defines the content or layout used to render suggestion items, and can be either a string or a function.
+            The template context includes the index and suggestion text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.Suggestions">
+            <summary>
+            Specifies the list of message suggestions displayed above the input textarea in the Chat UI component.
+            This property represents an array of suggestions that can assist the user in composing messages, providing quick replies.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.TimeBreakTemplate">
+            <summary>
+            Defines a custom template for rendering time breaks in the Chat UI component.
+            Accepts a string or function that formats the appearance of date-based separators, allowing customization of how messages are visually grouped by date.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.TimeStampFormat">
+            <summary>
+            Specifies the format of the value that to be displayed in component.
+            By default, the format will be set based on the culture. You can set the format to "format:'dd/MM/yyyy hh:mm a'" in string.
+            </summary>
+            <value>
+            The default value is "dd/MM/yyyy hh:mm a"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.TypingUsers">
+            <summary>
+            Specifies a list of users who are currently typing in the chat.
+            This property is updated to indicate active participants typing responses.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.TypingUsersTemplate">
+            <summary>
+            Template for displaying users currently typing in the chat interface.
+            Accepts a string or function to customize the display format.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.User">
+            <summary>
+            Represents the current user interacting with the Chat UI.
+            Uses the `UserModel` object, which contains current user information.
+            Messages from the current user are displayed on the right side of the Chat UI for differentiation from other participants.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.Width">
+            <summary>
+            Specifies the width of the Chat UI component.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.AttachmentRemoved">
+            <summary>
+            Fires when an attachment is removed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.AttachmentUploadFailure">
+            <summary>
+            Fires when an attachment upload fails.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.AttachmentUploadSuccess">
+            <summary>
+            Fires when an attachment is uploaded successfully.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.BeforeAttachmentUpload">
+            <summary>
+             Fires before an attachment upload begins.
+             Allows inspection or cancellation of the upload process.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.Created">
+            <summary>
+            Event triggers when the component is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.MentionSelect">
+            <summary>
+            Triggered when a user selects a mention from the suggestion popup in the chat UI.
+            This event provides details about the selected user and the current message text, allowing developers to handle mention-related logic, such as custom notifications or validation.
+            The `cancel` property in the event arguments can be set to `true` to prevent the default behavior of inserting the mention into the input field.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.MessageSend">
+            <summary>
+            Event triggered when a message is about to be sent in the Chat UI component.
+            This event allows for cancelling the send action if needed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.UserTyping">
+            <summary>
+            Event triggered when the user is typing a message in the Chat UI component.
+            This event provides updates on the user's typing status.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUI.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.AttachmentSettings(Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings)">
+            <summary>
+            Specifies the configuration options for attachment handling.
+             Includes save URL, allowed file types, and maximum file size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.AutoScrollToBottom(System.Boolean)">
+            <summary>
+            Specifies whether the UI should automatically scroll to the bottom when a new message is added to the Chat UI component.
+            When set to `true`, the chat will automatically scroll to display the latest message, ensuring that users can see new messages without manual intervention.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.CssClass(System.String)">
+            <summary>
+            Specifies custom CSS classes for the Chat UI component.
+            This property enables the application of additional styling options to customize the visual appearance of the chat interface.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.EmptyChatTemplate(System.String)">
+            <summary>
+            Specifies the template for rendering the empty state of the Chat UI component.
+            This property can accept either a string or a function to customize the appearance when there are no messages to display in the chat.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.EnableAttachments(System.Boolean)">
+            <summary>
+            Specifies whether the attachments is enabled in the Chat UI component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.EnableCompactMode(System.Boolean)">
+            <summary>
+            Enables the compact mode layout in the Chat UI component.
+            When enabled, all messages are aligned to the left side regardless of the sender, creating a simplified chat view.
+            This mode is useful for dense group conversations or compact displays (e.g., mobile,embedded).
+            Example: `compactMode: true`
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.FooterTemplate(System.String)">
+            <summary>
+            Specifies the template for the footer area in the Chat UI component.
+            Defines the content or layout used to render the footer, which can be provided as a string or a function.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.HeaderIconCss(System.String)">
+            <summary>
+            Specifies the CSS class for the header icon in the Chat UI component.
+            This property allows for custom styling of the header icon.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.HeaderText(System.String)">
+            <summary>
+            Specifies the header text to be displayed in the Chat UI component.
+            This property defines the text that appears in the header, which can indicate the current participant's username or the group name, providing context for the conversation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.HeaderToolbar(Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettings)">
+            <summary>
+            Specifies the header toolbar settings for the Chat UI component.
+            Represents the configuration for toolbar items and actions within the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the Chat UI component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.LoadOnDemand(System.Boolean)">
+            <summary>
+            Enables on-demand loading of messages, typically triggered as the user scrolls through the chat history.
+            When set to `true`, older messages will load progressively, improving performance for large message histories by avoiding initial loading of all messages.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.MentionTriggerChar(System.String)">
+            <summary>
+            Specifies the character that triggers the @mention suggestion popup in the chat input.
+            The trigger character must be a single character, such as '@' or '#', and is case-sensitive in the input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.MentionUsers(System.Collections.Generic.List{Syncfusion.EJ2.InteractiveChat.ChatUIUser})">
+            <summary>
+            Specifies the list of users available for mention in the chat UI.
+            This property defines an array of user objects that populate the @mention suggestion popup when the mention trigger character is typed.
+            When typing the `mentionTriggerChar` (e.g., '@') followed by characters filters this list to show matching users.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.MessageTemplate(System.String)">
+            <summary>
+            Specifies the template for rendering individual messages in the Chat UI component.
+            This property can accept either a string or a function to customize the appearance of messages. The template context includes message and index.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.MessageToolbarSettings(Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettings)">
+            <summary>
+            Specifies the settings for the message toolbar in the Chat UI component.
+            Configures the toolbar options associated with each message such as Reply, Forward, Copy, Pin, and Delete.
+            If 'items' is not provided, default toolbar actions ['Copy', 'Reply', 'Pin', 'Delete'] will be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.Messages(System.Collections.Generic.List{Syncfusion.EJ2.InteractiveChat.ChatUIMessage})">
+            <summary>
+            Specifies a collection of messages within the Chat UI component.
+            Each message is represented by a MessageModel object, containing properties such as text, author, timestamp, and status.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text for the message input textarea in the Chat UI component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.ShowFooter(System.Boolean)">
+            <summary>
+            Specifies whether to show or hide footer in the Chat UI component.
+            When set to `true`, the footer will be visible in the Chat UI component. If `false`, the footer will be hidden.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.ShowHeader(System.Boolean)">
+            <summary>
+            Specifies whether the header is displayed in the Chat UI component.
+            This property controls the visibility of the header, allowing users to show or hide it as needed.
+            When set to `false`, the header will be hidden from view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.ShowTimeBreak(System.Boolean)">
+            <summary>
+            Specifies whether time breaks are enabled for grouping chat messages by date.
+            When set to `true`, messages will be grouped based on their timestamp, creating date-wise separators within the chat.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.ShowTimeStamp(System.Boolean)">
+            <summary>
+            Specifies whether timestamps are displayed alongside each message in the Chat UI component.
+            When set to true, timestamps will appear with each message, helping users track the timing of conversations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.SuggestionTemplate(System.String)">
+            <summary>
+            Specifies the template for rendering suggestion items in the Chat UI component.
+            Defines the content or layout used to render suggestion items, and can be either a string or a function.
+            The template context includes the index and suggestion text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.Suggestions(System.String[])">
+            <summary>
+            Specifies the list of message suggestions displayed above the input textarea in the Chat UI component.
+            This property represents an array of suggestions that can assist the user in composing messages, providing quick replies.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.TimeBreakTemplate(System.String)">
+            <summary>
+            Defines a custom template for rendering time breaks in the Chat UI component.
+            Accepts a string or function that formats the appearance of date-based separators, allowing customization of how messages are visually grouped by date.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.TimeStampFormat(System.String)">
+            <summary>
+            Specifies the format of the value that to be displayed in component.
+            By default, the format will be set based on the culture. You can set the format to "format:'dd/MM/yyyy hh:mm a'" in string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.TypingUsers(System.Collections.Generic.List{Syncfusion.EJ2.InteractiveChat.ChatUIUser})">
+            <summary>
+            Specifies a list of users who are currently typing in the chat.
+            This property is updated to indicate active participants typing responses.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.TypingUsersTemplate(System.String)">
+            <summary>
+            Template for displaying users currently typing in the chat interface.
+            Accepts a string or function to customize the display format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.User(Syncfusion.EJ2.InteractiveChat.ChatUIUser)">
+            <summary>
+            Represents the current user interacting with the Chat UI.
+            Uses the `UserModel` object, which contains current user information.
+            Messages from the current user are displayed on the right side of the Chat UI for differentiation from other participants.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the Chat UI component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.AttachmentRemoved(System.String)">
+            <summary>
+            Fires when an attachment is removed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.AttachmentUploadFailure(System.String)">
+            <summary>
+            Fires when an attachment upload fails.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.AttachmentUploadSuccess(System.String)">
+            <summary>
+            Fires when an attachment is uploaded successfully.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.BeforeAttachmentUpload(System.String)">
+            <summary>
+             Fires before an attachment upload begins.
+             Allows inspection or cancellation of the upload process.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.Created(System.String)">
+            <summary>
+            Event triggers when the component is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.MentionSelect(System.String)">
+            <summary>
+            Triggered when a user selects a mention from the suggestion popup in the chat UI.
+            This event provides details about the selected user and the current message text, allowing developers to handle mention-related logic, such as custom notifications or validation.
+            The `cancel` property in the event arguments can be set to `true` to prevent the default behavior of inserting the mention into the input field.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.MessageSend(System.String)">
+            <summary>
+            Event triggered when a message is about to be sent in the Chat UI component.
+            This event allows for cancelling the send action if needed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIBuilder.UserTyping(System.String)">
+            <summary>
+            Event triggered when the user is typing a message in the Chat UI component.
+            This event provides updates on the user's typing status.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.AttachmentClick(System.String)">
+            <summary>
+            Event raised when a attachment item is clicked in the Chat UI component wither before sending or after the attachment is sent.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.AllowedFileTypes(System.String)">
+            <summary>
+            Specifies the allowed file types for attachments.
+            Accepts a comma-separated string (e.g., ".jpg,.png").
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.AttachmentTemplate(System.String)">
+            <summary>
+            Specifies a custom template for rendering attachments in footer.
+            Accepts a string or function to define the HTML structure or rendering logic for attachments (e.g., thumbnails, icons, file metadata).
+            If not provided, the default attachments will be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.EnableDragAndDrop(System.Boolean)">
+            <summary>
+            Specifies whether drag and drop is enabled for attachments.
+            Allows users to drag files into the upload area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum file size (in bytes) for attachments.
+            Prevents uploading files larger than this size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.MaximumCount(System.Double)">
+            <summary>
+            Specifies the maximum number of attachments allowed per message.
+            Limits the number of files that can be uploaded and attached to a single message.
+            Must be a positive integer.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.Path(System.String)">
+            <summary>
+            Specifies the path for storing and displaying images.
+            If both `saveFormat` and `path` are configured, the `path` property takes priority.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.PreviewTemplate(System.String)">
+            <summary>
+            Specifies a custom template for rendering attachment previews.
+            Accepts a string or function to define the HTML structure or rendering logic for attachment previews (e.g., thumbnails, icons, file metadata).
+            If not provided, the default preview will be rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.RemoveUrl(System.String)">
+            <summary>
+            Specifies the URL to remove the files from the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.SaveFormat(Syncfusion.EJ2.InteractiveChat.SaveFormat)">
+            <summary>
+             Specifies the format in which the attachment will be saved.
+             Accepts values such as 'Blob' or other supported formats.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettingsBuilder.SaveUrl(System.String)">
+            <summary>
+            Specifies the URL to save the uploaded files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.AttachedFile(System.Object)">
+            <summary>
+            Specifies the list of files attached within the Chat UI.
+            This property accepts an array of FileInfo objects that represent the files to be attached.
+            By providing these files, they will be rendered during the initial rendering of the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.Author(System.Object)">
+            <summary>
+            Specifies the author of the message in the Chat UI component.
+            This property references a `UserModel` object that contains details about the user who sent the message.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.Id(System.String)">
+            <summary>
+            Specifies the unique identifier for each message sent in the Chat UI component.
+            Represents a string that uniquely identifies a message for tracking and managing individual messages within the chat.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.IsForwarded(System.Boolean)">
+            <summary>
+            Specifies whether the message has been forwarded.
+            When set to true, the message is visually marked as forwarded.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.IsPinned(System.Boolean)">
+            <summary>
+            Specifies whether the message is pinned.
+            When set to true, the message will be visually highlighted and can appear in the pinned messages section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.MentionUsers(System.Object)">
+            <summary>
+            Represents an array of users mentioned in the message.
+            This field contains the list of users referenced via the @mention feature in the message text, populated when mentions are selected from the suggestion popup.
+            The field is optional and defaults to an empty array if no mentions are included in the message.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.ReplyTo(System.Object)">
+            <summary>
+            Specifies the reference to the original message when this message is a reply.
+            Contains the `MessageReplyModel` of the message being replied to.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.Status(System.Object)">
+            <summary>
+            Specifies the status of the message in the Chat UI component.
+            Represents the current status of the message, such as sent, received, or read. It helps in tracking the messages within the chat component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.Text(System.String)">
+            <summary>
+            Represents the content of the message sent by a user in the Chat UI component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.TimeStamp(System.Object)">
+            <summary>
+            Specifies the timestamp of when the message was sent.
+            This property holds a `Date` object that represents the exact time the message was created, providing context to the conversation flow.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageBuilder.TimeStampFormat(System.String)">
+            <summary>
+            Specifies the format of the timestamp for displaying the message's sending time.
+            By default, the format is set based on the culture of the application.
+            You can customize the format using a specific pattern, such as "'dd/MM/yyyy hh:mm'" in string format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettingsBuilder.ItemClicked(System.String)">
+            <summary>
+            Event raised when a toolbar item is clicked in the message toolbar of the Chat UI component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items in the message toolbar of the Chat UI component.
+            Represents an array of items that are rendered in the toolbar, allowing for customization and interaction within the response section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the message toolbar in the Chat UI component.
+            Represents the width of the toolbar, which can be defined using various CSS units and values such as 'auto', '100%', or pixel-based measurements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettingsBuilder.ItemClicked(System.String)">
+            <summary>
+            Event raised when a toolbar item is clicked in the component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items in the component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIUserBuilder.AvatarBgColor(System.String)">
+            <summary>
+            Defines the background color for the user's avatar in the Chat UI component.
+            This property accepts a color in hexadecimal format (e.g., `#FFFFFF` for white), allowing for custom styling of the avatar's background.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIUserBuilder.AvatarUrl(System.String)">
+            <summary>
+            Specifies the URL of the user's avatar image.
+            If the URL is not provided, the user's first and last name initial letters will be used as the avatar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIUserBuilder.CssClass(System.String)">
+            <summary>
+            Represents additional CSS classes to style the user's messages in the Chat UI component.
+            This property allows for custom styling by accepting one or more class names as a string.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIUserBuilder.Id(System.String)">
+            <summary>
+            Specifies the unique identifier for each user in the Chat UI component.
+            Represents a string that uniquely identifies a user for tracking and managing individual users within the chat.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIUserBuilder.StatusIconCss(System.String)">
+            <summary>
+            Specifies the CSS class for the status bar icon in the Chat UI component.
+            This allows customization of the status icon's appearance using custom styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIUserBuilder.User(System.String)">
+            <summary>
+            Represents the display name of the user in the Chat UI component.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.AttachmentClick">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.AllowedFileTypes">
+            <summary>
+            Specifies the allowed file types for attachments.
+            Accepts a comma-separated string (e.g., ".jpg,.png").
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.AttachmentTemplate">
+            <summary>
+            Specifies a custom template for rendering attachments in footer.
+            Accepts a string or function to define the HTML structure or rendering logic for attachments (e.g., thumbnails, icons, file metadata).
+            If not provided, the default attachments will be rendered.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.EnableDragAndDrop">
+            <summary>
+            Specifies whether drag and drop is enabled for attachments.
+            Allows users to drag files into the upload area.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum file size (in bytes) for attachments.
+            Prevents uploading files larger than this size.
+            </summary>
+            <value>
+            The default value is 30000000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.MaximumCount">
+            <summary>
+            Specifies the maximum number of attachments allowed per message.
+            Limits the number of files that can be uploaded and attached to a single message.
+            Must be a positive integer.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.Path">
+            <summary>
+            Specifies the path for storing and displaying images.
+            If both `saveFormat` and `path` are configured, the `path` property takes priority.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.PreviewTemplate">
+            <summary>
+            Specifies a custom template for rendering attachment previews.
+            Accepts a string or function to define the HTML structure or rendering logic for attachment previews (e.g., thumbnails, icons, file metadata).
+            If not provided, the default preview will be rendered.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.RemoveUrl">
+            <summary>
+            Specifies the URL to remove the files from the server.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.SaveFormat">
+            <summary>
+             Specifies the format in which the attachment will be saved.
+             Accepts values such as 'Blob' or other supported formats.
+            </summary>
+            <value>
+            The default value is SaveFormat.Blob
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.SaveUrl">
+            <summary>
+            Specifies the URL to save the uploaded files.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIFileAttachmentSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.IsChild">
+            <exclude/> 
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.AttachedFile">
+            <summary>
+            Specifies the list of files attached within the Chat UI.
+            This property accepts an array of FileInfo objects that represent the files to be attached.
+            By providing these files, they will be rendered during the initial rendering of the component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.Author">
+            <summary>
+            Specifies the author of the message in the Chat UI component.
+            This property references a `UserModel` object that contains details about the user who sent the message.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.Id">
+            <summary>
+            Specifies the unique identifier for each message sent in the Chat UI component.
+            Represents a string that uniquely identifies a message for tracking and managing individual messages within the chat.
+            </summary>
+            <value>
+            The default value is "'"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.IsForwarded">
+            <summary>
+            Specifies whether the message has been forwarded.
+            When set to true, the message is visually marked as forwarded.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.IsPinned">
+            <summary>
+            Specifies whether the message is pinned.
+            When set to true, the message will be visually highlighted and can appear in the pinned messages section.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.MentionUsers">
+            <summary>
+            Represents an array of users mentioned in the message.
+            This field contains the list of users referenced via the @mention feature in the message text, populated when mentions are selected from the suggestion popup.
+            The field is optional and defaults to an empty array if no mentions are included in the message.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.ReplyTo">
+            <summary>
+            Specifies the reference to the original message when this message is a reply.
+            Contains the `MessageReplyModel` of the message being replied to.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.Status">
+            <summary>
+            Specifies the status of the message in the Chat UI component.
+            Represents the current status of the message, such as sent, received, or read. It helps in tracking the messages within the chat component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.Text">
+            <summary>
+            Represents the content of the message sent by a user in the Chat UI component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.TimeStamp">
+            <summary>
+            Specifies the timestamp of when the message was sent.
+            This property holds a `Date` object that represents the exact time the message was created, providing context to the conversation flow.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.TimeStampFormat">
+            <summary>
+            Specifies the format of the timestamp for displaying the message's sending time.
+            By default, the format is set based on the culture of the application.
+            You can customize the format using a specific pattern, such as "'dd/MM/yyyy hh:mm'" in string format.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessage.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessages.IsCollection">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.ChatUIMessages.GetList">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessages.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettings.ItemClicked">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items in the message toolbar of the Chat UI component.
+            Represents an array of items that are rendered in the toolbar, allowing for customization and interaction within the response section.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettings.Width">
+            <summary>
+            Specifies the width of the message toolbar in the Chat UI component.
+            Represents the width of the toolbar, which can be defined using various CSS units and values such as 'auto', '100%', or pixel-based measurements.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIMessageToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettings.ItemClicked">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items in the component.
+            Represents the list of items to be displayed in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.AvatarBgColor">
+            <summary>
+            Defines the background color for the user's avatar in the Chat UI component.
+            This property accepts a color in hexadecimal format (e.g., `#FFFFFF` for white), allowing for custom styling of the avatar's background.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.AvatarUrl">
+            <summary>
+            Specifies the URL of the user's avatar image.
+            If the URL is not provided, the user's first and last name initial letters will be used as the avatar.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.CssClass">
+            <summary>
+            Represents additional CSS classes to style the user's messages in the Chat UI component.
+            This property allows for custom styling by accepting one or more class names as a string.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.Id">
+            <summary>
+            Specifies the unique identifier for each user in the Chat UI component.
+            Represents a string that uniquely identifies a user for tracking and managing individual users within the chat.
+            </summary>
+            <value>
+            The default value is "'"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.StatusIconCss">
+            <summary>
+            Specifies the CSS class for the status bar icon in the Chat UI component.
+            This allows customization of the status icon's appearance using custom styles.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.User">
+            <summary>
+            Represents the display name of the user in the Chat UI component.
+            </summary>
+            <value>
+            The default value is "Default"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.ChatUIUser.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings.ItemSelect">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings.Commands">
+            <summary>
+            Specifies the collection of command items displayed in the command menu.
+            Specifies the items shown for quick selection in the prompt toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings.PopupHeight">
+            <summary>
+            Specifies the height of the command menu popup.
+            Specifies a CSS height value such as 'auto', '240px', or '50%'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings.PopupWidth">
+            <summary>
+            SSpecifies the width of the command menu popup.
+            Specifies a CSS width value such as '320px' or '40%'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.CommandSettings">
+            <summary>
+            Specifies the configuration for available AI commands and suggestions.
+            Specifies options such as enabling/disabling commands and customizing suggestion behavior.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.CssClass">
+            <summary>
+            Specifies one or more custom CSS class names for the root element of the component.
+            Specifies multiple classes as a space-separated list.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.EditorTemplate">
+            <summary>
+            Specifies a custom template (string or function) for rendering the prompt input area.
+            Specifies a string template or a function that returns the editor UI markup.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.EnableRtl">
+            <summary>
+            Specifies whether right-to-left (RTL) text direction is enabled for the component.
+            Specifies true to render UI elements and text in RTL layout.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.EnableStreaming">
+            <summary>
+            Specifies whether the prompt response need to be added through streaming in the component.
+            By default the response is not streamed and default value is false
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.InlineToolbarSettings">
+            <summary>
+            Specifies the configuration for the toolbar displayed in the inline prompt input.
+            Specifies buttons, shortcuts, and behaviors available while composing the prompt.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Locale">
+            <summary>
+            Specifies the locale code used for UI text localization.
+            Specifies culture codes such as 'en-US' or 'ta-IN'.
+            </summary>
+            <value>
+            The default value is "en-US"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Placeholder">
+            <summary>
+            Specifies the placeholder text displayed when the prompt input is empty.
+             Specifies helper text to guide the user on what to ask or generate.
+            </summary>
+            <value>
+            The default value is "Ask or generate AI content.."
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.PopupHeight">
+            <summary>
+            Specifies the height of the popup container.
+            Specifies a value in CSS units (px, %, rem, vh, etc.) or a number in pixels.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.PopupWidth">
+            <summary>
+            Specifies the width of the popup container.
+            Specifies a value in CSS units (px, %, rem, vw, etc.) or a number in pixels.
+            </summary>
+            <value>
+            The default value is "400px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Prompt">
+            <summary>
+            Specifies the current text value of the prompt input field.
+            Specifies the content that will be used to generate the AI response.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Prompts">
+            <summary>
+            Specifies the collection of prompts and their corresponding responses.
+            Specifies an array of PromptModel objects used to render the history.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.RelateTo">
+            <summary>
+            Specifies the element relative to which the InlineAIAssist popup is positioned.
+            Accepts a CSS selector string (e.g., '#id' or '.class') or an HTMLElement.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.ResponseMode">
+            <summary>
+            Specifies how the AI response is displayed.
+            'Inline' renders at the caret position; 'Popup' shows above the prompt.
+            </summary>
+            <value>
+            The default value is ResponseMode.Popup
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.ResponseSettings">
+            <summary>
+            Specifies the configuration for the toolbar displayed with the generated response.
+            Specifies buttons, actions, and behaviors applied to the response area.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.ResponseTemplate">
+            <summary>
+            Specifies a custom template (string or function) for rendering AI-generated response content.
+            Specifies that a function receives a ResponseTemplateContext and returns markup or text.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.SpeechToTextSettings">
+            <summary>
+            Specifies the configuration for the Speech-to-Text (voice input) feature in the inline prompt input.
+            When `enable` is `true`, a microphone button is rendered in the footer toolbar and the Syncfusion
+            `SpeechToText` control from `@syncfusion/ej2-inputs` is initialized to capture spoken prompts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Target">
+            <summary>
+            Specifies the element or CSS selector where the InlineAIAssist will be appended.
+            Accepts either a CSS selector string (e.g., '.container' or '#id') or an HTMLElement.
+            Defaults to document.body.
+            </summary>
+            <value>
+            The default value is "body"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.ZIndex">
+            <summary>
+            Specifies the z-index value applied to the popup or overlay layer.
+            Specifies a higher value to ensure the component appears above surrounding UI.
+            </summary>
+            <value>
+            The default value is 1000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Close">
+            <summary>
+            Triggers when the popup or inline response area is closed or hidden.
+            Occurs on cancel, Escape key, outside click, or after response insertion.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Created">
+            <summary>
+            Event triggers when the component is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.Open">
+            <summary>
+            Triggers when the popup or inline response area becomes visible.
+            Use this event to set focus, measure layout, or run analytics.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.PromptRequest">
+            <summary>
+            Triggers when the user submits a prompt by pressing Enter or clicking Generate.
+            Use this event to perform the AI request, update UI, or cancel the default processing.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssist.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.CommandSettings(Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettings)">
+            <summary>
+            Specifies the configuration for available AI commands and suggestions.
+            Specifies options such as enabling/disabling commands and customizing suggestion behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.CssClass(System.String)">
+            <summary>
+            Specifies one or more custom CSS class names for the root element of the component.
+            Specifies multiple classes as a space-separated list.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.EditorTemplate(System.String)">
+            <summary>
+            Specifies a custom template (string or function) for rendering the prompt input area.
+            Specifies a string template or a function that returns the editor UI markup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Specifies whether right-to-left (RTL) text direction is enabled for the component.
+            Specifies true to render UI elements and text in RTL layout.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.EnableStreaming(System.Boolean)">
+            <summary>
+            Specifies whether the prompt response need to be added through streaming in the component.
+            By default the response is not streamed and default value is false
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.InlineToolbarSettings(Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettings)">
+            <summary>
+            Specifies the configuration for the toolbar displayed in the inline prompt input.
+            Specifies buttons, shortcuts, and behaviors available while composing the prompt.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Locale(System.String)">
+            <summary>
+            Specifies the locale code used for UI text localization.
+            Specifies culture codes such as 'en-US' or 'ta-IN'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text displayed when the prompt input is empty.
+             Specifies helper text to guide the user on what to ask or generate.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.PopupHeight(System.String)">
+            <summary>
+            Specifies the height of the popup container.
+            Specifies a value in CSS units (px, %, rem, vh, etc.) or a number in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.PopupWidth(System.String)">
+            <summary>
+            Specifies the width of the popup container.
+            Specifies a value in CSS units (px, %, rem, vw, etc.) or a number in pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Prompt(System.String)">
+            <summary>
+            Specifies the current text value of the prompt input field.
+            Specifies the content that will be used to generate the AI response.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Prompts(System.Object)">
+            <summary>
+            Specifies the collection of prompts and their corresponding responses.
+            Specifies an array of PromptModel objects used to render the history.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.RelateTo(System.String)">
+            <summary>
+            Specifies the element relative to which the InlineAIAssist popup is positioned.
+            Accepts a CSS selector string (e.g., '#id' or '.class') or an HTMLElement.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.ResponseMode(Syncfusion.EJ2.InteractiveChat.ResponseMode)">
+            <summary>
+            Specifies how the AI response is displayed.
+            'Inline' renders at the caret position; 'Popup' shows above the prompt.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.ResponseSettings(Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettings)">
+            <summary>
+            Specifies the configuration for the toolbar displayed with the generated response.
+            Specifies buttons, actions, and behaviors applied to the response area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.ResponseTemplate(System.String)">
+            <summary>
+            Specifies a custom template (string or function) for rendering AI-generated response content.
+            Specifies that a function receives a ResponseTemplateContext and returns markup or text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.SpeechToTextSettings(Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings)">
+            <summary>
+            Specifies the configuration for the Speech-to-Text (voice input) feature in the inline prompt input.
+            When `enable` is `true`, a microphone button is rendered in the footer toolbar and the Syncfusion
+            `SpeechToText` control from `@syncfusion/ej2-inputs` is initialized to capture spoken prompts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Target(System.String)">
+            <summary>
+            Specifies the element or CSS selector where the InlineAIAssist will be appended.
+            Accepts either a CSS selector string (e.g., '.container' or '#id') or an HTMLElement.
+            Defaults to document.body.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.ZIndex(System.Double)">
+            <summary>
+            Specifies the z-index value applied to the popup or overlay layer.
+            Specifies a higher value to ensure the component appears above surrounding UI.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Close(System.String)">
+            <summary>
+            Triggers when the popup or inline response area is closed or hidden.
+            Occurs on cancel, Escape key, outside click, or after response insertion.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Created(System.String)">
+            <summary>
+            Event triggers when the component is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.Open(System.String)">
+            <summary>
+            Triggers when the popup or inline response area becomes visible.
+            Use this event to set focus, measure layout, or run analytics.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistBuilder.PromptRequest(System.String)">
+            <summary>
+            Triggers when the user submits a prompt by pressing Enter or clicking Generate.
+            Use this event to perform the AI request, update UI, or cancel the default processing.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettingsBuilder.ItemSelect(System.String)">
+            <summary>
+            Triggers when a command item is selected in the command menu popup.
+            Use this event to apply the command, modify the prompt, or cancel default behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettingsBuilder.Commands(System.Object)">
+            <summary>
+            Specifies the collection of command items displayed in the command menu.
+            Specifies the items shown for quick selection in the prompt toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettingsBuilder.PopupHeight(System.String)">
+            <summary>
+            Specifies the height of the command menu popup.
+            Specifies a CSS height value such as 'auto', '240px', or '50%'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistCommandSettingsBuilder.PopupWidth(System.String)">
+            <summary>
+            SSpecifies the width of the command menu popup.
+            Specifies a CSS width value such as '320px' or '40%'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettingsBuilder.ItemClick(System.String)">
+            <summary>
+            Triggers when a toolbar item is clicked in the response toolbar.
+            Use this event to handle the action, update UI, or cancel default behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items rendered in the response toolbar.
+            Specifies an array of ToolbarItemModel objects used for customization and interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettingsBuilder.ToolbarPosition(Syncfusion.EJ2.InteractiveChat.ToolbarPosition)">
+            <summary>
+            Specifies the position of the footer toolbar in the editor.
+            This property determines whether the toolbar is rendered inline with the content or at the bottom of the edit area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettingsBuilder.ItemSelect(System.String)">
+            <summary>
+            Triggers when a toolbar item is clicked in the response toolbar.
+            Use this event to handle the action, update UI, or cancel default behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the collection of toolbar items rendered in the response toolbar.
+            Specifies an array of ResponseItemModel objects for customization and interaction.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettings.ItemClick">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items rendered in the response toolbar.
+            Specifies an array of ToolbarItemModel objects used for customization and interaction.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettings.ToolbarPosition">
+            <summary>
+            Specifies the position of the footer toolbar in the editor.
+            This property determines whether the toolbar is rendered inline with the content or at the bottom of the edit area.
+            </summary>
+            <value>
+            The default value is ToolbarPosition.Inline
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistInlineToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.OnError">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.OnStart">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.OnStop">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.TranscriptChanged">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.AllowInterimResults">
+            <summary>
+            Specifies whether interim results should be captured during speech recognition.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.ButtonSettings">
+            <summary>
+            Configuration object for the mic button appearance and behavior.
+            Defines the button text, icons, position, and styling for both start and stop states.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.CssClass">
+            <summary>
+            Applies custom CSS classes to the speech-to-text component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.Disabled">
+            <summary>
+            Specifies whether the speech-to-text control is disabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.Enable">
+            <summary>
+            Specifies whether speech-to-text functionality is enabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.Lang">
+            <summary>
+            Specifies the language for speech recognition using ISO language codes.
+            </summary>
+            <value>
+            The default value is "en-US"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.ListeningState">
+            <summary>
+            Indicates whether the component is currently listening.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.ShowTooltip">
+            <summary>
+            Specifies whether to show tooltip for the mic button.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.TooltipSettings">
+            <summary>
+            Configuration object for tooltip appearance and behavior.
+            Defines the tooltip text and position for both listening and stop states.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.Transcript">
+            <summary>
+            Stores the recognized speech transcript.
+            This property is read-only and updated when speech recognition results are received.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.OnError(System.String)">
+            <summary>
+            Event raised when an error occurs during speech recognition.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.OnStart(System.String)">
+            <summary>
+            Event raised when speech recognition starts.
+            Triggered when the user clicks the mic button and begins speaking.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.OnStop(System.String)">
+            <summary>
+            Event raised when speech recognition stops.
+            Triggered when the user stops speaking and clicks the mic button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.TranscriptChanged(System.String)">
+            <summary>
+            Event raised when the transcript changes during speech recognition.
+            Triggered for both interim results (if enabled) and final results.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.AllowInterimResults(System.Boolean)">
+            <summary>
+            Specifies whether interim results should be captured during speech recognition.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.ButtonSettings(System.Object)">
+            <summary>
+            Configuration object for the mic button appearance and behavior.
+            Defines the button text, icons, position, and styling for both start and stop states.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.CssClass(System.String)">
+            <summary>
+            Applies custom CSS classes to the speech-to-text component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies whether the speech-to-text control is disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether speech-to-text functionality is enabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.Lang(System.String)">
+            <summary>
+            Specifies the language for speech recognition using ISO language codes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.ListeningState(System.Object)">
+            <summary>
+            Indicates whether the component is currently listening.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.ShowTooltip(System.Boolean)">
+            <summary>
+            Specifies whether to show tooltip for the mic button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.TooltipSettings(System.Object)">
+            <summary>
+            Configuration object for tooltip appearance and behavior.
+            Defines the tooltip text and position for both listening and stop states.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChat.InlineAIAssistSpeechToTextSettingsBuilder.Transcript(System.String)">
+            <summary>
+            Stores the recognized speech transcript.
+            This property is read-only and updated when speech recognition results are received.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettings.ItemSelect">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettings.Items">
+            <summary>
+            Specifies the collection of toolbar items rendered in the response toolbar.
+            Specifies an array of ResponseItemModel objects for customization and interaction.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InteractiveChat.InlineAIAssistResponseSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChat.AssistViewType">
+            <summary>
+            Specifies the type of assist view.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.InteractiveChat.AssistViewType.Assist">
+            <summary>
+            Represents the default assist view type.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.InteractiveChat.AssistViewType.Custom">
+            <summary>
+            Represents a custom assist view type.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChat.ToolbarPosition">
+            <summary>
+            Specifies the type of footer.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.InteractiveChat.ToolbarPosition.Bottom">
+            <summary>
+            Displays the toolbar at the bottom of the edit area.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.InteractiveChat.ToolbarPosition.Inline">
+            <summary>
+            Displays the toolbar inline with the content.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChat.SaveFormat">
+            <summary>
+            Specifies that the attachment will be saved as a Blob object.
+            This format is used for storing binary data.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChat.ResponseMode">
+            <summary>
+            Specifies the mode of inline ai assist.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.InteractiveChat.ResponseMode.Inline">
+            <summary>
+            Represents the inline response updates for the component.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.InteractiveChat.ResponseMode.Popup">
+            <summary>
+            Represents a popup based response update for the component.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+            <exclude />
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.AIAssistView(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular AIAssistView Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.AIAssistView(System.String,Syncfusion.EJ2.InteractiveChat.AIAssistView)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.AIAssistView(System.String,Syncfusion.EJ2.InteractiveChat.AIAssistView,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ChatUI(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular ChatUI Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ChatUI(System.String,Syncfusion.EJ2.InteractiveChat.ChatUI)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ChatUI(System.String,Syncfusion.EJ2.InteractiveChat.ChatUI,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.InlineAIAssist(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular InlineAIAssist Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.InlineAIAssist(System.String,Syncfusion.EJ2.InteractiveChat.InlineAIAssist)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.InlineAIAssist(System.String,Syncfusion.EJ2.InteractiveChat.InlineAIAssist,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.InteractiveChatExtensions">
+            <summary>
+            Extension methods for InteractiveChat components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.AIAssistView(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>AIAssistView component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.AIAssistView(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InteractiveChat.AIAssistView)">
+            <summary>AIAssistView component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.AIAssistView(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InteractiveChat.AIAssistView,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>AIAssistView component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.ChatUI(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>ChatUI component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.ChatUI(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InteractiveChat.ChatUI)">
+            <summary>ChatUI component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.ChatUI(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InteractiveChat.ChatUI,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>ChatUI component — id + Model + htmlAttr.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.InlineAIAssist(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>InlineAIAssist component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.InlineAIAssist(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InteractiveChat.InlineAIAssist)">
+            <summary>InlineAIAssist component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InteractiveChatExtensions.InlineAIAssist(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InteractiveChat.InlineAIAssist,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>InlineAIAssist component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

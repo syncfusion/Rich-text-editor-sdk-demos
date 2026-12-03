@@ -1,0 +1,1809 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.BlockEditor</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.ColorCode">
+            <summary>
+            Specifies custom background color codes organized in named groups as key-value pairs.
+            Keys represent color group names (e.g., 'Standard', 'Light', 'Dark'), and values are arrays of hex color codes to display in each group for background highlighting purposes.
+            This allows developers to create branded color palettes with organized background color categories for users to apply emphasis and visual hierarchy to content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.Columns">
+            <summary>
+            Specifies the number of columns in the background color palette grid layout.
+            This property controls how many color swatches appear per row when using palette mode. Higher values create wider grids with more columns for easier color selection.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.Default">
+            <summary>
+            Specifies the default background color to apply when users click the background color button without making a selection.
+            Accepts hex color codes (e.g., '#ffff00' for yellow). This color is used as the initial selected color in the palette for background highlighting.
+            </summary>
+            <value>
+            The default value is "#ffff00"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.Mode">
+            <summary>
+            Specifies the background color display mode for the color picker interface.
+            Set to 'Palette' to display a predefined grid of colors, or 'Picker' to display a custom color picker widget for RGB/HEX selection and custom background color creation.
+            </summary>
+            <value>
+            The default value is ColorModeType.Palette
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.ModeSwitcher">
+            <summary>
+            Specifies whether users can toggle between Palette and Picker modes in the background color interface.
+            Set to true to display a mode switcher button that allows users to switch between predefined background color palettes and custom color picker for maximum flexibility.
+            Set to false to lock the interface to a single mode defined by the mode property.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BackgroundColorSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.BeforeClose">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.BeforeOpen">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.ItemSelect">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.Enable">
+            <summary>
+            Specifies whether the block actions menu is enabled.
+            If set to `false`, the menu will not be displayed.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.EnableTooltip">
+            <summary>
+            Specifies whether the tooltip is enabled for the block action menu.
+            If set to `true`, tooltips will be displayed based on the `tooltip` property of the action item.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.Items">
+            <summary>
+            Specifies the action items in the block actions menu.
+            This defines the set of commands that appear when the menu is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.PopupHeight">
+            <summary>
+            Specifies the popup height for the action menu.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.PopupWidth">
+            <summary>
+            Specifies the popup width for the action menu.
+            </summary>
+            <value>
+            The default value is "230px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BackgroundColorSettings">
+            <summary>
+            Defines the color palette for the background color (text highlight color) toolbar command.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BlockActionMenuSettings">
+            <summary>
+            Specifies the configuration settings for the block actions menu.
+            This property allows customization of the actions menu within the editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Blocks">
+            <summary>
+            Specifies an array of block models representing the content of the editor.
+            This property holds the various blocks that make up the editor's content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.CodeBlockSettings">
+            <summary>
+            Configures settings related to code block in the editor.
+            This property utilizes the CodeBlockSettingsModel to specify various options for code block settings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.CollaborationSettings">
+            <summary>
+            Configures settings for collaborative editing using Yjs.
+            When configured, enables multiplayer editing with selective undo/redo that only affects the local user's changes.
+            The editor automatically manages Yjs bindings, undo managers, and synchronization.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.CommandMenuSettings">
+            <summary>
+            Specifies configuration options for editor commands.
+            This property allows customization of command behaviors within the editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.ContextMenuSettings">
+            <summary>
+            Specifies settings for the context menu.
+            This property configures the context menu options that appear on right-click actions.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.CssClass">
+            <summary>
+            Specifies a custom CSS class to apply to the editor.
+            This property allows for additional styling by applying a custom CSS class.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.CurrentUserId">
+            <summary>
+            Specifies the unique identifier of the currently active user.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.EnableDragAndDrop">
+            <summary>
+            Specifies whether drag and drop functionality is enabled for the blocks.
+            This property enables or disables drag-and-drop operations within the block editor.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.EnableHtmlEncode">
+            <summary>
+            Specifies whether HTML encoding is enabled.
+            This property determines if the content will be encoded to escape special HTML characters.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.EnableHtmlSanitizer">
+            <summary>
+            Specifies whether the HTML sanitizer is enabled.
+            This property determines if the HTML content will be sanitized to remove potentially harmful tags and attributes.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.FontColorSettings">
+            <summary>
+            Defines the color palette for the font color toolbar command.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Height">
+            <summary>
+            Specifies the height of the editor.
+            This property sets the height of the editor, which can be a string or number.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.ImageBlockSettings">
+            <summary>
+            Configures settings related to image block in the editor.
+            This property utilizes the ImageBlockSettingsModel to specify various options for image block settings.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.InlineToolbarSettings">
+            <summary>
+            Specifies settings for the formatting toolbar.
+            This property configures the toolbar that provides text formatting options.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.KeyConfig">
+            <summary>
+            Specifies custom keyboard shortcuts configuration.
+            This property allows the definition of custom keyboard shortcuts for editor commands.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.LabelSettings">
+            <summary>
+            Configures settings related to label popup in the editor.
+            This property utilizes the LabelSettingsModel to specify various options and behaviors for paste operations.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Locale">
+            <summary>
+            Specifies the locale for localization.
+            This property sets the language and regional settings for the editor.
+            The default locale value is 'en-US'.
+            </summary>
+            <value>
+            The default value is "en-US"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.PasteCleanupSettings">
+            <summary>
+            Configures settings related to pasting content in the editor.
+            This property utilizes the PasteCleanupSettingsModel to specify various options and behaviors for paste operations.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.ReadOnly">
+            <summary>
+            Specifies whether the editor is in read-only mode.
+            This property prevents users from editing the content when set to true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.TransformSettings">
+            <summary>
+            Specifies the configuration object for available block transformations in the inline toolbar.
+            This property allows customization of the transform menu items including text, icons, and behavior configuration.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.UndoRedoStack">
+            <summary>
+            Specifies the maximum size of the undo/redo stack.
+            This property determines how many actions are stored for undo and redo functionality.
+            With a default value of 30, it allows users to revert up to 30 operations.
+            </summary>
+            <value>
+            The default value is 30
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Users">
+            <summary>
+            Specifies an array of user models representing the list of users.
+            This property holds user details such as name, ID, and other properties.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Width">
+            <summary>
+            Specifies the width of the editor.
+            This property sets the width of the editor, which can be a string or number.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.AfterPasteCleanup">
+            <summary>
+            Event triggered after a paste operation occurs in the block editor.
+            This event provides details about the pasted content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BeforeFileUpload">
+            <summary>
+            Event triggered before a file upload begins.
+            This event is cancelable - set args.cancel to true to prevent the upload.
+            Allows host applications to validate files or add custom data to the upload request.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BeforePasteCleanup">
+            <summary>
+            Event triggered before a paste operation occurs in the block editor.
+            This event allows interception or modification of the pasted content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BlockChanged">
+            <summary>
+            Event triggered when the editor blocks are changed.
+            This event provides details about the changes made to the editor blocks.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BlockDragStart">
+            <summary>
+            Event triggered when the drag operation for a block starts.
+            This event provides details about the initial stage of the drag.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BlockDragging">
+            <summary>
+            Event triggered during the dragging operation of a block.
+            This event provides details about the drag operation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.BlockDropped">
+            <summary>
+            Event triggered when a block is dropped after a drag operation.
+            This event provides details about the block drop action.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Blur">
+            <summary>
+            Event triggered when the block editor loses focus.
+            This event provides details about the blur action.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Created">
+            <summary>
+            Event triggered after the Blockeditor is rendered completely.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.FileUploadFailed">
+            <summary>
+            Event triggered when a file upload fails or validation errors occur.
+            Provides error information for display to the user.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.FileUploadSuccess">
+            <summary>
+            Event triggered when a file upload completes successfully.
+            Provides server response containing the uploaded image URL and metadata.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.FileUploading">
+            <summary>
+            Event triggered during file upload with progress updates.
+            Emits progress information at regular intervals (typically 10% increments).
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.Focus">
+            <summary>
+            Event triggered when the block editor gains focus.
+            This event provides details about the focus action.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.SelectionChanged">
+            <summary>
+            Event triggered when the selection in the block editor changes.
+            This event provides details about the new selection state.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.BlockEditor.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BackgroundColorSettingsBuilder.ColorCode(System.Object)">
+            <summary>
+            Specifies custom background color codes organized in named groups as key-value pairs.
+            Keys represent color group names (e.g., 'Standard', 'Light', 'Dark'), and values are arrays of hex color codes to display in each group for background highlighting purposes.
+            This allows developers to create branded color palettes with organized background color categories for users to apply emphasis and visual hierarchy to content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BackgroundColorSettingsBuilder.Columns(System.Double)">
+            <summary>
+            Specifies the number of columns in the background color palette grid layout.
+            This property controls how many color swatches appear per row when using palette mode. Higher values create wider grids with more columns for easier color selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BackgroundColorSettingsBuilder.Default(System.String)">
+            <summary>
+            Specifies the default background color to apply when users click the background color button without making a selection.
+            Accepts hex color codes (e.g., '#ffff00' for yellow). This color is used as the initial selected color in the palette for background highlighting.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BackgroundColorSettingsBuilder.Mode(Syncfusion.EJ2.BlockEditor.ColorModeType)">
+            <summary>
+            Specifies the background color display mode for the color picker interface.
+            Set to 'Palette' to display a predefined grid of colors, or 'Picker' to display a custom color picker widget for RGB/HEX selection and custom background color creation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BackgroundColorSettingsBuilder.ModeSwitcher(System.Boolean)">
+            <summary>
+            Specifies whether users can toggle between Palette and Picker modes in the background color interface.
+            Set to true to display a mode switcher button that allows users to switch between predefined background color palettes and custom color picker for maximum flexibility.
+            Set to false to lock the interface to a single mode defined by the mode property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.BeforeClose(System.String)">
+            <summary>
+            Specifies the event triggered before the block actions menu closes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.BeforeOpen(System.String)">
+            <summary>
+            Specifies the event triggered before the block actions menu opens.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.ItemSelect(System.String)">
+            <summary>
+            Specifies the event triggered when an item is being selected from the menu.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether the block actions menu is enabled.
+            If set to `false`, the menu will not be displayed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.EnableTooltip(System.Boolean)">
+            <summary>
+            Specifies whether the tooltip is enabled for the block action menu.
+            If set to `true`, tooltips will be displayed based on the `tooltip` property of the action item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the action items in the block actions menu.
+            This defines the set of commands that appear when the menu is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.PopupHeight(System.String)">
+            <summary>
+            Specifies the popup height for the action menu.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockActionMenuSettingsBuilder.PopupWidth(System.String)">
+            <summary>
+            Specifies the popup width for the action menu.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BackgroundColorSettings(Syncfusion.EJ2.BlockEditor.BackgroundColorSettings)">
+            <summary>
+            Defines the color palette for the background color (text highlight color) toolbar command.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BlockActionMenuSettings(Syncfusion.EJ2.BlockEditor.BlockActionMenuSettings)">
+            <summary>
+            Specifies the configuration settings for the block actions menu.
+            This property allows customization of the actions menu within the editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Blocks(System.Object)">
+            <summary>
+            Specifies an array of block models representing the content of the editor.
+            This property holds the various blocks that make up the editor's content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.CodeBlockSettings(Syncfusion.EJ2.BlockEditor.CodeBlockSettings)">
+            <summary>
+            Configures settings related to code block in the editor.
+            This property utilizes the CodeBlockSettingsModel to specify various options for code block settings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.CollaborationSettings(Syncfusion.EJ2.BlockEditor.CollaborationSettings)">
+            <summary>
+            Configures settings for collaborative editing using Yjs.
+            When configured, enables multiplayer editing with selective undo/redo that only affects the local user's changes.
+            The editor automatically manages Yjs bindings, undo managers, and synchronization.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.CommandMenuSettings(Syncfusion.EJ2.BlockEditor.CommandMenuSettings)">
+            <summary>
+            Specifies configuration options for editor commands.
+            This property allows customization of command behaviors within the editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.ContextMenuSettings(Syncfusion.EJ2.BlockEditor.ContextMenuSettings)">
+            <summary>
+            Specifies settings for the context menu.
+            This property configures the context menu options that appear on right-click actions.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.CssClass(System.String)">
+            <summary>
+            Specifies a custom CSS class to apply to the editor.
+            This property allows for additional styling by applying a custom CSS class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.CurrentUserId(System.String)">
+            <summary>
+            Specifies the unique identifier of the currently active user.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.EnableDragAndDrop(System.Boolean)">
+            <summary>
+            Specifies whether drag and drop functionality is enabled for the blocks.
+            This property enables or disables drag-and-drop operations within the block editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.EnableHtmlEncode(System.Boolean)">
+            <summary>
+            Specifies whether HTML encoding is enabled.
+            This property determines if the content will be encoded to escape special HTML characters.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Specifies whether the HTML sanitizer is enabled.
+            This property determines if the HTML content will be sanitized to remove potentially harmful tags and attributes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.FontColorSettings(Syncfusion.EJ2.BlockEditor.FontColorSettings)">
+            <summary>
+            Defines the color palette for the font color toolbar command.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the editor.
+            This property sets the height of the editor, which can be a string or number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Height(System.Double)">
+            <summary>
+            Specifies the height of the editor.
+            This property sets the height of the editor, which can be a string or number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.ImageBlockSettings(Syncfusion.EJ2.BlockEditor.ImageBlockSettings)">
+            <summary>
+            Configures settings related to image block in the editor.
+            This property utilizes the ImageBlockSettingsModel to specify various options for image block settings.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.InlineToolbarSettings(Syncfusion.EJ2.BlockEditor.InlineToolbarSettings)">
+            <summary>
+            Specifies settings for the formatting toolbar.
+            This property configures the toolbar that provides text formatting options.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.KeyConfig(System.Object)">
+            <summary>
+            Specifies custom keyboard shortcuts configuration.
+            This property allows the definition of custom keyboard shortcuts for editor commands.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.LabelSettings(Syncfusion.EJ2.BlockEditor.LabelSettings)">
+            <summary>
+            Configures settings related to label popup in the editor.
+            This property utilizes the LabelSettingsModel to specify various options and behaviors for paste operations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Locale(System.String)">
+            <summary>
+            Specifies the locale for localization.
+            This property sets the language and regional settings for the editor.
+            The default locale value is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.PasteCleanupSettings(Syncfusion.EJ2.BlockEditor.PasteCleanupSettings)">
+            <summary>
+            Configures settings related to pasting content in the editor.
+            This property utilizes the PasteCleanupSettingsModel to specify various options and behaviors for paste operations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.ReadOnly(System.Boolean)">
+            <summary>
+            Specifies whether the editor is in read-only mode.
+            This property prevents users from editing the content when set to true.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.TransformSettings(Syncfusion.EJ2.BlockEditor.TransformSettings)">
+            <summary>
+            Specifies the configuration object for available block transformations in the inline toolbar.
+            This property allows customization of the transform menu items including text, icons, and behavior configuration.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.UndoRedoStack(System.Double)">
+            <summary>
+            Specifies the maximum size of the undo/redo stack.
+            This property determines how many actions are stored for undo and redo functionality.
+            With a default value of 30, it allows users to revert up to 30 operations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Users(System.Object)">
+            <summary>
+            Specifies an array of user models representing the list of users.
+            This property holds user details such as name, ID, and other properties.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the editor.
+            This property sets the width of the editor, which can be a string or number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the editor.
+            This property sets the width of the editor, which can be a string or number.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.AfterPasteCleanup(System.String)">
+            <summary>
+            Event triggered after a paste operation occurs in the block editor.
+            This event provides details about the pasted content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BeforeFileUpload(System.String)">
+            <summary>
+            Event triggered before a file upload begins.
+            This event is cancelable - set args.cancel to true to prevent the upload.
+            Allows host applications to validate files or add custom data to the upload request.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BeforePasteCleanup(System.String)">
+            <summary>
+            Event triggered before a paste operation occurs in the block editor.
+            This event allows interception or modification of the pasted content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BlockChanged(System.String)">
+            <summary>
+            Event triggered when the editor blocks are changed.
+            This event provides details about the changes made to the editor blocks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BlockDragStart(System.String)">
+            <summary>
+            Event triggered when the drag operation for a block starts.
+            This event provides details about the initial stage of the drag.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BlockDragging(System.String)">
+            <summary>
+            Event triggered during the dragging operation of a block.
+            This event provides details about the drag operation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.BlockDropped(System.String)">
+            <summary>
+            Event triggered when a block is dropped after a drag operation.
+            This event provides details about the block drop action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Blur(System.String)">
+            <summary>
+            Event triggered when the block editor loses focus.
+            This event provides details about the blur action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Created(System.String)">
+            <summary>
+            Event triggered after the Blockeditor is rendered completely.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.FileUploadFailed(System.String)">
+            <summary>
+            Event triggered when a file upload fails or validation errors occur.
+            Provides error information for display to the user.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.FileUploadSuccess(System.String)">
+            <summary>
+            Event triggered when a file upload completes successfully.
+            Provides server response containing the uploaded image URL and metadata.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.FileUploading(System.String)">
+            <summary>
+            Event triggered during file upload with progress updates.
+            Emits progress information at regular intervals (typically 10% increments).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.Focus(System.String)">
+            <summary>
+            Event triggered when the block editor gains focus.
+            This event provides details about the focus action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.BlockEditorBuilder.SelectionChanged(System.String)">
+            <summary>
+            Event triggered when the selection in the block editor changes.
+            This event provides details about the new selection state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CodeBlockSettingsBuilder.DefaultLanguage(System.String)">
+            <summary>
+            Specifies the default language to use for syntax highlighting.
+            This is the language that will be selected by default in the language selector dropdown.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CodeBlockSettingsBuilder.Languages(System.Object)">
+            <summary>
+            Specifies the languages available for syntax highlighting.
+            This is an array of objects, each containing a language value and a label.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CollaborationSettingsBuilder.Adapter(System.Object)">
+            <summary>
+            Specifies the collaboration adapter used to integrate the editor
+            with a collaborative data model/runtime such as Yjs.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CollaborationSettingsBuilder.EnableAwareness(System.Boolean)">
+            <summary>
+            Specifies whether to enable awareness for cursor tracking across users.
+            When enabled, users can see each other's cursor positions.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CollaborationSettingsBuilder.Provider(System.Object)">
+            <summary>
+            Specifies the list of provider instances for syncing changes across clients.
+            Can include WebsocketProvider, HocusPocusProvider, or other multiplayer providers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CollaborationSettingsBuilder.VersionHistory(System.Object)">
+            <summary>
+            Configures the version history feature.
+            When provided with a valid `storage` backend, automatic snapshotting is enabled
+            and the version management API becomes available via `getVersionHistory()`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CommandMenuSettingsBuilder.Filtering(System.String)">
+            <summary>
+            Specifies the event triggered for filtering commands based on the query input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CommandMenuSettingsBuilder.ItemSelect(System.String)">
+            <summary>
+            Specifies the event triggered when a command item is clicked.
+            This event can be used to perform actions based on user interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CommandMenuSettingsBuilder.Commands(System.Object)">
+            <summary>
+            Specifies an array of command item models representing the available commands in the menu.
+            This property holds the list of commands that appear in the menu.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CommandMenuSettingsBuilder.PopupHeight(System.String)">
+            <summary>
+            Specifies the height of the command menu popup.
+            Accepts valid CSS height values such as px, %, auto, etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.CommandMenuSettingsBuilder.PopupWidth(System.String)">
+            <summary>
+            Specifies the width of the command menu popup.
+            Accepts valid CSS width values such as px, %, auto, etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.BeforeClose(System.String)">
+            <summary>
+            Triggers before the context menu closes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.BeforeOpen(System.String)">
+            <summary>
+            Triggers before the context menu opens.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.ItemSelect(System.String)">
+            <summary>
+            Triggers when an item in the context menu is being clicked.
+            This event provides details about the clicked menu item.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether the context menu is enabled.
+            If set to `false`, the context menu will not be displayed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.ItemTemplate(System.Object)">
+            <summary>
+            Specifies a custom template for menu items.
+            Accepts either a string template or a function returning a custom template.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.ItemTemplate(System.String)">
+            <summary>
+            Specifies a custom template for menu items.
+            Accepts either a string template or a function returning a custom template.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the list of context menu items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.Link(System.Object)">
+            <summary>
+            Specifies an array of command item models representing the available commands in the link context menu.
+            This property holds the list of commands that appear in the link context menu.
+            Users can customize or disable link operations by providing custom link items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.Link(System.String[])">
+            <summary>
+            Specifies an array of command item models representing the available commands in the link context menu.
+            This property holds the list of commands that appear in the link context menu.
+            Users can customize or disable link operations by providing custom link items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.ShowItemOnClick(System.Boolean)">
+            <summary>
+            Specifies whether menu items should only be shown when clicked.
+            If set to `true`, submenu items appear only when the parent item is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.Table(System.Object)">
+            <summary>
+            Specifies an array of command item models representing the available commands in the table context menu.
+            This property holds the list of commands that appear in the table context menu.
+            Users can customize or disable table operations by providing custom table items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ContextMenuSettingsBuilder.Table(System.String[])">
+            <summary>
+            Specifies an array of command item models representing the available commands in the table context menu.
+            This property holds the list of commands that appear in the table context menu.
+            Users can customize or disable table operations by providing custom table items.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BlockEditor.ColorModeType">
+            <summary>
+            Defines types to be used as colorMode for color selection in the BlockEditor.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.BlockEditor.SaveFormat">
+            <summary>
+            Specifies the formats available for saving images.
+            Options include saving as Base64 or Blob.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.FontColorSettingsBuilder.ColorCode(System.Object)">
+            <summary>
+            Specifies custom color codes organized in named groups as key-value pairs.
+            Keys represent color group names (e.g., 'Standard', 'Light', 'Dark'), and values are arrays of hex color codes to display in each group.
+            This allows developers to create branded color palettes with organized color categories for users to choose from.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.FontColorSettingsBuilder.Columns(System.Double)">
+            <summary>
+            Specifies the number of columns in the color palette grid layout.
+            This property controls how many color swatches appear per row when using palette mode. Higher values create wider grids with more columns.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.FontColorSettingsBuilder.Default(System.String)">
+            <summary>
+            Specifies the default font color to apply when users click the font color button without making a selection.
+            Accepts hex color codes (e.g., '#ff0000' for red). This color is used as the initial selected color in the palette.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.FontColorSettingsBuilder.Mode(Syncfusion.EJ2.BlockEditor.ColorModeType)">
+            <summary>
+            Specifies the color display mode for the font color picker interface.
+            Set to 'Palette' to display a predefined grid of colors, or 'Picker' to display a custom color picker widget for RGB/HEX selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.FontColorSettingsBuilder.ModeSwitcher(System.Boolean)">
+            <summary>
+            Specifies whether users can toggle between Palette and Picker modes in the font color interface.
+            Set to true to display a mode switcher button that allows users to switch between predefined color palettes and custom color picker.
+            Set to false to lock the interface to a single mode defined by the mode property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.AllowedTypes(System.String[])">
+            <summary>
+            Specifies the allowed image file types that can be uploaded.
+            Common types include '.jpg', '.jpeg', and '.png'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.EnableResize(System.Boolean)">
+            <summary>
+            Specifies whether to enable resize for image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.Height(System.String)">
+            <summary>
+            Specifies the display height of the image.
+            Can be defined in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.Height(System.Double)">
+            <summary>
+            Specifies the display height of the image.
+            Can be defined in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum file size allowed for image uploads in bytes.
+            Files exceeding this size will be rejected during validation.
+            Default is 30000000 bytes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MaxHeight(System.String)">
+            <summary>
+            Specifies the maximum height of the image in pixels or as a string unit.
+            Prevents the image from being resized beyond this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MaxHeight(System.Double)">
+            <summary>
+            Specifies the maximum height of the image in pixels or as a string unit.
+            Prevents the image from being resized beyond this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MaxWidth(System.String)">
+            <summary>
+            Specifies the maximum width of the image in pixels or as a string unit.
+            Prevents the image from being resized beyond this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MaxWidth(System.Double)">
+            <summary>
+            Specifies the maximum width of the image in pixels or as a string unit.
+            Prevents the image from being resized beyond this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MinHeight(System.String)">
+            <summary>
+            Specifies the minimum height of the image in pixels or as a string unit.
+            Prevents the image from being resized below this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MinHeight(System.Double)">
+            <summary>
+            Specifies the minimum height of the image in pixels or as a string unit.
+            Prevents the image from being resized below this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MinWidth(System.String)">
+            <summary>
+            Specifies the minimum width of the image in pixels or as a string unit.
+            Prevents the image from being resized below this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.MinWidth(System.Double)">
+            <summary>
+            Specifies the minimum width of the image in pixels or as a string unit.
+            Prevents the image from being resized below this value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.Path(System.String)">
+            <summary>
+            Specifies the base path for storing and displaying images on the server.
+            This path is appended to the server URL for image storage organization.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.SaveFormat(Syncfusion.EJ2.BlockEditor.SaveFormat)">
+            <summary>
+            Specifies the format to save the image.
+            Accepts either 'base64' for inline image encoding or 'blob' for binary object representation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.SaveUrl(System.String)">
+            <summary>
+            Specifies the server endpoint URL for uploading images.
+            If empty, server upload functionality is disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the display width of the image.
+            Can be defined in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.ImageBlockSettingsBuilder.Width(System.Double)">
+            <summary>
+            Specifies the display width of the image.
+            Can be defined in pixels or percentage.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.InlineToolbarSettingsBuilder.ItemClick(System.String)">
+            <summary>
+            Triggers when the item is clicked in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.InlineToolbarSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether to enable the inline toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.InlineToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the individual items within a toolbar setup, specifying properties like commands, icons, and labels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.InlineToolbarSettingsBuilder.PopupWidth(System.String)">
+            <summary>
+            Specifies the width of the popup.
+            Defaults value is 100%.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.InlineToolbarSettingsBuilder.PopupWidth(System.Double)">
+            <summary>
+            Specifies the width of the popup.
+            Defaults value is 100%.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.LabelSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies the label items for the label popup.
+            This property is an array of LabelItemModel instances defining label-related options.
+            By default, predefined labels are provided.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.LabelSettingsBuilder.TriggerChar(System.String)">
+            <summary>
+            Specifies the trigger character for labels.
+            This property defines the character that triggers the label popup to open.
+            By default, the trigger character is set to $
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.PasteCleanupSettingsBuilder.AllowedStyles(System.String[])">
+            <summary>
+            Specifies the allowed styles when pasting content.
+            This property holds an array of styles that can be applied to pasted content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.PasteCleanupSettingsBuilder.DeniedTags(System.String[])">
+            <summary>
+            Specifies the tags that are denied when pasting content.
+            This property holds an array of tags that should be removed from pasted content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.PasteCleanupSettingsBuilder.KeepFormat(System.Boolean)">
+            <summary>
+            Specifies whether to keep the formatting of pasted content.
+            This property determines if the formatting (e.g., bold, italics) should be preserved.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.PasteCleanupSettingsBuilder.PlainText(System.Boolean)">
+            <summary>
+            Specifies whether to paste as plain text.
+            This property removes any formatting from the pasted content and pastes only the raw text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.TransformSettingsBuilder.ItemSelect(System.String)">
+            <summary>
+            Specifies the event triggered when a command item is clicked.
+            This event can be used to perform actions based on user interaction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.TransformSettingsBuilder.Items(System.Object)">
+            <summary>
+            Specifies an array of command item models representing the available commands in the menu.
+            This property holds the list of commands that appear in the menu.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.TransformSettingsBuilder.PopupHeight(System.String)">
+            <summary>
+            Specifies the height of the command menu popup.
+            Accepts valid CSS height values such as `px`, `%`, `auto`, etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditor.TransformSettingsBuilder.PopupWidth(System.String)">
+            <summary>
+            Specifies the width of the command menu popup.
+            Accepts valid CSS width values such as `px`, `%`, `auto`, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CodeBlockSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CodeBlockSettings.DefaultLanguage">
+            <summary>
+            Specifies the default language to use for syntax highlighting.
+            This is the language that will be selected by default in the language selector dropdown.
+            </summary>
+            <value>
+            The default value is "plaintext"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CodeBlockSettings.Languages">
+            <summary>
+            Specifies the languages available for syntax highlighting.
+            This is an array of objects, each containing a language value and a label.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CodeBlockSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CodeBlockSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CollaborationSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CollaborationSettings.Adapter">
+            <summary>
+            Specifies the collaboration adapter used to integrate the editor
+            with a collaborative data model/runtime such as Yjs.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CollaborationSettings.EnableAwareness">
+            <summary>
+            Specifies whether to enable awareness for cursor tracking across users.
+            When enabled, users can see each other's cursor positions.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CollaborationSettings.Provider">
+            <summary>
+            Specifies the list of provider instances for syncing changes across clients.
+            Can include WebsocketProvider, HocusPocusProvider, or other multiplayer providers.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CollaborationSettings.VersionHistory">
+            <summary>
+            Configures the version history feature.
+            When provided with a valid `storage` backend, automatic snapshotting is enabled
+            and the version management API becomes available via `getVersionHistory()`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CollaborationSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CollaborationSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.Filtering">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.ItemSelect">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.Commands">
+            <summary>
+            Specifies an array of command item models representing the available commands in the menu.
+            This property holds the list of commands that appear in the menu.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.PopupHeight">
+            <summary>
+            Specifies the height of the command menu popup.
+            Accepts valid CSS height values such as px, %, auto, etc.
+            </summary>
+            <value>
+            The default value is "300px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.PopupWidth">
+            <summary>
+            Specifies the width of the command menu popup.
+            Accepts valid CSS width values such as px, %, auto, etc.
+            </summary>
+            <value>
+            The default value is "300px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.CommandMenuSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.BeforeClose">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.BeforeOpen">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.ItemSelect">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.Enable">
+            <summary>
+            Specifies whether the context menu is enabled.
+            If set to `false`, the context menu will not be displayed.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.ItemTemplate">
+            <summary>
+            Specifies a custom template for menu items.
+            Accepts either a string template or a function returning a custom template.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.Items">
+            <summary>
+            Specifies the list of context menu items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.Link">
+            <summary>
+            Specifies an array of command item models representing the available commands in the link context menu.
+            This property holds the list of commands that appear in the link context menu.
+            Users can customize or disable link operations by providing custom link items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.ShowItemOnClick">
+            <summary>
+            Specifies whether menu items should only be shown when clicked.
+            If set to `true`, submenu items appear only when the parent item is clicked.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.Table">
+            <summary>
+            Specifies an array of command item models representing the available commands in the table context menu.
+            This property holds the list of commands that appear in the table context menu.
+            Users can customize or disable table operations by providing custom table items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ContextMenuSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.ColorCode">
+            <summary>
+            Specifies custom color codes organized in named groups as key-value pairs.
+            Keys represent color group names (e.g., 'Standard', 'Light', 'Dark'), and values are arrays of hex color codes to display in each group.
+            This allows developers to create branded color palettes with organized color categories for users to choose from.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.Columns">
+            <summary>
+            Specifies the number of columns in the color palette grid layout.
+            This property controls how many color swatches appear per row when using palette mode. Higher values create wider grids with more columns.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.Default">
+            <summary>
+            Specifies the default font color to apply when users click the font color button without making a selection.
+            Accepts hex color codes (e.g., '#ff0000' for red). This color is used as the initial selected color in the palette.
+            </summary>
+            <value>
+            The default value is "#ff0000"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.Mode">
+            <summary>
+            Specifies the color display mode for the font color picker interface.
+            Set to 'Palette' to display a predefined grid of colors, or 'Picker' to display a custom color picker widget for RGB/HEX selection.
+            </summary>
+            <value>
+            The default value is ColorModeType.Palette
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.ModeSwitcher">
+            <summary>
+            Specifies whether users can toggle between Palette and Picker modes in the font color interface.
+            Set to true to display a mode switcher button that allows users to switch between predefined color palettes and custom color picker.
+            Set to false to lock the interface to a single mode defined by the mode property.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.FontColorSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.AllowedTypes">
+            <summary>
+            Specifies the allowed image file types that can be uploaded.
+            Common types include '.jpg', '.jpeg', and '.png'.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.EnableResize">
+            <summary>
+            Specifies whether to enable resize for image.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.Height">
+            <summary>
+            Specifies the display height of the image.
+            Can be defined in pixels or percentage.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum file size allowed for image uploads in bytes.
+            Files exceeding this size will be rejected during validation.
+            Default is 30000000 bytes.
+            </summary>
+            <value>
+            The default value is 30000000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.MaxHeight">
+            <summary>
+            Specifies the maximum height of the image in pixels or as a string unit.
+            Prevents the image from being resized beyond this value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.MaxWidth">
+            <summary>
+            Specifies the maximum width of the image in pixels or as a string unit.
+            Prevents the image from being resized beyond this value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.MinHeight">
+            <summary>
+            Specifies the minimum height of the image in pixels or as a string unit.
+            Prevents the image from being resized below this value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.MinWidth">
+            <summary>
+            Specifies the minimum width of the image in pixels or as a string unit.
+            Prevents the image from being resized below this value.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.Path">
+            <summary>
+            Specifies the base path for storing and displaying images on the server.
+            This path is appended to the server URL for image storage organization.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.SaveFormat">
+            <summary>
+            Specifies the format to save the image.
+            Accepts either 'base64' for inline image encoding or 'blob' for binary object representation.
+            </summary>
+            <value>
+            The default value is SaveFormat.Blob
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.SaveUrl">
+            <summary>
+            Specifies the server endpoint URL for uploading images.
+            If empty, server upload functionality is disabled.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.Width">
+            <summary>
+            Specifies the display width of the image.
+            Can be defined in pixels or percentage.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.ImageBlockSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.InlineToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.InlineToolbarSettings.ItemClick">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.InlineToolbarSettings.Enable">
+            <summary>
+            Specifies whether to enable the inline toolbar.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.InlineToolbarSettings.Items">
+            <summary>
+            Specifies the individual items within a toolbar setup, specifying properties like commands, icons, and labels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.InlineToolbarSettings.PopupWidth">
+            <summary>
+            Specifies the width of the popup.
+            Defaults value is 100%.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.InlineToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.InlineToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.LabelSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.LabelSettings.Items">
+            <summary>
+            Specifies the label items for the label popup.
+            This property is an array of LabelItemModel instances defining label-related options.
+            By default, predefined labels are provided.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.LabelSettings.TriggerChar">
+            <summary>
+            Specifies the trigger character for labels.
+            This property defines the character that triggers the label popup to open.
+            By default, the trigger character is set to $
+            </summary>
+            <value>
+            The default value is "$"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.LabelSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.LabelSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.PasteCleanupSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.PasteCleanupSettings.AllowedStyles">
+            <summary>
+            Specifies the allowed styles when pasting content.
+            This property holds an array of styles that can be applied to pasted content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.PasteCleanupSettings.DeniedTags">
+            <summary>
+            Specifies the tags that are denied when pasting content.
+            This property holds an array of tags that should be removed from pasted content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.PasteCleanupSettings.KeepFormat">
+            <summary>
+            Specifies whether to keep the formatting of pasted content.
+            This property determines if the formatting (e.g., bold, italics) should be preserved.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.PasteCleanupSettings.PlainText">
+            <summary>
+            Specifies whether to paste as plain text.
+            This property removes any formatting from the pasted content and pastes only the raw text.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.PasteCleanupSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.PasteCleanupSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.TransformSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.TransformSettings.ItemSelect">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.TransformSettings.Items">
+            <summary>
+            Specifies an array of command item models representing the available commands in the menu.
+            This property holds the list of commands that appear in the menu.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.TransformSettings.PopupHeight">
+            <summary>
+            Specifies the height of the command menu popup.
+            Accepts valid CSS height values such as `px`, `%`, `auto`, etc.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.TransformSettings.PopupWidth">
+            <summary>
+            Specifies the width of the command menu popup.
+            Accepts valid CSS width values such as `px`, `%`, `auto`, etc.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.TransformSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.BlockEditor.TransformSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BlockEditor(System.String)">
+            <summary>
+             Represents the Essential JS 2 Angular BlockEditor Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BlockEditor(System.String,Syncfusion.EJ2.BlockEditor.BlockEditor)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.BlockEditor(System.String,Syncfusion.EJ2.BlockEditor.BlockEditor,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.BlockEditorExtensions.BlockEditor(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>
+            Represents the Essential JS 2 Angular BlockEditor Component.
+            </summary>
+        </member>
+    </members>
+</doc>

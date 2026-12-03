@@ -1,0 +1,674 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.InPlaceEditor</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.ActionOnBlur">
+            <summary>
+            Specifies the action to be perform when user clicks outside the container, that is focus out of editable content.
+            The possible options are,
+            </summary>
+            <value>
+            The default value is ActionBlur.Submit
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Adaptor">
+            <summary>
+            Specifies the adaptor type that are used DataManager to communicate with DataSource. The possible values are,
+            </summary>
+            <value>
+            The default value is AdaptorType.UrlAdaptor
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.CancelButton">
+            <summary>
+            Used to customize the "Cancel" button UI appearance by defining Button model configuration.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.CssClass">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of In-place editor.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Disabled">
+            <summary>
+            Specifies whether to enable editing mode or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EditableOn">
+            <summary>
+            Specifies the event action of input to enter edit mode instead of using edit icon. The possible values are:
+            </summary>
+            <value>
+            The default value is EditableType.Click
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EmptyText">
+            <summary>
+            Sets the text to be shown when an element has 'Empty' value.
+            </summary>
+            <value>
+            The default value is "Empty"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EnableEditMode">
+            <summary>
+            Specifies to show/hide the editing mode.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EnableHtmlParse">
+            <summary>
+            It enables or disables the parsing of HTML string content into HTML DOM elements for In-place Editor.
+            If the value of the property is set to false, the In-place Editor value will be displayed as HTML string instead of HTML DOM elements.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EnableHtmlSanitizer">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EnablePersistence">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Mode">
+            <summary>
+            Specifies the mode to be render while editing. The possible modes are :
+            </summary>
+            <value>
+            The default value is RenderMode.Popup
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Model">
+            <summary>
+            Specifies the model object configuration for the integrated components like AutoComplete, DatePicker,NumericTextBox, etc.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Name">
+            <summary>
+            Specifies the name of the field which is used to map data to the server.
+            If name is not given, then component ID is taken as mapping field name.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.PopupSettings">
+            <summary>
+            Specifies the object to customize popup display settings like positions, animation etc.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.PrimaryKey">
+            <summary>
+            Defines the unique primary key of editable field which can be used for saving data in data-base.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.SaveButton">
+            <summary>
+            Used to customize the "Save" button UI appearance by defining Button model configuration.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.ShowButtons">
+            <summary>
+            Used to show/hide the ok/cancel buttons of In-place editor.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.SubmitOnEnter">
+            <summary>
+            Sets to trigger the submit action with enter key pressing of input.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Template">
+            <summary>
+            Specifies the HTML element ID as a string that can be added as a editable field.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.TextOption">
+            <summary>
+            Specifies the option to be set on initial rendering. It is applicable for DropDownList,
+            AutoComplete, ComboBox, and MultiSelect component types.
+            The possible options are:
+            </summary>
+            <value>
+            The default value is TextOptionType.Never
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Type">
+            <summary>
+            Specifies the type of components that integrated with In-place editor to make it as editable.
+            </summary>
+            <value>
+            The default value is InputType.Text
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Url">
+            <summary>
+            Gets the url for server submit action.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.ValidationRules">
+            <summary>
+            Maps the validation rules for the input.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Value">
+            <summary>
+            Specifies the display value for input when original input value is empty.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.ActionBegin">
+            <summary>
+            The event will be fired before the data submitted to the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.ActionFailure">
+            <summary>
+            The event will be fired when data submission failed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.ActionSuccess">
+            <summary>
+            The event will be fired when data submitted successfully to the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.BeforeSanitizeHtml">
+            <summary>
+            Event triggers before sanitize the value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.BeginEdit">
+            <summary>
+            The event will be fired before changing the mode from default to edit mode.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.CancelClick">
+            <summary>
+            Event triggers when click the cancel button.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Change">
+            <summary>
+            The event will be fired when the integrated component value has changed that render based on the `type` property
+            in the In-place editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Created">
+            <summary>
+            The event will be fired once the component rendering is completed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Destroyed">
+            <summary>
+            The event will be fired when the component gets destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.EndEdit">
+            <summary>
+            The event will be fired when the edit action is finished and begin to submit/cancel the current value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.SubmitClick">
+            <summary>
+            Event triggers when click the submit button.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditor.Validating">
+            <summary>
+            The event will be fired while validating current value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.ActionOnBlur(Syncfusion.EJ2.InPlaceEditor.ActionBlur)">
+            <summary>
+            Specifies the action to be perform when user clicks outside the container, that is focus out of editable content.
+            The possible options are,
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Adaptor(Syncfusion.EJ2.InPlaceEditor.AdaptorType)">
+            <summary>
+            Specifies the adaptor type that are used DataManager to communicate with DataSource. The possible values are,
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.CancelButton(System.Object)">
+            <summary>
+            Used to customize the "Cancel" button UI appearance by defining Button model configuration.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.CssClass(System.String)">
+            <summary>
+            Defines single/multiple classes (separated by space) to be used for customization of In-place editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Disabled(System.Boolean)">
+            <summary>
+            Specifies whether to enable editing mode or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EditableOn(Syncfusion.EJ2.InPlaceEditor.EditableType)">
+            <summary>
+            Specifies the event action of input to enter edit mode instead of using edit icon. The possible values are:
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EmptyText(System.String)">
+            <summary>
+            Sets the text to be shown when an element has 'Empty' value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EnableEditMode(System.Boolean)">
+            <summary>
+            Specifies to show/hide the editing mode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EnableHtmlParse(System.Boolean)">
+            <summary>
+            It enables or disables the parsing of HTML string content into HTML DOM elements for In-place Editor.
+            If the value of the property is set to false, the In-place Editor value will be displayed as HTML string instead of HTML DOM elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Defines whether to allow the cross-scripting site or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enable or disable persisting component's state between page reloads. If enabled, following list of states will be persisted.
+            1. value
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Mode(Syncfusion.EJ2.InPlaceEditor.RenderMode)">
+            <summary>
+            Specifies the mode to be render while editing. The possible modes are :
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Name(System.String)">
+            <summary>
+            Specifies the name of the field which is used to map data to the server.
+            If name is not given, then component ID is taken as mapping field name.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.PopupSettings(Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettings)">
+            <summary>
+            Specifies the object to customize popup display settings like positions, animation etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.PrimaryKey(System.String)">
+            <summary>
+            Defines the unique primary key of editable field which can be used for saving data in data-base.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.PrimaryKey(System.Double)">
+            <summary>
+            Defines the unique primary key of editable field which can be used for saving data in data-base.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.SaveButton(System.Object)">
+            <summary>
+            Used to customize the "Save" button UI appearance by defining Button model configuration.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.ShowButtons(System.Boolean)">
+            <summary>
+            Used to show/hide the ok/cancel buttons of In-place editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.SubmitOnEnter(System.Boolean)">
+            <summary>
+            Sets to trigger the submit action with enter key pressing of input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Template(System.String)">
+            <summary>
+            Specifies the HTML element ID as a string that can be added as a editable field.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.TextOption(Syncfusion.EJ2.InPlaceEditor.TextOptionType)">
+            <summary>
+            Specifies the option to be set on initial rendering. It is applicable for DropDownList,
+            AutoComplete, ComboBox, and MultiSelect component types.
+            The possible options are:
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Type(Syncfusion.EJ2.InPlaceEditor.InputType)">
+            <summary>
+            Specifies the type of components that integrated with In-place editor to make it as editable.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Url(System.String)">
+            <summary>
+            Gets the url for server submit action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.ValidationRules(System.Object)">
+            <summary>
+            Maps the validation rules for the input.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Value(System.Object)">
+            <summary>
+            Specifies the display value for input when original input value is empty.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Value(System.String)">
+            <summary>
+            Specifies the display value for input when original input value is empty.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Value(System.Double)">
+            <summary>
+            Specifies the display value for input when original input value is empty.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Value(System.String[])">
+            <summary>
+            Specifies the display value for input when original input value is empty.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Value(System.Double[])">
+            <summary>
+            Specifies the display value for input when original input value is empty.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.ActionBegin(System.String)">
+            <summary>
+            The event will be fired before the data submitted to the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.ActionFailure(System.String)">
+            <summary>
+            The event will be fired when data submission failed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.ActionSuccess(System.String)">
+            <summary>
+            The event will be fired when data submitted successfully to the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.BeforeSanitizeHtml(System.String)">
+            <summary>
+            Event triggers before sanitize the value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.BeginEdit(System.String)">
+            <summary>
+            The event will be fired before changing the mode from default to edit mode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.CancelClick(System.String)">
+            <summary>
+            Event triggers when click the cancel button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Change(System.String)">
+            <summary>
+            The event will be fired when the integrated component value has changed that render based on the `type` property
+            in the In-place editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Created(System.String)">
+            <summary>
+            The event will be fired once the component rendering is completed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Destroyed(System.String)">
+            <summary>
+            The event will be fired when the component gets destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.EndEdit(System.String)">
+            <summary>
+            The event will be fired when the edit action is finished and begin to submit/cancel the current value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.SubmitClick(System.String)">
+            <summary>
+            Event triggers when click the submit button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorBuilder.Validating(System.String)">
+            <summary>
+            The event will be fired while validating current value.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditor.ActionBlur">
+            <summary>
+            Specifies the action to be perform when user clicks outside the container, that is focus out of editable content.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditor.AdaptorType">
+            <summary>
+            Specifies the adaptor type that are used DataManager to communicate with DataSource.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditor.EditableType">
+            <summary>
+            Specifies the event action of input to enter edit mode instead of using edit icon.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditor.RenderMode">
+            <summary>
+            Specifies the mode to be render while editing.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditor.TextOptionType">
+            <summary>
+            Specifies the value to be set when initial rendering.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditor.InputType">
+            <summary>
+            Specifies the type of components that integrated with In-place editor to make it as editable.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettingsBuilder.Model(System.Object)">
+            <summary>
+            Specifies model for editor popup customization like position, animation,etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettingsBuilder.Title(System.String)">
+            <summary>
+            Specifies title for the editor popup.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettings.Model">
+            <summary>
+            Specifies model for editor popup customization like position, animation,etc.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettings.Title">
+            <summary>
+            Specifies title for the editor popup.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.InPlaceEditor.InPlaceEditorPopupSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.InPlaceEditor(System.String)">
+            <summary>
+             `ejs-inplaceeditor` represents the Angular InPlaceEditor Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.InPlaceEditor(System.String,Syncfusion.EJ2.InPlaceEditor.InPlaceEditor)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.InPlaceEditor(System.String,Syncfusion.EJ2.InPlaceEditor.InPlaceEditor,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.InPlaceEditorExtensions">
+            <summary>
+            Extension methods for InPlaceEditor components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditorExtensions.InPlaceEditor(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>InPlaceEditor component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditorExtensions.InPlaceEditor(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InPlaceEditor.InPlaceEditor)">
+            <summary>InPlaceEditor component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.InPlaceEditorExtensions.InPlaceEditor(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.InPlaceEditor.InPlaceEditor,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>InPlaceEditor component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>
