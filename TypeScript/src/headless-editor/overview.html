@@ -1,0 +1,171 @@
+<div class="control-section">
+    <!-- toolbar -->
+    <div class="headless-toolbar-wrapper">
+        <div id="toolbar"></div>
+    </div>
+    <!-- image dialog -->
+    <div id="image-insert-dialog"></div>
+    <!-- link dialog -->
+    <div id="link-dialog"></div>
+    <!-- Editor -->
+    <div class="headless-editor-surface">
+        <div id="headless-editor"></div>
+    </div>
+</div>
+
+<style>
+    .headless-editor-surface {
+        margin-top: 15px;
+    }
+
+    .e-toolbar .e-toolbar-item.e-active {
+        background-color: #e0e0e0;
+        border-radius: 4px;
+    }
+
+    .headless-toolbar-wrapper {
+        width: 100%;
+        display: block;
+        position: sticky;
+        z-index: 1;
+        top: 0;
+        background: #ffffff;
+        border: 1px solid #d7dce3;
+        border-radius: 8px;
+        box-sizing: border-box;
+        box-shadow:
+            0 1px 2px rgba(0, 0, 0, 0.04),
+            0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .e-toolbar .e-toolbar-item.e-active .e-btn {
+        background-color: transparent;
+    }
+
+    .headless-editor-surface {
+        width: 100%;
+        min-height: 420px;
+        padding: 24px;
+        background: #ffffff;
+        border: 1px solid #d7dce3;
+        border-radius: 8px;
+        box-sizing: border-box;
+        box-shadow:
+            0 1px 2px rgba(0, 0, 0, 0.03),
+            0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    .e-code-block-header {
+        position: relative;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        min-height: 48px;
+        box-sizing: border-box;
+        margin: 0px;
+        border: 0px;
+    }
+
+    .e-cell-color-swatch:before {
+        content: "";
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        border: 1px solid rgba(0, 0, 0, 0.15);
+        border-radius: 3px;
+        vertical-align: middle;
+        box-sizing: border-box;
+    }
+
+    .e-code-block-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .e-code-block-language {
+        width: 260px;
+    }
+
+    .e-code-block-copy {
+        min-width: 32px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .e-headless-editor pre {
+        background-color: transparent !important;
+        background-image: none !important;
+        color: inherit !important;
+    }
+
+    #image-insert-dialog .img-file-trigger {
+        width: 100%;
+    }
+    #link-dialog .e-link-field {
+        margin-bottom: 14px;
+    }
+    #link-dialog .e-link-field:last-child {
+        margin-bottom: 0;
+    }
+    #link-dialog .e-link-field > label {
+        display: block;
+        margin-bottom: 6px;
+    }
+    #link-dialog .e-link-field > .e-input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+</style>
+<div id="action-description">
+    <p>
+        This sample demonstrates the features of the <code>Headless Editor</code>.
+        It showcases rich text formatting, block content editing, list, links,
+        tables, images, and advanced content editing capabilities.
+    </p>
+</div>
+
+<div id="description">
+    <p>
+        The <code>Headless Editor</code> is a framework-independent rich text editing that provides a flexible set of APIs for creating and managing structured content. It supports text formatting, block content, lists,links, tables, images, and advanced content blocks.
+    </p>
+    <p>Key features demonstrated in this sample:</p>
+    <ul>
+        <li>
+            Text formatting including <code>Bold</code>, <code>Italic</code>,<code>Underline</code>, <code>Strikethrough</code>, <code>Code</code>,<code>Superscript</code>, and <code>Subscript</code>.
+        </li>
+        <li>
+            Font customization with <code>Font Family</code>, <code>Font Size</code>,<code>Text Color</code>, and <code>Highlight Color</code>.
+        </li>
+        <li>
+            Block formatting with <code>Headings</code>, <code>Paragraphs</code>,<code>Block Quotes</code>, <code>Code Blocks</code>, and<code>Horizontal Rules</code>.
+        </li>
+        <li>
+            Lists including <code>Bullet</code>, <code>Numbered</code>, and<code>Task Lists</code>, with indentation, nesting, splitting, joining, deletion, and list style customization.
+        </li>
+        <li>
+            Link management with support for <code>Adding</code>,<code>Updating</code>, and <code>Removing</code> links.
+        </li>
+        <li>
+            Table editing with support for inserting and deleting<code>Rows</code>, <code>Columns</code>, and <code>Tables</code>, along with <code>Header Rows</code>, <code>Header Columns</code>,and <code>Cell Attributes</code>.
+        </li>
+        <li>
+            Image management including <code>Insert</code>, <code>Update</code>,<code>Remove</code>, <code>Resize</code>, <code>Alignment</code>, <code>Wrapping</code>, and <code>Display Options</code>, with support for inserting multiple images from a local device.
+        </li>
+        <li>
+            Advanced content blocks including <code>Callouts</code> and <code>Collapsible Content</code>.
+        </li>
+        <li>
+            Editing history with <code>Undo</code> and <code>Redo</code>.
+        </li>
+        <li>
+            Keyboard navigation and <code>Keyboard Shortcuts</code> for efficient editing workflows.
+        </li>
+        <li>
+            Content handling with <code>Paste</code> and <code>Input Rules</code>.
+        </li>
+    </ul>
+</div>
