@@ -1,0 +1,4028 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.RichTextEditor</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.BannerTemplate">
+            <summary>
+            Specifies the template for the banner in the AI Assistant component.
+            Represents the content or layout used to render the banner. Can be a string or a function.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.Commands">
+            <summary>
+            Defines the predefined AI command options displayed in the command dropdown menu.
+            Each command contains text, prompts, icons, and optional nested items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.HeaderToolbarSettings">
+            <summary>
+            Configures the toolbar in the header section of the AI Assistant interface.
+            Allows customization of toolbar items, appearance, and behavior.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.MaxPromptHistory">
+            <summary>
+            Defines the maximum number of prompts that can be stored in the editor's
+            history stack.
+            </summary>
+            <value>
+            The default value is 20
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.Placeholder">
+            <summary>
+            Specifies the placeholder text shown in the AI prompt textarea.
+            </summary>
+            <value>
+            The default value is "Ask AI to rewrite or generate content."
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.PopupMaxHeight">
+            <summary>
+            Sets the max height of the AI Assistant popup.
+            </summary>
+            <value>
+            The default value is "400px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.PopupWidth">
+            <summary>
+            Sets the width of the AI Assistant popup.
+            </summary>
+            <value>
+            The default value is "600px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.PromptToolbarSettings">
+            <summary>
+            Configures the toolbar in the prompt editor (user input) section.
+            Allows customization of toolbar items, appearance, and behavior for the input area.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.Prompts">
+            <summary>
+            Defines the collection of predefined prompts and their corresponding responses.
+            These prompts can be presented to the user as quick-access options.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.ResponseToolbarSettings">
+            <summary>
+            Configures the toolbar in the AI response viewer section.
+            Allows customization of toolbar items, appearance, and behavior for the response area.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.Suggestions">
+            <summary>
+            Defines suggestion prompts displayed to the user as guidance.
+            These suggestions help users understand what kinds of queries they can make.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.AllowedTypes">
+            <summary>
+            Specifies the allowed file types for audio selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.LayoutOption">
+            <summary>
+            Specifies whether the audio is inserted inline or with a break.
+            </summary>
+            <value>
+            The default value is DisplayLayoutOptions.Inline
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum file size for audio uploads in bytes.
+            </summary>
+            <value>
+            The default value is 30000000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.Path">
+            <summary>
+            Specifies the path for storing and displaying audio files.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.RemoveUrl">
+            <summary>
+            Specifies the URL for the remove action that handles audio removal on the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.SaveFormat">
+            <summary>
+            Specifies whether the inserted audio is saved as a blob or base64.
+            </summary>
+            <value>
+            The default value is SaveFormat.Blob
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.SaveUrl">
+            <summary>
+            Specifies the URL for the save action that handles uploaded audio files on the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.ColorCode">
+            <summary>
+            Specifies custom color codes.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.Columns">
+            <summary>
+            Specifies the number of columns in the color palette.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.Default">
+            <summary>
+            Specifies the default background color.
+            </summary>
+            <value>
+            The default value is "#ffff00"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.Mode">
+            <summary>
+            Specifies the color mode.
+            </summary>
+            <value>
+            The default value is ColorModeType.Palette
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.ModeSwitcher">
+            <summary>
+            Enables or disables the mode switcher button.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.ShowRecentColors">
+            <summary>
+            Indicates whether the recent colors section is shown in the toolbar's backgroundColor.
+            This property enables the section in the toolbar's  font color picker that displays the recently selected colors for quick access.
+            This will allow quick re-use of colors that were recently selected, saving time and improving efficiency.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBulletFormatList.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBulletFormatList.Types">
+            <summary>
+            Specifies the default options for the bullet format list items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBulletFormatList.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorBulletFormatList.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettings.DefaultLanguage">
+            <summary>
+            Specifies the default language.
+            </summary>
+            <value>
+            The default value is "plaintext"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettings.Languages">
+            <summary>
+            Specifies the default options for the code block list items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettings.IconsSet">
+            <summary>
+            Specifies an array of items representing emoji icons.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettings.ShowSearchBox">
+            <summary>
+            Enables or disables the search box in the emoji picker.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdf.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdf.FileName">
+            <summary>
+            Specifies the file name for the exported PDF file.
+            </summary>
+            <value>
+            The default value is "Sample.pdf"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdf.ServiceUrl">
+            <summary>
+            Specifies the URL used to export RichTextEditor content into PDF files.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdf.Stylesheet">
+            <summary>
+            Specifies the stylesheet to be applied to the exported file.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdf.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdf.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWord.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWord.FileName">
+            <summary>
+            Specifies the file name for the exported Word file.
+            </summary>
+            <value>
+            The default value is "Sample.docx"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWord.ServiceUrl">
+            <summary>
+            Specifies the URL used to export RichTextEditor content into Word files.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWord.Stylesheet">
+            <summary>
+            Specifies the stylesheet to be applied to the exported file.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWord.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWord.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.BeforeSend">
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.AjaxSettings">
+            <summary>
+            Specifies the AJAX settings for the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.AllowDragAndDrop">
+            <summary>
+            Enables or disables drag-and-drop functionality for files.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.ContextMenuSettings">
+            <summary>
+            Specifies the context menu settings for the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.CssClass">
+            <summary>
+            Specifies the root CSS class of the file manager, allowing customization by overriding styles.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.DetailsViewSettings">
+            <summary>
+            Specifies the details view settings for the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.Enable">
+            <summary>
+            Specifies whether to enable the file manager in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.NavigationPaneSettings">
+            <summary>
+            Specifies the navigation pane settings for the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.Path">
+            <summary>
+            Specifies the current path in the file manager.
+            </summary>
+            <value>
+            The default value is "/"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.RootAliasName">
+            <summary>
+            Specifies the alias name for the root folder in the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.SearchSettings">
+            <summary>
+            Specifies the search settings for the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.ShowFileExtension">
+            <summary>
+            Determines whether to show or hide file extensions in the file manager.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.ShowHiddenItems">
+            <summary>
+            Determines whether to show or hide files and folders marked as hidden.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.ShowThumbnail">
+            <summary>
+            Determines whether to show or hide thumbnail images in the large icons view.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.SortOrder">
+            <summary>
+            Specifies the sort order for folders and files. Options are:
+            - `None`: Folders and files are not sorted.
+            - `Ascending`: Folders and files are sorted in ascending order.
+            - `Descending`: Folders and files are sorted in descending order.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.ToolbarSettings">
+            <summary>
+            Specifies groups of items aligned horizontally in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.UploadSettings">
+            <summary>
+            Specifies the upload settings for the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.View">
+            <summary>
+            Specifies the initial view of the file manager.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.ColorCode">
+            <summary>
+            Specifies custom color codes.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.Columns">
+            <summary>
+            Specifies the number of columns in the color palette.
+            </summary>
+            <value>
+            The default value is 10
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.Default">
+            <summary>
+            Specifies the default font color.
+            </summary>
+            <value>
+            The default value is "#ff0000"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.Mode">
+            <summary>
+            Specifies the color mode.
+            </summary>
+            <value>
+            The default value is ColorModeType.Palette
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.ModeSwitcher">
+            <summary>
+            Enables or disables the mode switcher button.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.ShowRecentColors">
+            <summary>
+            Indicates whether the recent colors section is shown in the toolbar's fontColor.
+            This property enables the section in the toolbar's  font color picker that displays the recently selected colors for quick access.
+            This will allow quick re-use of colors that were recently selected, saving time and improving efficiency.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamily.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamily.Default">
+            <summary>
+            Specifies the default font family selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamily.Items">
+            <summary>
+            Specifies the default font family items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamily.Width">
+            <summary>
+            Specifies the width of the content area.
+            </summary>
+            <value>
+            The default value is "72px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamily.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamily.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSize.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSize.Default">
+            <summary>
+            Specifies the default font size selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSize.Items">
+            <summary>
+            Specifies the default font size items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSize.Width">
+            <summary>
+            Specifies the width of the content area.
+            </summary>
+            <value>
+            The default value is "60px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSize.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSize.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormat.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormat.Default">
+            <summary>
+            Specifies the default format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormat.Types">
+            <summary>
+            Specifies the collection of default font size items for the format dropdown.
+            These items define the available options for users to select.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormat.Width">
+            <summary>
+            Specifies the width of the content area.
+            </summary>
+            <value>
+            The default value is "65px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormat.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormat.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettings.AllowedFormats">
+            <summary>
+            Defines the tag name selectors to obtain formats from elements.
+            </summary>
+            <value>
+            The default value is "b; em; font; sub; sup; kbd; i; s; u; code; strong; span; p; div; h1; h2; h3; h4; h5; h6; blockquote; ol; ul; li; pre;"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettings.DeniedFormats">
+            <summary>
+            Defines selectors for elements from which fetching formats is expressly prohibited.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatter.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatter.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatter.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.Attributes">
+            <summary>
+            Defines additional attributes for rendering the iframe.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.Enable">
+            <summary>
+            Determines whether to render the Rich Text Editor with an iframe-based editable element.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.MetaTags">
+            <summary>
+            Specifies the meta tags to be applied to the  element of the iframe.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.Resources">
+            <summary>
+            Object used to inject styles and scripts into the iframe.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.Sandbox">
+            <summary>
+            Represents the sandbox attribute for the Rich Text Editor's iframe,
+            defining the security restrictions applied to the embedded content.
+            Configure this property using a string array (e.g., ["allow-scripts", "allow-forms"]).
+            If set to an empty array, all restrictions are applied except "allow-same-origin".
+            By default, "allow-same-origin" is included in the Rich Text Editor's iframe sandbox.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.AllowedTypes">
+            <summary>
+            Specifies the allowed file types for selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.Display">
+            <summary>
+            Specifies whether the image is inserted inline or with a break.
+            </summary>
+            <value>
+            The default value is "inline"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.Height">
+            <summary>
+            Specifies the height of the image.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum file size for image uploads in bytes.
+            </summary>
+            <value>
+            The default value is 30000000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.MaxHeight">
+            <summary>
+            Defines the maximum height of the image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.MaxWidth">
+            <summary>
+            Defines the maximum width of the image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.MinHeight">
+            <summary>
+            Defines the minimum height of the image.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.MinWidth">
+            <summary>
+            Defines the minimum width of the image.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.Path">
+            <summary>
+            Specifies the path for storing and displaying images.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.RemoveUrl">
+            <summary>
+            Specifies the URL for the remove action that handles image removal on the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.Resize">
+            <summary>
+            Enables resizing for the image element.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.ResizeByPercent">
+            <summary>
+            Enables image resizing by percentage calculation.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.SaveFormat">
+            <summary>
+            Specifies whether the inserted image is saved as a blob or base64.
+            </summary>
+            <value>
+            The default value is SaveFormat.Blob
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.SaveUrl">
+            <summary>
+            Specifies the URL for the save action that handles uploaded images on the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.Width">
+            <summary>
+            Specifies the width of the image.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImportWord.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImportWord.ServiceUrl">
+            <summary>
+            Specifies the URL to receive and handle file uploads on the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImportWord.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorImportWord.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineMode.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineMode.Enable">
+            <summary>
+            Determines whether the inline toolbar in the RTE is enabled or disabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineMode.OnSelection">
+            <summary>
+            Specifies whether the inline toolbar should be rendered based on the presence of a selection.
+            When set to true, the toolbar will be displayed only when text or content is selected.
+            When set to false, the toolbar will be rendered regardless of the selection state.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineMode.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineMode.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorNumberFormatList.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorNumberFormatList.Types">
+            <summary>
+            Specifies the default options for the number format list items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorNumberFormatList.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorNumberFormatList.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.AllowedStyleProps">
+            <summary>
+            Specifies the allowed style properties when pasting in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.DeniedAttrs">
+            <summary>
+            Specifies the attributes to restrict when pasting in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.DeniedTags">
+            <summary>
+            Specifies the tags to restrict when pasting in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.KeepFormat">
+            <summary>
+            Specifies whether to keep or remove formatting when pasting in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.PlainText">
+            <summary>
+            Specifies whether to paste as plain text or not in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.Prompt">
+            <summary>
+            Specifies whether to enable the prompt for paste in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.ActionOnScroll">
+            <summary>
+            Specifies the action to perform when scrolling the target-parent container.
+            </summary>
+            <value>
+            The default value is ActionOnScroll.None
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.Audio">
+            <summary>
+            Specifies the items to render in the quick toolbar when audio is selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.Enable">
+            <summary>
+            Specifies whether to enable the quick toolbar in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.EnableAppendToBody">
+            <summary>
+            Determines whether the quick toolbar should be appended to the document body or inside the editor container.
+            When true, the toolbar renders in the body, ensuring full visibility of items in constrained widths.
+            When false, it appends inside the editor, maintaining positioning behavior inside the editor.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.Image">
+            <summary>
+            Specifies the items to render in the quick toolbar when an image is selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.Link">
+            <summary>
+            Specifies the items to render in the quick toolbar when a link is selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.ShowOnRightClick">
+            <summary>
+            Specifies whether the quick toolbar opens on right-click.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.Table">
+            <summary>
+            Specifies the items to render in the quick toolbar when a table is selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.Text">
+            <summary>
+            Specifies the items to render in the quick toolbar when text is selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.Video">
+            <summary>
+            Specifies the items to render in the quick toolbar when a video is selected.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AiAssistantSettings">
+            <summary>
+            Configures the AI Assistant functionality settings for the Rich Text Editor component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AutoSaveOnIdle">
+            <summary>
+            Enables or disables the auto-save option, which performs the save action during idle states after content changes.
+            If enabled, the editor will save content in idle state based on the `saveInterval` property's value.
+            The change event is triggered if the content has been modified since the last saved state.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BackgroundColor">
+            <summary>
+            Defines the color palette for the background color (text highlight color) toolbar command.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BulletFormatList">
+            <summary>
+            Predefines advanced list types that populate the bulletFormatList dropdown in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.CodeBlockSettings">
+            <summary>
+            Predefines advanced list types that populate the code block dropdown in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.CssClass">
+            <summary>
+            Specifies the CSS class name appended to the root element of the RichTextEditor.
+            Multiple custom CSS classes can be added.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EditorMode">
+            <summary>
+            Defines the mode of the RichTextEditor.
+            </summary>
+            <value>
+            The default value is EditorMode.HTML
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EmojiPickerSettings">
+            <summary>
+            Configures emoji picker options in the Rich Text Editor.
+            Properties:
+             iconsSet: Array representing emoji icons.
+             showSearchBox: Enables/disables the search box.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableAutoUrl">
+            <summary>
+            Enable `enableAutoUrl` to accept the given URL (relative or absolute) without validating the URL for hyperlinks.
+            Otherwise, the given URL will automatically convert to an absolute path URL by prefixing it with `https://` for hyperlinks.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableClipboardCleanup">
+            <summary>
+            Enables or disables the Clipboard Cleanup feature. When set to `true`, copy and cut operations are intercepted to remove unwanted inline styles.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableHtmlEncode">
+            <summary>
+            Determines if source code should be displayed in an encoded format.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableHtmlSanitizer">
+            <summary>
+            Indicates whether to allow cross-site scripting (XSS) or not.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableMarkdownAutoFormat">
+            <summary>
+            Enables or disables the Markdown auto-formatting feature.
+            When set to `true`, Markdown syntax typed by the user is automatically
+            converted into the corresponding HTML formatting during keypress.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnablePersistence">
+            <summary>
+            Enables or disables the persistence of the component's state between page reloads.
+            If enabled, the value of the Rich Text Editor is retained.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableResize">
+            <summary>
+            Enables or disables the resizing option in the editor.
+            When enabled, the editor can be resized by dragging the resize icon in its bottom right corner.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableRtl">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableTabKey">
+            <summary>
+            Allows the tab key action in the Rich Text Editor content.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnableXhtml">
+            <summary>
+            Indicates whether XHTML is enabled or not.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Enabled">
+            <summary>
+            Indicates whether the component is enabled or disabled.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.EnterKey">
+            <summary>
+            Specifies the tag to be inserted when the enter key is pressed.
+            </summary>
+            <value>
+            The default value is EnterKey.P
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ExportPdf">
+            <summary>
+            Describes file export options to PDF in the Rich Text Editor, such as:
+            - `serviceurl`: URL used for exporting content to PDF format.
+            - `fileName`: Specifies the default PDF file name upon export.
+            - `stylesheet`: Applies a stylesheet to the exported PDF file.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ExportWord">
+            <summary>
+            Defines file export options for the Rich Text Editor with properties like:
+            - `serviceurl`: The URL utilized for exporting editor content to Word files.
+            - `fileName`: Designates the default name for exported Word files.
+            - `stylesheet`: Applies a stylesheet to the exported Word file.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FileManagerSettings">
+            <summary>
+            Defines image manager options in the Rich Text Editor with the following attributes:
+            - `enable`: Boolean to enable or disable the image manager.
+            - `ajaxSettings`: Configures AJAX settings for image handling.
+            - `contextMenuSettings`: Manages context menu availability and options.
+            - `navigationPaneSettings`: Sets up the navigation pane display and contents.
+            - `toolbarSettings`: Specifies toolbar configuration and visible items.
+            - `uploadSettings`: Manages upload-specific configurations.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FloatingToolbarOffset">
+            <summary>
+            Keeps the toolbar fixed at the top of the Rich Text Editor during scrolling and specifies the
+            toolbar's offset from the document's top position.
+            </summary>
+            <value>
+            The default value is 0
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FontColor">
+            <summary>
+            Defines the color palette for the font color toolbar command.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FontFamily">
+            <summary>
+            Predefines font families that populate the font family dropdown in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FontSize">
+            <summary>
+            Defines the predefined font sizes that populate the font size dropdown in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Format">
+            <summary>
+            Predefines a collection of paragraph styles along with quote and code styles
+            that populate the format dropdown in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FormatPainterSettings">
+            <summary>
+            Configures the format painter options in the Rich Text Editor.
+            Properties:
+             allowedFormats: Tags selectors that allow format copying.
+             deniedFormats: Tag selectors that prevent format copying.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Formatter">
+            <summary>
+            Customize the `keyCode` to change the key value.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Height">
+            <summary>
+            Specifies the height of the Rich Text Editor component.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.HtmlAttributes">
+            <summary>
+            Allows specifying additional HTML attributes like title, name, etc.
+            Accepts multiple attributes in a key-value pair format.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.IframeSettings">
+            <summary>
+            Configures iframe mode items in the Rich Text Editor.
+            Properties:
+             enable: Boolean to place editor content in an iframe, isolating it from the page.
+             attributes: Custom style for displaying content inside the iframe. Applied to iframe body.
+             resources: Adds styles and scripts to the iframe.
+              1. styles[]: Array of CSS files for the iframe content.
+              2. scripts[]: Array of JS script files for the iframe.
+             metaTags[]: Array of meta tags for iframe's head, setting metadata (http-equiv, charset, etc.).
+             sandbox: String array defining iframe sandbox attributes, controlling security restrictions. Default includes "allow-same-origin".
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ImportWord">
+            <summary>
+            Configures the options for importing Word files in the Rich Text Editor component.
+            The `serviceUrl` property specifies the server endpoint URL where the uploaded Word file will be processed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.InlineMode">
+            <summary>
+            Configures the inline edit mode for the Rich Text Editor with the following options:
+            - `enable`: A boolean value to enable or disable the inline edit mode.
+            - `onSelection`: Determines how the toolbar is activated:
+              - If set to `true`, the toolbar appears inline upon text selection.
+              - If set to `false`, the toolbar opens when clicking on the target element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.InsertAudioSettings">
+            <summary>
+            Defines the options for inserting audio files in the Rich Text Editor, including properties such as:
+            - `allowedTypes`: Specifies the file extensions for audio files allowed to be inserted, listed as a comma-separated string (e.g., '.wav', '.mp3').
+            - `layoutOption`: Sets the default layout for audio files when inserted into the Rich Text Editor. The options are 'Inline' and 'Break'.
+            - `saveFormat`: Determines the format used to store audio files in the Rich Text Editor, either 'Base64' or 'Blob'.
+              > Choose 'Base64' for frequently inserted small audio files without the need for a specific storage location.
+            - `saveUrl`: Provides the service URL responsible for handling audio file uploads and storage on the server.
+            - `path`: Specifies the storage path for audio files and the reference for displaying them.
+            - `maxFileSize`: Sets the maximum file size allowed for audio file uploads.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.InsertImageSettings">
+            <summary>
+            Specifies the options for inserting images in the Rich Text Editor. Includes properties such as:
+            - `allowedTypes`: Specifies the allowed image file extensions as a comma-separated list (e.g., '.jpg', '.png').
+            - `display`: Sets the default display mode for an inserted image, either 'inline' or 'block'.
+            - `width`: Specifies the default width for an inserted image.
+            - `saveFormat`: Indicates the format for storing images in the editor (Base64 or Blob).
+              > Select Base64 for numerous small images without a specific physical storage location.
+            - `height`: Defines the default height for an inserted image.
+            - `saveUrl`: Specifies the URL for the service that handles image upload and storage on the server.
+            - `path`: Determines the storage location for images and their display path.
+            - `maxFileSize`: Sets the maximum file size allowed for image uploads.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.InsertVideoSettings">
+            <summary>
+            Specifies video insert options in the Rich Text Editor, detailing properties such as:
+            - `allowedTypes`: Allowed video file extensions as a comma-separated list (e.g., '.mp4', '.mov').
+            - `layoutOption`: Determines the display mode for videos ('Inline' or 'Break').
+            - `width`: Sets default width for inserted videos.
+            - `saveFormat`: Format for storing video files (Base64 or Blob).
+              > Select Base64 for numerous small video inserts without defined storage requirements.
+            - `height`: Sets default height for inserted videos.
+            - `saveUrl`: URL of the service for handling video uploads and server storage.
+            - `path`: Identifies the path for storing and displaying videos.
+            - `maxFileSize`: Maximum file size allowed for video uploads.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.KeyConfig">
+            <summary>
+            Customizes key actions in the RichTextEditor.
+            For example, German keyboard users can customize key actions using these shortcuts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.LineHeight">
+            <summary>
+            Defines the predefined line heights that populate the Line Height dropdown in the Rich Text Editor toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.MaxLength">
+            <summary>
+            Specifies the maximum number of characters allowed in the Rich Text Editor.
+            </summary>
+            <value>
+            The default value is -1
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.NumberFormatList">
+            <summary>
+            Predefines advanced list types that populate the numberFormatList dropdown in the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.PasteCleanupSettings">
+            <summary>
+            Configures paste options in the Rich Text Editor.
+            Properties:
+             prompt: Boolean to enable or disable paste prompt.
+             deniedAttrs: Attributes to restrict during paste.
+             allowedStyleProps: Style properties allowed when pasting.
+             deniedTags: Tags to restrict when pasting.
+             keepFormat: Boolean to keep or remove format when pasting.
+             plainText: Boolean to paste as plain text.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Placeholder">
+            <summary>
+            Specifies the placeholder text for the content area of the RichTextEditor when it is empty.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.QuickToolbarSettings">
+            <summary>
+            Specifies the items to be rendered in the quick toolbar based on the target element.
+            Properties:
+             enable: Boolean to show or hide the quick toolbar.
+             actionOnScroll: Options for quick toolbar behavior on scroll:
+              1. hide: The quick toolbar closes when the parent element is scrolled.
+              2. none: The quick toolbar stays open even if the parent element is scrolled.
+             link: Specifies items in the quick toolbar for links ('Open', 'Edit', 'UnLink').
+             image: Specifies items in the quick toolbar for images ('Replace', 'Align', 'Caption', 'WrapText', 'Remove', 'InsertLink', 'Display', 'AltText', 'Dimension').
+             text: Specifies items in the quick toolbar for text ('Cut', 'Copy', 'Paste').
+             audio: Specifies items for audio ('AudioReplace', 'AudioRemove', 'AudioLayoutOption').
+             video: Specifies items for video ('VideoReplace', 'VideoAlign', 'VideoRemove', 'VideoLayoutOption', 'VideoDimension').
+             enableAppendToBody: Boolean to enable or disable appending the quick toolbar to the body.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Readonly">
+            <summary>
+            Disables user interactions on the component when set to true.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.SaveInterval">
+            <summary>
+            Specifies the save interval in milliseconds for automatically saving the content.
+            The change event is triggered if the content changes from the last saved interval.
+            </summary>
+            <value>
+            The default value is 10000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ShiftEnterKey">
+            <summary>
+            Specifies tags to be inserted when the Shift + Enter keys are pressed.
+            </summary>
+            <value>
+            The default value is ShiftEnterKey.BR
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ShowCharCount">
+            <summary>
+            Enables or disables the display of the character counter.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ShowTooltip">
+            <summary>
+            Configures whether a tooltip should be displayed for the Rich Text Editor toolbar.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.SlashMenuSettings">
+            <summary>
+            Configuration options for the slash menu feature in the Editor, used to display a mention popup.
+            Properties:
+             enable: A boolean indicating whether the slash menu is enabled in the Editor.
+             items: An array specifying the list of items to be displayed in the slash menu.
+             popupWidth: Defines the width of the slash menu popup. Accepts values in pixels, numbers, or percentages. Numeric values are treated as pixels.
+             popupHeight: Defines the height of the slash menu popup. Accepts values in pixels, numbers, or percentages. Numeric values are treated as pixels.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.TableSettings">
+            <summary>
+            Specifies the options for inserting tables in the Rich Text Editor, featuring properties like:
+            - `styles`: Automatically appends a CSS class to tables for consistent styling.
+            - `width`: Defines default table width upon insertion.
+            - `minWidth`: Sets the minimum width for inserted tables.
+            - `maxWidth`: Indicates the maximum permissible width for tables.
+            - `resize`: Enables or disables table resizing functionality.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ToolbarSettings">
+            <summary>
+            Specifies the configuration for the toolbar, including the alignment and rendering type.
+            By default, the toolbar floats at the top of the RichTextEditor.
+            When you scroll down, the toolbar will move with the page applying the specified offset.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.UndoRedoSteps">
+            <summary>
+            Specifies the number of undo history steps stored in the undo/redo manager.
+            </summary>
+            <value>
+            The default value is 30
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.UndoRedoTimer">
+            <summary>
+            Specifies the interval time in milliseconds for storing actions in the undo/redo manager.
+            The minimum value is 300 milliseconds.
+            </summary>
+            <value>
+            The default value is 300
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Value">
+            <summary>
+            Specifies the initial content to be displayed in the RichTextEditor's content area. It should be a string.
+            The editor's content can also be dynamically loaded from a database, AJAX, etc.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ValueTemplate">
+            <summary>
+            Accepts a template design and assigns it as the content of the Rich Text Editor.
+            The built-in template engine provides options to compile a template string into an executable function.
+            For example, it supports expression evaluation similar to ES6 template string literals.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Width">
+            <summary>
+            Specifies the width of the Rich Text Editor.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ActionBegin">
+            <summary>
+            This event triggers before executing a command via toolbar items.
+            Cancel this event to prevent the command from executing by setting the `cancel` argument to `true`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ActionComplete">
+            <summary>
+            This event triggers after executing a command via toolbar items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AfterImageDelete">
+            <summary>
+            This event triggers when a selected image is removed from the Rich Text Editor content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AfterMediaDelete">
+            <summary>
+            This event triggers when selected media is removed from the Rich Text Editor content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AfterPasteCleanup">
+            <summary>
+            This event triggers after cleaning up copied content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AiAssistantPromptRequest">
+            <summary>
+            Triggers when a user sends a prompt to the AI Assistant using the slash menu item in the popup.
+            Use this event to handle the request with your preferred AI Provider.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AiAssistantStopRespondingClick">
+            <summary>
+            Triggers when the user clicks the stop responding button in the AI Assistant.
+            This event helps to cancel the ongoing AI Query request when the stopResponding button is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.AiAssistantToolbarClick">
+            <summary>
+            Triggers when a user selects an item from the AI Assistant toolbar using mouse, touch, or keyboard navigation.
+            Use this event to handle custom toolbar item click action.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeClipboardWrite">
+            <summary>
+            This event triggers before setting copy or cut clipboard data to clipboard.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeDialogClose">
+            <summary>
+            This event triggers before a dialog is closed.
+            Cancel this event to prevent the dialog from closing by setting the `cancel` argument to `true`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeDialogOpen">
+            <summary>
+            This event triggers before a dialog is opened.
+            Cancel this event to prevent the dialog from opening by setting the `cancel` argument to `true`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeFileUpload">
+            <summary>
+            This event triggers before the media audio/video upload process starts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeImageDrop">
+            <summary>
+            This event triggers before an image is dropped.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeImageUpload">
+            <summary>
+            This event triggers before the image upload process starts.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeMediaDrop">
+            <summary>
+            This event triggers before a media is dropped.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforePasteCleanup">
+            <summary>
+            This event triggers before cleaning up copied content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforePopupClose">
+            <summary>
+            Triggers before a popup is about to close in the editor.
+            Can be canceled by setting `args.cancel` to `true`.
+            This event is useful for cleaning up custom elements which were added to the popup element.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforePopupOpen">
+            <summary>
+            Triggers before a popup is about to open in the editor.
+            This event occurs when any popup is about to be displayed in the editor.
+            It can be used to manipulate the popup content by adding additional elements or custom logics.
+            The event can be canceled by setting `args.cancel` to `true` to prevent the popup from opening.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeQuickToolbarOpen">
+            <summary>
+            This event triggers before the quick toolbar opens.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.BeforeSanitizeHtml">
+            <summary>
+            This event triggers before sanitizing the value. Applicable only when `editorMode` is `HTML`.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Blur">
+            <summary>
+            This event triggers when the Rich Text Editor loses focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Change">
+            <summary>
+            This event triggers when the Rich Text Editor loses focus and changes have been made to the content.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Created">
+            <summary>
+            This event triggers when the Rich Text Editor is rendered.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Destroyed">
+            <summary>
+            This event triggers when the Rich Text Editor is destroyed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.DialogClose">
+            <summary>
+            This event triggers after a dialog has been closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.DialogOpen">
+            <summary>
+            This event triggers when a dialog is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.DocumentExporting">
+            <summary>
+            This event triggers just before PDF or Word export requests are dispatched by the editor, allowing user to customize the outgoing request.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FileRemoving">
+            <summary>
+            This event triggers when selected media is removed from the insert audio/video dialog.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FileSelected">
+            <summary>
+            This event triggers when media is selected or dragged into the insert media audio/video dialog.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FileUploadFailed">
+            <summary>
+            This event triggers when there is an error during media upload.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FileUploadSuccess">
+            <summary>
+            This event triggers when media has been successfully uploaded to the server side.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.FileUploading">
+            <summary>
+            This event triggers when media begins uploading in the insert media audio/video dialog.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Focus">
+            <summary>
+            This event triggers when the Rich Text Editor gains focus.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ImageRemoving">
+            <summary>
+            This event triggers when a selected image is removed from the insert image dialog.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ImageSelected">
+            <summary>
+            This event triggers when an image is selected or dragged into the insert image dialog.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ImageUploadFailed">
+            <summary>
+            This event triggers when there is an error during image upload.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ImageUploadSuccess">
+            <summary>
+            This event triggers when an image has been successfully uploaded to the server side.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ImageUploading">
+            <summary>
+            This event triggers when an image upload begins in the insert image dialog.
+            It provides access to the upload details through the event arguments.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.QuickToolbarClose">
+            <summary>
+            This event triggers after the quick toolbar has been closed.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.QuickToolbarOpen">
+            <summary>
+            This event triggers when the quick toolbar is opened.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ResizeStart">
+            <summary>
+            This event triggers when resizing starts for various elements including tables, images, videos, and the overall editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ResizeStop">
+            <summary>
+            This event triggers when resizing stops for various elements including tables, images, videos, and the overall editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.Resizing">
+            <summary>
+            This event triggers when resizing elements such as tables, images, videos, and the overall Rich Text Editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.SelectionChanged">
+            <summary>
+            This event triggers when a non-empty text selection is made or updated in the Rich Text Editor.
+            Fires in both HTML and Markdown modes, providing detailed information about the current selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.SlashMenuItemSelect">
+            <summary>
+            This event triggers when a slash menu item in the popup is selected by the user using mouse, tap, or keyboard navigation.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ToolbarClick">
+            <summary>
+            This event triggers when a Rich Text Editor toolbar item is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ToolbarStatusUpdate">
+            <summary>
+            This event is deprecated and no longer works. Use the `updatedToolbarStatus` event for undo/redo status.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.UpdatedToolbarStatus">
+            <summary>
+            This event triggers when the toolbar items status is updated.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.WordImporting">
+            <summary>
+            This event triggers when a Word document `import` is initiated by the editor, letting you customize the outgoing HTTP request before it is sent.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditor.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.BannerTemplate(System.String)">
+            <summary>
+            Specifies the template for the banner in the AI Assistant component.
+            Represents the content or layout used to render the banner. Can be a string or a function.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.Commands(System.Object)">
+            <summary>
+            Defines the predefined AI command options displayed in the command dropdown menu.
+            Each command contains text, prompts, icons, and optional nested items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.HeaderToolbarSettings(System.Object)">
+            <summary>
+            Configures the toolbar in the header section of the AI Assistant interface.
+            Allows customization of toolbar items, appearance, and behavior.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.MaxPromptHistory(System.Double)">
+            <summary>
+            Defines the maximum number of prompts that can be stored in the editor's
+            history stack.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text shown in the AI prompt textarea.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.PopupMaxHeight(System.String)">
+            <summary>
+            Sets the max height of the AI Assistant popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.PopupWidth(System.String)">
+            <summary>
+            Sets the width of the AI Assistant popup.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.PromptToolbarSettings(System.Object)">
+            <summary>
+            Configures the toolbar in the prompt editor (user input) section.
+            Allows customization of toolbar items, appearance, and behavior for the input area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.Prompts(System.Object)">
+            <summary>
+            Defines the collection of predefined prompts and their corresponding responses.
+            These prompts can be presented to the user as quick-access options.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.ResponseToolbarSettings(System.Object)">
+            <summary>
+            Configures the toolbar in the AI response viewer section.
+            Allows customization of toolbar items, appearance, and behavior for the response area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettingsBuilder.Suggestions(System.String[])">
+            <summary>
+            Defines suggestion prompts displayed to the user as guidance.
+            These suggestions help users understand what kinds of queries they can make.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettingsBuilder.AllowedTypes(System.String[])">
+            <summary>
+            Specifies the allowed file types for audio selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettingsBuilder.LayoutOption(Syncfusion.EJ2.RichTextEditor.DisplayLayoutOptions)">
+            <summary>
+            Specifies whether the audio is inserted inline or with a break.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum file size for audio uploads in bytes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettingsBuilder.Path(System.String)">
+            <summary>
+            Specifies the path for storing and displaying audio files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettingsBuilder.RemoveUrl(System.String)">
+            <summary>
+            Specifies the URL for the remove action that handles audio removal on the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettingsBuilder.SaveFormat(Syncfusion.EJ2.RichTextEditor.SaveFormat)">
+            <summary>
+            Specifies whether the inserted audio is saved as a blob or base64.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettingsBuilder.SaveUrl(System.String)">
+            <summary>
+            Specifies the URL for the save action that handles uploaded audio files on the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColorBuilder.ColorCode(System.Object)">
+            <summary>
+            Specifies custom color codes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColorBuilder.Columns(System.Double)">
+            <summary>
+            Specifies the number of columns in the color palette.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColorBuilder.Default(System.String)">
+            <summary>
+            Specifies the default background color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColorBuilder.Mode(Syncfusion.EJ2.RichTextEditor.ColorModeType)">
+            <summary>
+            Specifies the color mode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColorBuilder.ModeSwitcher(System.Boolean)">
+            <summary>
+            Enables or disables the mode switcher button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColorBuilder.ShowRecentColors(System.Boolean)">
+            <summary>
+            Indicates whether the recent colors section is shown in the toolbar's backgroundColor.
+            This property enables the section in the toolbar's  font color picker that displays the recently selected colors for quick access.
+            This will allow quick re-use of colors that were recently selected, saving time and improving efficiency.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AiAssistantSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorAIAssistantSettings)">
+            <summary>
+            Configures the AI Assistant functionality settings for the Rich Text Editor component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AutoSaveOnIdle(System.Boolean)">
+            <summary>
+            Enables or disables the auto-save option, which performs the save action during idle states after content changes.
+            If enabled, the editor will save content in idle state based on the `saveInterval` property's value.
+            The change event is triggered if the content has been modified since the last saved state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BackgroundColor(Syncfusion.EJ2.RichTextEditor.RichTextEditorBackgroundColor)">
+            <summary>
+            Defines the color palette for the background color (text highlight color) toolbar command.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BulletFormatList(Syncfusion.EJ2.RichTextEditor.RichTextEditorBulletFormatList)">
+            <summary>
+            Predefines advanced list types that populate the bulletFormatList dropdown in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.CodeBlockSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettings)">
+            <summary>
+            Predefines advanced list types that populate the code block dropdown in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the CSS class name appended to the root element of the RichTextEditor.
+            Multiple custom CSS classes can be added.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EditorMode(Syncfusion.EJ2.RichTextEditor.EditorMode)">
+            <summary>
+            Defines the mode of the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EmojiPickerSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettings)">
+            <summary>
+            Configures emoji picker options in the Rich Text Editor.
+            Properties:
+             iconsSet: Array representing emoji icons.
+             showSearchBox: Enables/disables the search box.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableAutoUrl(System.Boolean)">
+            <summary>
+            Enable `enableAutoUrl` to accept the given URL (relative or absolute) without validating the URL for hyperlinks.
+            Otherwise, the given URL will automatically convert to an absolute path URL by prefixing it with `https://` for hyperlinks.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableClipboardCleanup(System.Boolean)">
+            <summary>
+            Enables or disables the Clipboard Cleanup feature. When set to `true`, copy and cut operations are intercepted to remove unwanted inline styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableHtmlEncode(System.Boolean)">
+            <summary>
+            Determines if source code should be displayed in an encoded format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableHtmlSanitizer(System.Boolean)">
+            <summary>
+            Indicates whether to allow cross-site scripting (XSS) or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableMarkdownAutoFormat(System.Boolean)">
+            <summary>
+            Enables or disables the Markdown auto-formatting feature.
+            When set to `true`, Markdown syntax typed by the user is automatically
+            converted into the corresponding HTML formatting during keypress.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnablePersistence(System.Boolean)">
+            <summary>
+            Enables or disables the persistence of the component's state between page reloads.
+            If enabled, the value of the Rich Text Editor is retained.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableResize(System.Boolean)">
+            <summary>
+            Enables or disables the resizing option in the editor.
+            When enabled, the editor can be resized by dragging the resize icon in its bottom right corner.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableRtl(System.Boolean)">
+            <summary>
+            Enable or disable rendering component in right to left direction.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableTabKey(System.Boolean)">
+            <summary>
+            Allows the tab key action in the Rich Text Editor content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnableXhtml(System.Boolean)">
+            <summary>
+            Indicates whether XHTML is enabled or not.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Enabled(System.Boolean)">
+            <summary>
+            Indicates whether the component is enabled or disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.EnterKey(Syncfusion.EJ2.RichTextEditor.EnterKey)">
+            <summary>
+            Specifies the tag to be inserted when the enter key is pressed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ExportPdf(Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdf)">
+            <summary>
+            Describes file export options to PDF in the Rich Text Editor, such as:
+            - `serviceurl`: URL used for exporting content to PDF format.
+            - `fileName`: Specifies the default PDF file name upon export.
+            - `stylesheet`: Applies a stylesheet to the exported PDF file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ExportWord(Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWord)">
+            <summary>
+            Defines file export options for the Rich Text Editor with properties like:
+            - `serviceurl`: The URL utilized for exporting editor content to Word files.
+            - `fileName`: Designates the default name for exported Word files.
+            - `stylesheet`: Applies a stylesheet to the exported Word file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FileManagerSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettings)">
+            <summary>
+            Defines image manager options in the Rich Text Editor with the following attributes:
+            - `enable`: Boolean to enable or disable the image manager.
+            - `ajaxSettings`: Configures AJAX settings for image handling.
+            - `contextMenuSettings`: Manages context menu availability and options.
+            - `navigationPaneSettings`: Sets up the navigation pane display and contents.
+            - `toolbarSettings`: Specifies toolbar configuration and visible items.
+            - `uploadSettings`: Manages upload-specific configurations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FloatingToolbarOffset(System.Double)">
+            <summary>
+            Keeps the toolbar fixed at the top of the Rich Text Editor during scrolling and specifies the
+            toolbar's offset from the document's top position.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FontColor(Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColor)">
+            <summary>
+            Defines the color palette for the font color toolbar command.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FontFamily(Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamily)">
+            <summary>
+            Predefines font families that populate the font family dropdown in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FontSize(Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSize)">
+            <summary>
+            Defines the predefined font sizes that populate the font size dropdown in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Format(Syncfusion.EJ2.RichTextEditor.RichTextEditorFormat)">
+            <summary>
+            Predefines a collection of paragraph styles along with quote and code styles
+            that populate the format dropdown in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FormatPainterSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettings)">
+            <summary>
+            Configures the format painter options in the Rich Text Editor.
+            Properties:
+             allowedFormats: Tags selectors that allow format copying.
+             deniedFormats: Tag selectors that prevent format copying.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Formatter(Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatter)">
+            <summary>
+            Customize the `keyCode` to change the key value.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the Rich Text Editor component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Height(System.Double)">
+            <summary>
+            Specifies the height of the Rich Text Editor component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows specifying additional HTML attributes like title, name, etc.
+            Accepts multiple attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.IframeSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettings)">
+            <summary>
+            Configures iframe mode items in the Rich Text Editor.
+            Properties:
+             enable: Boolean to place editor content in an iframe, isolating it from the page.
+             attributes: Custom style for displaying content inside the iframe. Applied to iframe body.
+             resources: Adds styles and scripts to the iframe.
+              1. styles[]: Array of CSS files for the iframe content.
+              2. scripts[]: Array of JS script files for the iframe.
+             metaTags[]: Array of meta tags for iframe's head, setting metadata (http-equiv, charset, etc.).
+             sandbox: String array defining iframe sandbox attributes, controlling security restrictions. Default includes "allow-same-origin".
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ImportWord(Syncfusion.EJ2.RichTextEditor.RichTextEditorImportWord)">
+            <summary>
+            Configures the options for importing Word files in the Rich Text Editor component.
+            The `serviceUrl` property specifies the server endpoint URL where the uploaded Word file will be processed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.InlineMode(Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineMode)">
+            <summary>
+            Configures the inline edit mode for the Rich Text Editor with the following options:
+            - `enable`: A boolean value to enable or disable the inline edit mode.
+            - `onSelection`: Determines how the toolbar is activated:
+              - If set to `true`, the toolbar appears inline upon text selection.
+              - If set to `false`, the toolbar opens when clicking on the target element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.InsertAudioSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorAudioSettings)">
+            <summary>
+            Defines the options for inserting audio files in the Rich Text Editor, including properties such as:
+            - `allowedTypes`: Specifies the file extensions for audio files allowed to be inserted, listed as a comma-separated string (e.g., '.wav', '.mp3').
+            - `layoutOption`: Sets the default layout for audio files when inserted into the Rich Text Editor. The options are 'Inline' and 'Break'.
+            - `saveFormat`: Determines the format used to store audio files in the Rich Text Editor, either 'Base64' or 'Blob'.
+              > Choose 'Base64' for frequently inserted small audio files without the need for a specific storage location.
+            - `saveUrl`: Provides the service URL responsible for handling audio file uploads and storage on the server.
+            - `path`: Specifies the storage path for audio files and the reference for displaying them.
+            - `maxFileSize`: Sets the maximum file size allowed for audio file uploads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.InsertImageSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettings)">
+            <summary>
+            Specifies the options for inserting images in the Rich Text Editor. Includes properties such as:
+            - `allowedTypes`: Specifies the allowed image file extensions as a comma-separated list (e.g., '.jpg', '.png').
+            - `display`: Sets the default display mode for an inserted image, either 'inline' or 'block'.
+            - `width`: Specifies the default width for an inserted image.
+            - `saveFormat`: Indicates the format for storing images in the editor (Base64 or Blob).
+              > Select Base64 for numerous small images without a specific physical storage location.
+            - `height`: Defines the default height for an inserted image.
+            - `saveUrl`: Specifies the URL for the service that handles image upload and storage on the server.
+            - `path`: Determines the storage location for images and their display path.
+            - `maxFileSize`: Sets the maximum file size allowed for image uploads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.InsertVideoSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings)">
+            <summary>
+            Specifies video insert options in the Rich Text Editor, detailing properties such as:
+            - `allowedTypes`: Allowed video file extensions as a comma-separated list (e.g., '.mp4', '.mov').
+            - `layoutOption`: Determines the display mode for videos ('Inline' or 'Break').
+            - `width`: Sets default width for inserted videos.
+            - `saveFormat`: Format for storing video files (Base64 or Blob).
+              > Select Base64 for numerous small video inserts without defined storage requirements.
+            - `height`: Sets default height for inserted videos.
+            - `saveUrl`: URL of the service for handling video uploads and server storage.
+            - `path`: Identifies the path for storing and displaying videos.
+            - `maxFileSize`: Maximum file size allowed for video uploads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.KeyConfig(System.Object)">
+            <summary>
+            Customizes key actions in the RichTextEditor.
+            For example, German keyboard users can customize key actions using these shortcuts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.LineHeight(System.Object)">
+            <summary>
+            Defines the predefined line heights that populate the Line Height dropdown in the Rich Text Editor toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.MaxLength(System.Double)">
+            <summary>
+            Specifies the maximum number of characters allowed in the Rich Text Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.NumberFormatList(Syncfusion.EJ2.RichTextEditor.RichTextEditorNumberFormatList)">
+            <summary>
+            Predefines advanced list types that populate the numberFormatList dropdown in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.PasteCleanupSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettings)">
+            <summary>
+            Configures paste options in the Rich Text Editor.
+            Properties:
+             prompt: Boolean to enable or disable paste prompt.
+             deniedAttrs: Attributes to restrict during paste.
+             allowedStyleProps: Style properties allowed when pasting.
+             deniedTags: Tags to restrict when pasting.
+             keepFormat: Boolean to keep or remove format when pasting.
+             plainText: Boolean to paste as plain text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Placeholder(System.String)">
+            <summary>
+            Specifies the placeholder text for the content area of the RichTextEditor when it is empty.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.QuickToolbarSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettings)">
+            <summary>
+            Specifies the items to be rendered in the quick toolbar based on the target element.
+            Properties:
+             enable: Boolean to show or hide the quick toolbar.
+             actionOnScroll: Options for quick toolbar behavior on scroll:
+              1. hide: The quick toolbar closes when the parent element is scrolled.
+              2. none: The quick toolbar stays open even if the parent element is scrolled.
+             link: Specifies items in the quick toolbar for links ('Open', 'Edit', 'UnLink').
+             image: Specifies items in the quick toolbar for images ('Replace', 'Align', 'Caption', 'WrapText', 'Remove', 'InsertLink', 'Display', 'AltText', 'Dimension').
+             text: Specifies items in the quick toolbar for text ('Cut', 'Copy', 'Paste').
+             audio: Specifies items for audio ('AudioReplace', 'AudioRemove', 'AudioLayoutOption').
+             video: Specifies items for video ('VideoReplace', 'VideoAlign', 'VideoRemove', 'VideoLayoutOption', 'VideoDimension').
+             enableAppendToBody: Boolean to enable or disable appending the quick toolbar to the body.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.SaveInterval(System.Double)">
+            <summary>
+            Specifies the save interval in milliseconds for automatically saving the content.
+            The change event is triggered if the content changes from the last saved interval.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ShiftEnterKey(Syncfusion.EJ2.RichTextEditor.ShiftEnterKey)">
+            <summary>
+            Specifies tags to be inserted when the Shift + Enter keys are pressed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ShowCharCount(System.Boolean)">
+            <summary>
+            Enables or disables the display of the character counter.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ShowTooltip(System.Boolean)">
+            <summary>
+            Configures whether a tooltip should be displayed for the Rich Text Editor toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.SlashMenuSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings)">
+            <summary>
+            Configuration options for the slash menu feature in the Editor, used to display a mention popup.
+            Properties:
+             enable: A boolean indicating whether the slash menu is enabled in the Editor.
+             items: An array specifying the list of items to be displayed in the slash menu.
+             popupWidth: Defines the width of the slash menu popup. Accepts values in pixels, numbers, or percentages. Numeric values are treated as pixels.
+             popupHeight: Defines the height of the slash menu popup. Accepts values in pixels, numbers, or percentages. Numeric values are treated as pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.TableSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings)">
+            <summary>
+            Specifies the options for inserting tables in the Rich Text Editor, featuring properties like:
+            - `styles`: Automatically appends a CSS class to tables for consistent styling.
+            - `width`: Defines default table width upon insertion.
+            - `minWidth`: Sets the minimum width for inserted tables.
+            - `maxWidth`: Indicates the maximum permissible width for tables.
+            - `resize`: Enables or disables table resizing functionality.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ToolbarSettings(Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings)">
+            <summary>
+            Specifies the configuration for the toolbar, including the alignment and rendering type.
+            By default, the toolbar floats at the top of the RichTextEditor.
+            When you scroll down, the toolbar will move with the page applying the specified offset.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.UndoRedoSteps(System.Double)">
+            <summary>
+            Specifies the number of undo history steps stored in the undo/redo manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.UndoRedoTimer(System.Double)">
+            <summary>
+            Specifies the interval time in milliseconds for storing actions in the undo/redo manager.
+            The minimum value is 300 milliseconds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Value(System.String)">
+            <summary>
+            Specifies the initial content to be displayed in the RichTextEditor's content area. It should be a string.
+            The editor's content can also be dynamically loaded from a database, AJAX, etc.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ValueTemplate(System.String)">
+            <summary>
+            Accepts a template design and assigns it as the content of the Rich Text Editor.
+            The built-in template engine provides options to compile a template string into an executable function.
+            For example, it supports expression evaluation similar to ES6 template string literals.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the Rich Text Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the Rich Text Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ActionBegin(System.String)">
+            <summary>
+            This event triggers before executing a command via toolbar items.
+            Cancel this event to prevent the command from executing by setting the `cancel` argument to `true`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ActionComplete(System.String)">
+            <summary>
+            This event triggers after executing a command via toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AfterImageDelete(System.String)">
+            <summary>
+            This event triggers when a selected image is removed from the Rich Text Editor content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AfterMediaDelete(System.String)">
+            <summary>
+            This event triggers when selected media is removed from the Rich Text Editor content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AfterPasteCleanup(System.String)">
+            <summary>
+            This event triggers after cleaning up copied content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AiAssistantPromptRequest(System.String)">
+            <summary>
+            Triggers when a user sends a prompt to the AI Assistant using the slash menu item in the popup.
+            Use this event to handle the request with your preferred AI Provider.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AiAssistantStopRespondingClick(System.String)">
+            <summary>
+            Triggers when the user clicks the stop responding button in the AI Assistant.
+            This event helps to cancel the ongoing AI Query request when the stopResponding button is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.AiAssistantToolbarClick(System.String)">
+            <summary>
+            Triggers when a user selects an item from the AI Assistant toolbar using mouse, touch, or keyboard navigation.
+            Use this event to handle custom toolbar item click action.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeClipboardWrite(System.String)">
+            <summary>
+            This event triggers before setting copy or cut clipboard data to clipboard.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeDialogClose(System.String)">
+            <summary>
+            This event triggers before a dialog is closed.
+            Cancel this event to prevent the dialog from closing by setting the `cancel` argument to `true`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeDialogOpen(System.String)">
+            <summary>
+            This event triggers before a dialog is opened.
+            Cancel this event to prevent the dialog from opening by setting the `cancel` argument to `true`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeFileUpload(System.String)">
+            <summary>
+            This event triggers before the media audio/video upload process starts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeImageDrop(System.String)">
+            <summary>
+            This event triggers before an image is dropped.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeImageUpload(System.String)">
+            <summary>
+            This event triggers before the image upload process starts.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeMediaDrop(System.String)">
+            <summary>
+            This event triggers before a media is dropped.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforePasteCleanup(System.String)">
+            <summary>
+            This event triggers before cleaning up copied content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforePopupClose(System.String)">
+            <summary>
+            Triggers before a popup is about to close in the editor.
+            Can be canceled by setting `args.cancel` to `true`.
+            This event is useful for cleaning up custom elements which were added to the popup element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforePopupOpen(System.String)">
+            <summary>
+            Triggers before a popup is about to open in the editor.
+            This event occurs when any popup is about to be displayed in the editor.
+            It can be used to manipulate the popup content by adding additional elements or custom logics.
+            The event can be canceled by setting `args.cancel` to `true` to prevent the popup from opening.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeQuickToolbarOpen(System.String)">
+            <summary>
+            This event triggers before the quick toolbar opens.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.BeforeSanitizeHtml(System.String)">
+            <summary>
+            This event triggers before sanitizing the value. Applicable only when `editorMode` is `HTML`.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Blur(System.String)">
+            <summary>
+            This event triggers when the Rich Text Editor loses focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Change(System.String)">
+            <summary>
+            This event triggers when the Rich Text Editor loses focus and changes have been made to the content.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Created(System.String)">
+            <summary>
+            This event triggers when the Rich Text Editor is rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Destroyed(System.String)">
+            <summary>
+            This event triggers when the Rich Text Editor is destroyed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.DialogClose(System.String)">
+            <summary>
+            This event triggers after a dialog has been closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.DialogOpen(System.String)">
+            <summary>
+            This event triggers when a dialog is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.DocumentExporting(System.String)">
+            <summary>
+            This event triggers just before PDF or Word export requests are dispatched by the editor, allowing user to customize the outgoing request.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FileRemoving(System.String)">
+            <summary>
+            This event triggers when selected media is removed from the insert audio/video dialog.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FileSelected(System.String)">
+            <summary>
+            This event triggers when media is selected or dragged into the insert media audio/video dialog.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FileUploadFailed(System.String)">
+            <summary>
+            This event triggers when there is an error during media upload.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FileUploadSuccess(System.String)">
+            <summary>
+            This event triggers when media has been successfully uploaded to the server side.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.FileUploading(System.String)">
+            <summary>
+            This event triggers when media begins uploading in the insert media audio/video dialog.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Focus(System.String)">
+            <summary>
+            This event triggers when the Rich Text Editor gains focus.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ImageRemoving(System.String)">
+            <summary>
+            This event triggers when a selected image is removed from the insert image dialog.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ImageSelected(System.String)">
+            <summary>
+            This event triggers when an image is selected or dragged into the insert image dialog.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ImageUploadFailed(System.String)">
+            <summary>
+            This event triggers when there is an error during image upload.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ImageUploadSuccess(System.String)">
+            <summary>
+            This event triggers when an image has been successfully uploaded to the server side.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ImageUploading(System.String)">
+            <summary>
+            This event triggers when an image upload begins in the insert image dialog.
+            It provides access to the upload details through the event arguments.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.QuickToolbarClose(System.String)">
+            <summary>
+            This event triggers after the quick toolbar has been closed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.QuickToolbarOpen(System.String)">
+            <summary>
+            This event triggers when the quick toolbar is opened.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ResizeStart(System.String)">
+            <summary>
+            This event triggers when resizing starts for various elements including tables, images, videos, and the overall editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ResizeStop(System.String)">
+            <summary>
+            This event triggers when resizing stops for various elements including tables, images, videos, and the overall editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.Resizing(System.String)">
+            <summary>
+            This event triggers when resizing elements such as tables, images, videos, and the overall Rich Text Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.SelectionChanged(System.String)">
+            <summary>
+            This event triggers when a non-empty text selection is made or updated in the Rich Text Editor.
+            Fires in both HTML and Markdown modes, providing detailed information about the current selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.SlashMenuItemSelect(System.String)">
+            <summary>
+            This event triggers when a slash menu item in the popup is selected by the user using mouse, tap, or keyboard navigation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ToolbarClick(System.String)">
+            <summary>
+            This event triggers when a Rich Text Editor toolbar item is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.ToolbarStatusUpdate(System.String)">
+            <summary>
+            This event is deprecated and no longer works. Use the `updatedToolbarStatus` event for undo/redo status.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.UpdatedToolbarStatus(System.String)">
+            <summary>
+            This event triggers when the toolbar items status is updated.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBuilder.WordImporting(System.String)">
+            <summary>
+            This event triggers when a Word document `import` is initiated by the editor, letting you customize the outgoing HTTP request before it is sent.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorBulletFormatListBuilder.Types(System.Object)">
+            <summary>
+            Specifies the default options for the bullet format list items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettingsBuilder.DefaultLanguage(System.String)">
+            <summary>
+            Specifies the default language.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorCodeBlockSettingsBuilder.Languages(System.Object)">
+            <summary>
+            Specifies the default options for the code block list items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettingsBuilder.IconsSet(System.Object)">
+            <summary>
+            Specifies an array of items representing emoji icons.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorEmojiSettingsBuilder.ShowSearchBox(System.Boolean)">
+            <summary>
+            Enables or disables the search box in the emoji picker.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.EditorMode">
+            <summary>
+            Specifies the modes available for rendering the Rich Text Editor.
+            Options are either in HTML or Markdown format.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.EnterKey">
+            <summary>
+            Specifies the HTML tag used when the enter key is pressed.
+            Options include P, DIV, or BR.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.ShiftEnterKey">
+            <summary>
+            Specifies the HTML tag used when shift + enter keys are pressed.
+            Options include P, DIV, or BR.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.ToolbarType">
+            <summary>
+            Enumerates the types of toolbars available.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.RichTextEditor.ToolbarType.Expand">
+            <summary>
+            Defines ToolbarType as Expand.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.RichTextEditor.ToolbarType.MultiRow">
+            <summary>
+            Defines ToolbarType as MultiRow.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.RichTextEditor.ToolbarType.Popup">
+            <summary>
+            Defines ToolbarType as popup.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.RichTextEditor.ToolbarType.Scrollable">
+            <summary>
+            Defines ToolbarType as Scrollable.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.ToolbarPosition">
+            <summary>
+            Specifies the position of the toolbar.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.RichTextEditor.ToolbarPosition.Bottom">
+            <summary>
+            Positions the toolbar at the bottom of the RichTextEditor.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.RichTextEditor.ToolbarPosition.Top">
+            <summary>
+            Positions the toolbar at the top of the RichTextEditor.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.ActionOnScroll">
+            <summary>
+            Defines the behavior of the quick toolbar when scrolling occurs.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.SaveFormat">
+            <summary>
+            Specifies the formats available for saving images.
+            Options include saving as Base64 or Blob.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.DisplayLayoutOptions">
+            <summary>
+            Specifies the layout options for displaying audio or video content.
+            Options are Inline or Break.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditor.ColorModeType">
+            <summary>
+            Defines types to be used as colorMode for color selection in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdfBuilder.FileName(System.String)">
+            <summary>
+            Specifies the file name for the exported PDF file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdfBuilder.ServiceUrl(System.String)">
+            <summary>
+            Specifies the URL used to export RichTextEditor content into PDF files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportPdfBuilder.Stylesheet(System.String)">
+            <summary>
+            Specifies the stylesheet to be applied to the exported file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWordBuilder.FileName(System.String)">
+            <summary>
+            Specifies the file name for the exported Word file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWordBuilder.ServiceUrl(System.String)">
+            <summary>
+            Specifies the URL used to export RichTextEditor content into Word files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorExportWordBuilder.Stylesheet(System.String)">
+            <summary>
+            Specifies the stylesheet to be applied to the exported file.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.BeforeSend(System.String)">
+            <summary>
+            Event triggered before sending an AJAX request to the server.
+            Set the cancel argument to true to prevent the request.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.AjaxSettings(System.Object)">
+            <summary>
+            Specifies the AJAX settings for the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.AllowDragAndDrop(System.Boolean)">
+            <summary>
+            Enables or disables drag-and-drop functionality for files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.ContextMenuSettings(System.Object)">
+            <summary>
+            Specifies the context menu settings for the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.CssClass(System.String)">
+            <summary>
+            Specifies the root CSS class of the file manager, allowing customization by overriding styles.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.DetailsViewSettings(System.Object)">
+            <summary>
+            Specifies the details view settings for the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether to enable the file manager in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.NavigationPaneSettings(System.Object)">
+            <summary>
+            Specifies the navigation pane settings for the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.Path(System.String)">
+            <summary>
+            Specifies the current path in the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.RootAliasName(System.String)">
+            <summary>
+            Specifies the alias name for the root folder in the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.SearchSettings(System.Object)">
+            <summary>
+            Specifies the search settings for the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.ShowFileExtension(System.Boolean)">
+            <summary>
+            Determines whether to show or hide file extensions in the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.ShowHiddenItems(System.Boolean)">
+            <summary>
+            Determines whether to show or hide files and folders marked as hidden.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.ShowThumbnail(System.Boolean)">
+            <summary>
+            Determines whether to show or hide thumbnail images in the large icons view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.SortOrder(System.Object)">
+            <summary>
+            Specifies the sort order for folders and files. Options are:
+            - `None`: Folders and files are not sorted.
+            - `Ascending`: Folders and files are sorted in ascending order.
+            - `Descending`: Folders and files are sorted in descending order.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.ToolbarSettings(System.Object)">
+            <summary>
+            Specifies groups of items aligned horizontally in the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.UploadSettings(System.Object)">
+            <summary>
+            Specifies the upload settings for the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFileManagerSettingsBuilder.View(System.Object)">
+            <summary>
+            Specifies the initial view of the file manager.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColorBuilder.ColorCode(System.Object)">
+            <summary>
+            Specifies custom color codes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColorBuilder.Columns(System.Double)">
+            <summary>
+            Specifies the number of columns in the color palette.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColorBuilder.Default(System.String)">
+            <summary>
+            Specifies the default font color.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColorBuilder.Mode(Syncfusion.EJ2.RichTextEditor.ColorModeType)">
+            <summary>
+            Specifies the color mode.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColorBuilder.ModeSwitcher(System.Boolean)">
+            <summary>
+            Enables or disables the mode switcher button.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontColorBuilder.ShowRecentColors(System.Boolean)">
+            <summary>
+            Indicates whether the recent colors section is shown in the toolbar's fontColor.
+            This property enables the section in the toolbar's  font color picker that displays the recently selected colors for quick access.
+            This will allow quick re-use of colors that were recently selected, saving time and improving efficiency.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamilyBuilder.Default(System.String)">
+            <summary>
+            Specifies the default font family selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamilyBuilder.Items(System.Object)">
+            <summary>
+            Specifies the default font family items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontFamilyBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the content area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSizeBuilder.Default(System.String)">
+            <summary>
+            Specifies the default font size selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSizeBuilder.Items(System.Object)">
+            <summary>
+            Specifies the default font size items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFontSizeBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the content area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatBuilder.Default(System.String)">
+            <summary>
+            Specifies the default format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatBuilder.Types(System.Object)">
+            <summary>
+            Specifies the collection of default font size items for the format dropdown.
+            These items define the available options for users to select.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the content area.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettingsBuilder.AllowedFormats(System.String)">
+            <summary>
+            Defines the tag name selectors to obtain formats from elements.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorFormatPainterSettingsBuilder.DeniedFormats(System.String)">
+            <summary>
+            Defines selectors for elements from which fetching formats is expressly prohibited.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettingsBuilder.Attributes(System.Object)">
+            <summary>
+            Defines additional attributes for rendering the iframe.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Determines whether to render the Rich Text Editor with an iframe-based editable element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettingsBuilder.MetaTags(System.Object)">
+            <summary>
+            Specifies the meta tags to be applied to the  element of the iframe.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettingsBuilder.Resources(System.Object)">
+            <summary>
+            Object used to inject styles and scripts into the iframe.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorIFrameSettingsBuilder.Sandbox(System.String[])">
+            <summary>
+            Represents the sandbox attribute for the Rich Text Editor's iframe,
+            defining the security restrictions applied to the embedded content.
+            Configure this property using a string array (e.g., ["allow-scripts", "allow-forms"]).
+            If set to an empty array, all restrictions are applied except "allow-same-origin".
+            By default, "allow-same-origin" is included in the Rich Text Editor's iframe sandbox.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.AllowedTypes(System.String[])">
+            <summary>
+            Specifies the allowed file types for selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.Display(System.String)">
+            <summary>
+            Specifies whether the image is inserted inline or with a break.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum file size for image uploads in bytes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MaxHeight(System.String)">
+            <summary>
+            Defines the maximum height of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MaxHeight(System.Double)">
+            <summary>
+            Defines the maximum height of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MaxWidth(System.String)">
+            <summary>
+            Defines the maximum width of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MaxWidth(System.Double)">
+            <summary>
+            Defines the maximum width of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MinHeight(System.String)">
+            <summary>
+            Defines the minimum height of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MinHeight(System.Double)">
+            <summary>
+            Defines the minimum height of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MinWidth(System.String)">
+            <summary>
+            Defines the minimum width of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.MinWidth(System.Double)">
+            <summary>
+            Defines the minimum width of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.Path(System.String)">
+            <summary>
+            Specifies the path for storing and displaying images.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.RemoveUrl(System.String)">
+            <summary>
+            Specifies the URL for the remove action that handles image removal on the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.Resize(System.Boolean)">
+            <summary>
+            Enables resizing for the image element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.ResizeByPercent(System.Boolean)">
+            <summary>
+            Enables image resizing by percentage calculation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.SaveFormat(Syncfusion.EJ2.RichTextEditor.SaveFormat)">
+            <summary>
+            Specifies whether the inserted image is saved as a blob or base64.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.SaveUrl(System.String)">
+            <summary>
+            Specifies the URL for the save action that handles uploaded images on the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImageSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorImportWordBuilder.ServiceUrl(System.String)">
+            <summary>
+            Specifies the URL to receive and handle file uploads on the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineModeBuilder.Enable(System.Boolean)">
+            <summary>
+            Determines whether the inline toolbar in the RTE is enabled or disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorInlineModeBuilder.OnSelection(System.Boolean)">
+            <summary>
+            Specifies whether the inline toolbar should be rendered based on the presence of a selection.
+            When set to true, the toolbar will be displayed only when text or content is selected.
+            When set to false, the toolbar will be rendered regardless of the selection state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorNumberFormatListBuilder.Types(System.Object)">
+            <summary>
+            Specifies the default options for the number format list items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettingsBuilder.AllowedStyleProps(System.String[])">
+            <summary>
+            Specifies the allowed style properties when pasting in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettingsBuilder.DeniedAttrs(System.String[])">
+            <summary>
+            Specifies the attributes to restrict when pasting in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettingsBuilder.DeniedTags(System.String[])">
+            <summary>
+            Specifies the tags to restrict when pasting in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettingsBuilder.KeepFormat(System.Boolean)">
+            <summary>
+            Specifies whether to keep or remove formatting when pasting in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettingsBuilder.PlainText(System.Boolean)">
+            <summary>
+            Specifies whether to paste as plain text or not in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorPasteCleanupSettingsBuilder.Prompt(System.Boolean)">
+            <summary>
+            Specifies whether to enable the prompt for paste in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.ActionOnScroll(Syncfusion.EJ2.RichTextEditor.ActionOnScroll)">
+            <summary>
+            Specifies the action to perform when scrolling the target-parent container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.Audio(System.Object)">
+            <summary>
+            Specifies the items to render in the quick toolbar when audio is selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether to enable the quick toolbar in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.EnableAppendToBody(System.Boolean)">
+            <summary>
+            Determines whether the quick toolbar should be appended to the document body or inside the editor container.
+            When true, the toolbar renders in the body, ensuring full visibility of items in constrained widths.
+            When false, it appends inside the editor, maintaining positioning behavior inside the editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.Image(System.Object)">
+            <summary>
+            Specifies the items to render in the quick toolbar when an image is selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.Link(System.Object)">
+            <summary>
+            Specifies the items to render in the quick toolbar when a link is selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.ShowOnRightClick(System.Boolean)">
+            <summary>
+            Specifies whether the quick toolbar opens on right-click.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.Table(System.Object)">
+            <summary>
+            Specifies the items to render in the quick toolbar when a table is selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.Text(System.Object)">
+            <summary>
+            Specifies the items to render in the quick toolbar when text is selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorQuickToolbarSettingsBuilder.Video(System.Object)">
+            <summary>
+            Specifies the items to render in the quick toolbar when a video is selected.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether to enable or disable the slash menu in the editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettingsBuilder.Items(System.Object)">
+            <summary>
+            Defines the items to be displayed in the slash menu.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettingsBuilder.PopupHeight(System.String)">
+            <summary>
+            Specifies the height of the slash menu popup. Can be defined in pixels, numbers, or percentages.
+            A numeric value is treated as pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettingsBuilder.PopupWidth(System.String)">
+            <summary>
+            Specifies the width of the slash menu popup. Can be defined in pixels, numbers, or percentages.
+            A numeric value is treated as pixels.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.MaxWidth(System.String)">
+            <summary>
+            Defines the maximum width of the table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.MaxWidth(System.Double)">
+            <summary>
+            Defines the maximum width of the table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.MinWidth(System.String)">
+            <summary>
+            Defines the minimum width of the table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.MinWidth(System.Double)">
+            <summary>
+            Defines the minimum width of the table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.Resize(System.Boolean)">
+            <summary>
+            Enables resizing for the table element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.Styles(System.Object)">
+            <summary>
+            Class names appended by default to the table element.
+            Assists in styling the table in specific CSS styles when inserted in the editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettingsBuilder.Width(System.Double)">
+            <summary>
+            Specifies the width of the table.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.Enable(System.Boolean)">
+            <summary>
+            Specifies whether to render the toolbar in the RichTextEditor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.EnableFloating(System.Boolean)">
+            <summary>
+            Specifies whether to enable or disable the floating toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.ItemConfigs(System.Object)">
+            <summary>
+            Allows modification of the default toolbar item configuration, such as the icon class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.Items(System.Object)">
+            <summary>
+            An array of strings or objects used to configure the toolbar items.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.Position(System.Object)">
+            <summary>
+            Specifies the position of the toolbar.
+            The available positions are:
+            - Top: Toolbar appears above the content area (default)
+            - Bottom: Toolbar appears below the content area
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.Position(Syncfusion.EJ2.RichTextEditor.ToolbarPosition)">
+            <summary>
+            Specifies the position of the toolbar.
+            The available positions are:
+            - Top: Toolbar appears above the content area (default)
+            - Bottom: Toolbar appears below the content area
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.Position(System.String)">
+            <summary>
+            Specifies the position of the toolbar.
+            The available positions are:
+            - Top: Toolbar appears above the content area (default)
+            - Bottom: Toolbar appears below the content area
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettingsBuilder.Type(Syncfusion.EJ2.RichTextEditor.ToolbarType)">
+            <summary>
+            Specifies the display types of the toolbar.
+            The available types are:
+            - Expand: Toolbar items fit within available space, and the rest are placed in the extended menu.
+            - MultiRow: Toolbar placed at the top of the RichTextEditor editing area.
+            - Scrollable: Toolbar items displayed in a single line with horizontal scrolling enabled.
+            - Popup: Toolbar items displayed in popup container.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.AllowedTypes(System.String[])">
+            <summary>
+            Specifies the allowed file types for video selection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.LayoutOption(Syncfusion.EJ2.RichTextEditor.DisplayLayoutOptions)">
+            <summary>
+            Specifies whether the video is inserted inline or with a break.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum file size for video uploads in bytes.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MaxHeight(System.String)">
+            <summary>
+            Defines the maximum height of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MaxHeight(System.Double)">
+            <summary>
+            Defines the maximum height of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MaxWidth(System.String)">
+            <summary>
+            Defines the maximum width of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MaxWidth(System.Double)">
+            <summary>
+            Defines the maximum width of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MinHeight(System.String)">
+            <summary>
+            Defines the minimum height of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MinHeight(System.Double)">
+            <summary>
+            Defines the minimum height of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MinWidth(System.String)">
+            <summary>
+            Defines the minimum width of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.MinWidth(System.Double)">
+            <summary>
+            Defines the minimum width of the video.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.Path(System.String)">
+            <summary>
+            Specifies the path for storing and displaying video files.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.RemoveUrl(System.String)">
+            <summary>
+            Specifies the URL for the remove action that handles video removal on the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.Resize(System.Boolean)">
+            <summary>
+            Enables resizing for the video element.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.ResizeByPercent(System.Boolean)">
+            <summary>
+            Enables video resizing by percentage calculation.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.SaveFormat(Syncfusion.EJ2.RichTextEditor.SaveFormat)">
+            <summary>
+            Specifies whether the inserted video is saved as a blob or base64.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.SaveUrl(System.String)">
+            <summary>
+            Specifies the URL for the save action that handles uploaded video files on the server.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettingsBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of the video.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings.Enable">
+            <summary>
+            Specifies whether to enable or disable the slash menu in the editor.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings.Items">
+            <summary>
+            Defines the items to be displayed in the slash menu.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings.PopupHeight">
+            <summary>
+            Specifies the height of the slash menu popup. Can be defined in pixels, numbers, or percentages.
+            A numeric value is treated as pixels.
+            </summary>
+            <value>
+            The default value is "320px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings.PopupWidth">
+            <summary>
+            Specifies the width of the slash menu popup. Can be defined in pixels, numbers, or percentages.
+            A numeric value is treated as pixels.
+            </summary>
+            <value>
+            The default value is "300px"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorSlashMenuSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.MaxWidth">
+            <summary>
+            Defines the maximum width of the table.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.MinWidth">
+            <summary>
+            Defines the minimum width of the table.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.Resize">
+            <summary>
+            Enables resizing for the table element.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.Styles">
+            <summary>
+            Class names appended by default to the table element.
+            Assists in styling the table in specific CSS styles when inserted in the editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.Width">
+            <summary>
+            Specifies the width of the table.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorTableSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.Enable">
+            <summary>
+            Specifies whether to render the toolbar in the RichTextEditor.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.EnableFloating">
+            <summary>
+            Specifies whether to enable or disable the floating toolbar.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.ItemConfigs">
+            <summary>
+            Allows modification of the default toolbar item configuration, such as the icon class.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.Items">
+            <summary>
+            An array of strings or objects used to configure the toolbar items.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.Position">
+            <summary>
+            Specifies the position of the toolbar.
+            The available positions are:
+            - Top: Toolbar appears above the content area (default)
+            - Bottom: Toolbar appears below the content area
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.Type">
+            <summary>
+            Specifies the display types of the toolbar.
+            The available types are:
+            - Expand: Toolbar items fit within available space, and the rest are placed in the extended menu.
+            - MultiRow: Toolbar placed at the top of the RichTextEditor editing area.
+            - Scrollable: Toolbar items displayed in a single line with horizontal scrolling enabled.
+            - Popup: Toolbar items displayed in popup container.
+            </summary>
+            <value>
+            The default value is ToolbarType.Expand
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorToolbarSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.AllowedTypes">
+            <summary>
+            Specifies the allowed file types for video selection.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.Height">
+            <summary>
+            Specifies the height of the video.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.LayoutOption">
+            <summary>
+            Specifies whether the video is inserted inline or with a break.
+            </summary>
+            <value>
+            The default value is DisplayLayoutOptions.Inline
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum file size for video uploads in bytes.
+            </summary>
+            <value>
+            The default value is 30000000
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.MaxHeight">
+            <summary>
+            Defines the maximum height of the video.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.MaxWidth">
+            <summary>
+            Defines the maximum width of the video.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.MinHeight">
+            <summary>
+            Defines the minimum height of the video.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.MinWidth">
+            <summary>
+            Defines the minimum width of the video.
+            </summary>
+            <value>
+            The default value is "0"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.Path">
+            <summary>
+            Specifies the path for storing and displaying video files.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.RemoveUrl">
+            <summary>
+            Specifies the URL for the remove action that handles video removal on the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.Resize">
+            <summary>
+            Enables resizing for the video element.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.ResizeByPercent">
+            <summary>
+            Enables video resizing by percentage calculation.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.SaveFormat">
+            <summary>
+            Specifies whether the inserted video is saved as a blob or base64.
+            </summary>
+            <value>
+            The default value is SaveFormat.Blob
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.SaveUrl">
+            <summary>
+            Specifies the URL for the save action that handles uploaded video files on the server.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.Width">
+            <summary>
+            Specifies the width of the video.
+            </summary>
+            <value>
+            The default value is "auto"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.RichTextEditor.RichTextEditorVideoSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditorForExtension">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RichTextEditor(System.String)">
+            <summary>
+             `ejs-richtexteditor` represents the Angular richtexteditor Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RichTextEditor(System.String,Syncfusion.EJ2.RichTextEditor.RichTextEditor)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.RichTextEditor(System.String,Syncfusion.EJ2.RichTextEditor.RichTextEditor,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.RichTextEditorExtensions">
+            <summary>
+            Extension methods for RichTextEditor components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditorExtensions.RichTextEditor(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>RichTextEditor component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditorExtensions.RichTextEditor(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.RichTextEditor.RichTextEditor)">
+            <summary>RichTextEditor component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.RichTextEditorExtensions.RichTextEditor(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.RichTextEditor.RichTextEditor,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>RichTextEditor component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,1039 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.AspNetMvc.ImageEditor</name>
+    </assembly>
+    <members>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.Blur">
+            <summary>
+            Represents a finetune setting for adjusting the blur of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.Brightness">
+            <summary>
+            Represents a finetune setting for adjusting the brightness of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.Contrast">
+            <summary>
+            Represents a finetune setting for adjusting the contrast of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.Exposure">
+            <summary>
+            Represents a finetune setting for adjusting the exposure of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.Hue">
+            <summary>
+            Represents a finetune setting for adjusting the hue of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.Opacity">
+            <summary>
+            Represents a finetune setting for adjusting the opacity of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.Saturation">
+            <summary>
+            Represents a finetune setting for adjusting the saturation of an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFontFamily.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFontFamily.Default">
+            <summary>
+            Specifies default font family selection
+            </summary>
+            <value>
+            The default value is "Arial"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFontFamily.Items">
+            <summary>
+            Specifies default font family items
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFontFamily.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorFontFamily.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.TagName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.NameSpace">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ClassName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.IsFor">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.HtmlAttributes">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.AllowUndoRedo">
+            <summary>
+            Specifies a boolean value whether enable undo/redo operations in the image editor.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.CssClass">
+            <summary>
+            Defines one or more CSS classes that can be used to customize the appearance of an Image Editor component.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Disabled">
+            <summary>
+            Defines whether an Image Editor component is enabled or disabled.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.FinetuneSettings">
+            <summary>
+            Specifies the finetune settings option which can be used to perform color adjustments in the image editor control.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.FontFamily">
+            <summary>
+            Predefine the font families that populate in font family dropdown list from the toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Height">
+            <summary>
+            Specifies the height of the Image Editor.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ImageSmoothingEnabled">
+            <summary>
+            Determines whether high-quality images should be smoothed when rendered.
+            </summary>
+            <value>
+            The default value is false
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Locale">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+            <value>
+            The default value is ""
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.QuickAccessToolbarTemplate">
+            <summary>
+            Specifies a template for the quick access toolbar.
+            Use this property to customize the quick access toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.ImageEditor.ImageEditor.SelectionSettings" -->
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ShowQuickAccessToolbar">
+            <summary>
+            Specifies whether to show/hide the quick access toolbar.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Theme">
+            <summary>
+            Specifies the theme of the Image Editor. The appearance of the shape selection in Image Editor is determined by this property.
+            </summary>
+            <value>
+            The default value is Theme.Bootstrap5
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.ImageEditor.ImageEditor.Toolbar" -->
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ToolbarTemplate">
+            <summary>
+            Specifies a custom template for the toolbar of an image editor control.
+            A string that specifies a custom template for the toolbar of the image editor. If this property is defined, the 'toolbar' property will not have any effect.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.UploadSettings">
+            <summary>
+            Represents the settings for configuring image uploads.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Width">
+            <summary>
+            Specifies the width of an Image Editor.
+            </summary>
+            <value>
+            The default value is "100%"
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.ImageEditor.ImageEditor.ZoomSettings" -->
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.BeforeSave">
+            <summary>
+            Event callback that is raised before an image is saved.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Click">
+            <summary>
+            Event callback that is raised while clicking on an image in the Image Editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Created">
+            <summary>
+            Event callback that is raised after rendering the Image Editor component.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Cropping">
+            <summary>
+            Event callback that is raised while cropping an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Destroyed">
+            <summary>
+            Event callback that is raised once the component is destroyed with its elements and bound events.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.EditComplete">
+            <summary>
+            Event callback that is triggered after the completion of an editing action in the image editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.FileOpened">
+            <summary>
+            Event callback that is raised once an image is opened in an Image Editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.FinetuneValueChanging">
+            <summary>
+            Event callback that is raised when applying fine tune to an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Flipping">
+            <summary>
+            Event callback that is raised while flipping an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.FrameChange">
+            <summary>
+             Event callback that is raised while applying frames on an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ImageFiltering">
+            <summary>
+            Event callback that is raised when applying filter to an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Panning">
+            <summary>
+            Event callback that is raised while panning an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.QuickAccessToolbarItemClick">
+            <summary>
+            Event callback that is raised once the quick access toolbar item is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.QuickAccessToolbarOpen">
+            <summary>
+            Event callback that is raised when opening the quick access toolbar.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Resizing">
+            <summary>
+            Event callback that is raised while resizing an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Rotating">
+            <summary>
+            Event callback that is raised while rotating an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Saved">
+            <summary>
+            Event callback that is raised once an image is saved.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.SelectionChanging">
+            <summary>
+            Event callback that is raised while changing selection in an Image Editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ShapeChange">
+            <summary>
+            Event callback that is raised after shape changing action is performed in an image editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ShapeChanging">
+            <summary>
+            Event callback that is raised while changing shapes in an Image Editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ToolbarCreated">
+            <summary>
+            Event callback that is raised once the toolbar is created.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ToolbarItemClicked">
+            <summary>
+            Event callback that is raised once the toolbar item is clicked.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.ToolbarUpdating">
+            <summary>
+            Event callback that is raised while updating/refreshing the toolbar
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditor.Zooming">
+            <summary>
+            Event callback that is raised while zooming an image.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="T:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.HtmlAttributes(System.Object)">
+            <summary>
+            Allows additional HTML attributes such as title, name, etc., and
+            accepts n number of attributes in a key-value pair format.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.AllowUndoRedo(System.Boolean)">
+            <summary>
+            Specifies a boolean value whether enable undo/redo operations in the image editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.CssClass(System.String)">
+            <summary>
+            Defines one or more CSS classes that can be used to customize the appearance of an Image Editor component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Disabled(System.Boolean)">
+            <summary>
+            Defines whether an Image Editor component is enabled or disabled.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.FinetuneSettings(Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettings)">
+            <summary>
+            Specifies the finetune settings option which can be used to perform color adjustments in the image editor control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.FontFamily(Syncfusion.EJ2.ImageEditor.ImageEditorFontFamily)">
+            <summary>
+            Predefine the font families that populate in font family dropdown list from the toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Height(System.String)">
+            <summary>
+            Specifies the height of the Image Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ImageSmoothingEnabled(System.Boolean)">
+            <summary>
+            Determines whether high-quality images should be smoothed when rendered.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Locale(System.String)">
+            <summary>
+            Overrides the global culture and localization value for this component. Default global culture is 'en-US'.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.QuickAccessToolbarTemplate(System.String)">
+            <summary>
+            Specifies a template for the quick access toolbar.
+            Use this property to customize the quick access toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.SelectionSettings(Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettings)">
+            <summary>
+            Specifies the selection settings to customize selection.
+            A 'SelectionSettingsModel' value that specifies the the customization related options which are enabled in image editor control. The default value is null.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ShowQuickAccessToolbar(System.Boolean)">
+            <summary>
+            Specifies whether to show/hide the quick access toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Theme(Syncfusion.EJ2.ImageEditor.Theme)">
+            <summary>
+            Specifies the theme of the Image Editor. The appearance of the shape selection in Image Editor is determined by this property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Toolbar(System.Object)">
+            <summary>
+            Specifies the toolbar items to perform UI interactions.
+            It accepts both string[] and ItemModel[] to configure its toolbar items. The default value is null.
+            If the property is not defined in the control, the default toolbar will be rendered with preconfigured toolbar commands.
+            If the property is defined as empty collection, the toolbar will not be rendered.
+            The preconfigured toolbar commands are
+            - Crop: helps to crop an image as ellipse, square, various ratio aspects, custom selection with resize, drag and drop.
+            - Straightening: helps to rotate an image by a specified angle.
+            - Annotate: help to insert a shape on image that supports rectangle, ellipse, line, arrow, path, text, image and freehand drawing with resize, drag and drop, and customize its appearance.
+            - Transform: helps to rotate and flip an image.
+            - Finetunes: helps to perform adjustments on an image.
+            - Filters: helps to perform predefined color filters.
+            - Frame: helps to add decorative borders or frames around images.
+            - Resize: helps to modify the dimensions of an image.
+            - ZoomIn: performs zoom-in an image.
+            - ZoomOut: performs zoom-out an image.
+            - Save: save the modified image.
+            - Open: open an image to perform editing.
+            - Undo: helps to revert the last action.
+            - Redo: helps to redo the last action.
+            - Reset: reset the modification and restore the original image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ToolbarTemplate(System.String)">
+            <summary>
+            Specifies a custom template for the toolbar of an image editor control.
+            A string that specifies a custom template for the toolbar of the image editor. If this property is defined, the 'toolbar' property will not have any effect.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.UploadSettings(Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettings)">
+            <summary>
+            Represents the settings for configuring image uploads.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Width(System.String)">
+            <summary>
+            Specifies the width of an Image Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ZoomSettings(Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings)">
+            <summary>
+            Specifies the zoom settings to perform zooming action.
+            A 'ZoomSettingsModel' value that specifies the the zoom related options which are enabled in image editor control. The default value is null.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.BeforeSave(System.String)">
+            <summary>
+            Event callback that is raised before an image is saved.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Click(System.String)">
+            <summary>
+            Event callback that is raised while clicking on an image in the Image Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Created(System.String)">
+            <summary>
+            Event callback that is raised after rendering the Image Editor component.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Cropping(System.String)">
+            <summary>
+            Event callback that is raised while cropping an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Destroyed(System.String)">
+            <summary>
+            Event callback that is raised once the component is destroyed with its elements and bound events.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.EditComplete(System.String)">
+            <summary>
+            Event callback that is triggered after the completion of an editing action in the image editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.FileOpened(System.String)">
+            <summary>
+            Event callback that is raised once an image is opened in an Image Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.FinetuneValueChanging(System.String)">
+            <summary>
+            Event callback that is raised when applying fine tune to an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Flipping(System.String)">
+            <summary>
+            Event callback that is raised while flipping an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.FrameChange(System.String)">
+            <summary>
+             Event callback that is raised while applying frames on an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ImageFiltering(System.String)">
+            <summary>
+            Event callback that is raised when applying filter to an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Panning(System.String)">
+            <summary>
+            Event callback that is raised while panning an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.QuickAccessToolbarItemClick(System.String)">
+            <summary>
+            Event callback that is raised once the quick access toolbar item is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.QuickAccessToolbarOpen(System.String)">
+            <summary>
+            Event callback that is raised when opening the quick access toolbar.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Resizing(System.String)">
+            <summary>
+            Event callback that is raised while resizing an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Rotating(System.String)">
+            <summary>
+            Event callback that is raised while rotating an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Saved(System.String)">
+            <summary>
+            Event callback that is raised once an image is saved.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.SelectionChanging(System.String)">
+            <summary>
+            Event callback that is raised while changing selection in an Image Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ShapeChange(System.String)">
+            <summary>
+            Event callback that is raised after shape changing action is performed in an image editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ShapeChanging(System.String)">
+            <summary>
+            Event callback that is raised while changing shapes in an Image Editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ToolbarCreated(System.String)">
+            <summary>
+            Event callback that is raised once the toolbar is created.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ToolbarItemClicked(System.String)">
+            <summary>
+            Event callback that is raised once the toolbar item is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.ToolbarUpdating(System.String)">
+            <summary>
+            Event callback that is raised while updating/refreshing the toolbar
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorBuilder.Zooming(System.String)">
+            <summary>
+            Event callback that is raised while zooming an image.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.ImageEditor.Theme">
+            <summary>
+             An enum representing the available themes in the image editor.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Bootstrap">
+            <summary>
+            The Bootstrap theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Bootstrap4">
+            <summary>
+            The Bootstrap 4 theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Bootstrap5">
+            <summary>
+            The Bootstrap 5 theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Bootstrap5Dark">
+            <summary>
+            The dark variant of the Bootstrap 5 theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.BootstrapDark">
+            <summary>
+            The dark variant of the Bootstrap theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Fabric">
+            <summary>
+            The Fabric theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.FabricDark">
+            <summary>
+            The dark variant of the Fabric theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Fluent">
+            <summary>
+            The Fluent UI theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Fluent2">
+            <summary>
+            The Fluent 2.0 UI theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Fluent2Dark">
+            <summary>
+            The dark variant of the Fluent 2.0 UI theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.FluentDark">
+            <summary>
+            The dark variant of the Fluent UI theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Highcontrast">
+            <summary>
+            The high contrast theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Material">
+            <summary>
+            The Material Design theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.MaterialDark">
+            <summary>
+            The dark variant of the Material Design theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Tailwind">
+            <summary>
+            The Tailwind CSS theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Tailwind3">
+            <summary>
+            The Tailwind 3 UI theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.Tailwind3Dark">
+            <summary>
+            The dark variant of the Tailwind 3 UI theme.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.Theme.TailwindDark">
+            <summary>
+            The dark variant of the Tailwind CSS theme.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.EJ2.ImageEditor.ZoomTrigger">
+            <summary>
+            An enumeration representing the different ways to trigger zooming in the image editor.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.ZoomTrigger.Commands">
+            <summary>
+            Zooming triggered by command keys.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.ZoomTrigger.MouseWheel">
+            <summary>
+            Zooming triggered by mouse wheel.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.ZoomTrigger.Pinch">
+            <summary>
+            Zooming triggered by pinch gesture.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.EJ2.ImageEditor.ZoomTrigger.Toolbar">
+            <summary>
+            Zooming triggered by toolbar button click.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettingsBuilder.Blur(System.Object)">
+            <summary>
+            Represents a finetune setting for adjusting the blur of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettingsBuilder.Brightness(System.Object)">
+            <summary>
+            Represents a finetune setting for adjusting the brightness of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettingsBuilder.Contrast(System.Object)">
+            <summary>
+            Represents a finetune setting for adjusting the contrast of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettingsBuilder.Exposure(System.Object)">
+            <summary>
+            Represents a finetune setting for adjusting the exposure of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettingsBuilder.Hue(System.Object)">
+            <summary>
+            Represents a finetune setting for adjusting the hue of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettingsBuilder.Opacity(System.Object)">
+            <summary>
+            Represents a finetune setting for adjusting the opacity of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFinetuneSettingsBuilder.Saturation(System.Object)">
+            <summary>
+            Represents a finetune setting for adjusting the saturation of an image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFontFamilyBuilder.Default(System.String)">
+            <summary>
+            Specifies default font family selection
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorFontFamilyBuilder.Items(System.Object)">
+            <summary>
+            Specifies default font family items
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettingsBuilder.FillColor(System.String)">
+            <summary>
+            Represents fill color of circle selection in the image editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettingsBuilder.ShowCircle(System.Boolean)">
+            <summary>
+            Specifies a boolean value whether to show circle on selection in the image editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettingsBuilder.StrokeColor(System.String)">
+            <summary>
+            Represents stroke color of circle selection in the image editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettingsBuilder.AllowedExtensions(System.String)">
+            <summary>
+            Specifies the allowed file extensions for uploaded images.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettingsBuilder.MaxFileSize(System.Double)">
+            <summary>
+            Specifies the maximum size (in bytes) for the uploaded image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettingsBuilder.MinFileSize(System.Double)">
+            <summary>
+            Specifies the minimum size (in bytes) for the uploaded image.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettingsBuilder.MaxZoomFactor(System.Double)">
+            <summary>
+            Specifies the maximum zooming level to limit the zooming.
+            An integer value that specifies the maximum zooming level. And the default value is 10 (1000 percent).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettingsBuilder.MinZoomFactor(System.Double)">
+            <summary>
+            Specifies the minimum zooming level to limit the zooming.
+            An integer value that specifies the minimum zooming level. And the default value is 1 (100%).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettingsBuilder.ZoomFactor(System.Double)">
+            <summary>
+            Specifies the default zoom factor to be applied on initial loading of image.
+            An integer value that specifies the current zooming level. And the default value is 1 (100 percent).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettingsBuilder.ZoomPoint(System.Object)">
+            <summary>
+            Specifies the point in which the zooming  has been performed in the image editor.
+            A point value that specifies the current zooming point.
+            And the default value is null, and it can be considered as center point of the image editor.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettingsBuilder.ZoomTrigger(Syncfusion.EJ2.ImageEditor.ZoomTrigger)">
+            <summary>
+            Specifies the available options for zooming in an image editor control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettings.FillColor">
+            <summary>
+            Represents fill color of circle selection in the image editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettings.ShowCircle">
+            <summary>
+            Specifies a boolean value whether to show circle on selection in the image editor.
+            </summary>
+            <value>
+            The default value is true
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettings.StrokeColor">
+            <summary>
+            Represents stroke color of circle selection in the image editor.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorSelectionSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettings.AllowedExtensions">
+            <summary>
+            Specifies the allowed file extensions for uploaded images.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettings.MaxFileSize">
+            <summary>
+            Specifies the maximum size (in bytes) for the uploaded image.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettings.MinFileSize">
+            <summary>
+            Specifies the minimum size (in bytes) for the uploaded image.
+            </summary>
+            <value>
+            The default value is Double.NaN
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorUploadSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.IsComplex">
+            <exclude/>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.MaxZoomFactor">
+            <summary>
+            Specifies the maximum zooming level to limit the zooming.
+            An integer value that specifies the maximum zooming level. And the default value is 10 (1000 percent).
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.MinZoomFactor">
+            <summary>
+            Specifies the minimum zooming level to limit the zooming.
+            An integer value that specifies the minimum zooming level. And the default value is 1 (100%).
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.ZoomFactor">
+            <summary>
+            Specifies the default zoom factor to be applied on initial loading of image.
+            An integer value that specifies the current zooming level. And the default value is 1 (100 percent).
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.ZoomPoint" -->
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.ZoomTrigger">
+            <summary>
+            Specifies the available options for zooming in an image editor control.
+            </summary>
+            <value>
+            The default value is null
+            </value>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.ContentTemplate">
+            <summary> 
+            To get or set value for ContentTemplate.  
+            </summary>
+        </member>
+        <member name="P:Syncfusion.EJ2.ImageEditor.ImageEditorZoomSettings.ParentPropertyName">
+            <exclude/>
+        </member>
+        <member name="T:Syncfusion.EJ2.EJ2">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ImageEditor(System.String)">
+            <summary>
+             Represents the EJ2 Angular ImageEditor Component. 
+            </summary>
+             <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ImageEditor(System.String,Syncfusion.EJ2.ImageEditor.ImageEditor)">
+            <exclude />
+        </member>
+        <member name="M:Syncfusion.EJ2.EJ2.ImageEditor(System.String,Syncfusion.EJ2.ImageEditor.ImageEditor,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <exclude />
+        </member>
+        <member name="T:Syncfusion.EJ2.ImageEditorExtensions">
+            <summary>
+            Extension methods for ImageEditor components.
+            Resolves Html.EJS().X() calls after the project split by targeting EJ2Base,
+            which EJ2For&lt;TModel&gt; inherits — no view changes required.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditorExtensions.ImageEditor(Syncfusion.EJ2.EJ2Base,System.String)">
+            <summary>ImageEditor component — id only.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditorExtensions.ImageEditor(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.ImageEditor.ImageEditor)">
+            <summary>ImageEditor component — id + Model.</summary>
+        </member>
+        <member name="M:Syncfusion.EJ2.ImageEditorExtensions.ImageEditor(Syncfusion.EJ2.EJ2Base,System.String,Syncfusion.EJ2.ImageEditor.ImageEditor,System.Collections.Generic.IDictionary{System.String,System.Object})">
+            <summary>ImageEditor component — id + Model + htmlAttr.</summary>
+        </member>
+    </members>
+</doc>
