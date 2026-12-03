@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/block-editor/api/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/block-editor/events/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/block-editor/markdownBlocks/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/block-editor/overview/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/block-editor/pastesettings/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/block-editor/template-gallery/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/headless-editor/basic-editing/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/headless-editor/default-functionalities/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/headless-editor/full-featured-editing/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/headless-editor/overview/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/mark-down-editor/custom-format/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/mark-down-editor/default-functionalities/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/mark-down-editor/mention-integration/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/mark-down-editor/overview/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/@syncfusion/ej2-sample-helper-test/platform/javascript/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/@syncfusion/ej2-sample-helper-test/platform/javascript/src/common/plnk-template/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/@syncfusion/ej2-sample-helper-test/platform/react/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/@syncfusion/ej2-sample-helper-test/platform/react/src/common/plnk-template/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/@syncfusion/ej2-sample-helper-test/platform/typescript/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/@syncfusion/ej2-sample-helper-test/platform/typescript/src/common/plnk-template/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/browser-sync-ui/public/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/grunt.html.injection/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/grunt.sass.autoprefixer/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/grunt.sass/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/gulp.browserify/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/gulp.ruby.sass/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/gulp.sass/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/gulp.swig/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/gulp.task.sequence/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/html.injection/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/middleware.css.injection/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/server.gzipped.assets/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/server.includes/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/server.middleware/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/server/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/webpack.babel/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/webpack.monkey-hot-loader/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/webpack.preact-hot-loader/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/webpack.react-hot-loader/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/webpack.react-transform-hmr/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/webpack.typescript.react/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/bs-recipes/recipes/webpack.typescript/app/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/codemirror/mode/rpm/changes/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/console-browserify/test/static/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/crypto-browserify/example/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/date-now/test/static/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/elasticlunr/docs/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/elasticlunr/example/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/elasticlunr/test/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/eventsource/example/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/gulp-protractor/example_2/build/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/gulp-webpack/node_modules/crypto-browserify/example/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/gulp-webpack/node_modules/vm-browserify/example/run/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/hasher/dist/docs/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/playwright-core/lib/vite/dashboard/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/playwright-core/lib/vite/htmlReport/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/playwright-core/lib/vite/recorder/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/playwright-core/lib/vite/traceViewer/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/selenium-webdriver/node_modules/tmp/coverage/lcov-report/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/selenium-webdriver/node_modules/tmp/coverage/lcov-report/lib/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/signals/dist/docs/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/tributejs/example/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/unique-filename/coverage/__root__/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/unique-filename/coverage/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/node_modules/vm-browserify/example/run/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/basic-editing/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/chat-ui/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/custom-tool/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/editor-in-dialog/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/email-composer/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/events/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/forum-discussion/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/full-featured-editing/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/html-preview/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/inline-editing/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/methods/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/properties/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/slash-commands/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/tab/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor-ui/toolbar/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/ajax-load/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/api/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/auto-save/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/blog-posting/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/bottom-toolbar/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/client-side-events/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/code-mirror/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/enter-key-configuration/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/export-word/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/file-browser/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/form-validation/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/format-painter/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/iframe/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/image-editor-integration/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/image/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/import-word/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/inline/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/insert-emoticons/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/insert-media/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/insert-special-characters/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/mail-merge/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/mention-integration/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/online-html-editor/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/paste-cleanup/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/print/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/quick-format-toolbar/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/quick-toolbar/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/resize-editor/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/rich-text-editor/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/slash-commands/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/smart-suggestion/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/tools/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/tribute/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/rich-text-editor/types/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/javascript/demos/src/common/plnk-template/index.html</loc>
+   <lastmod>2026-11-13</lastmod>
+   </url>
+  
+  </urlset>

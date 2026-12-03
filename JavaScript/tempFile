@@ -1,0 +1,7 @@
+
+> @syncfusion/ej2-javascript-samples@1.0.0 ci-publish
+> gulp publish-ui-build-sample
+
+{}
+[13:08:32] Using gulpfile ~/workspace/ES/ej2-rte-js-demos/gulpfile.js
+[13:08:32] Starting 'publish-ui-build-sample'...

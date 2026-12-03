@@ -1,0 +1,67 @@
+<div class="control-section">
+    <div class="headless-toolbar-wrapper">
+        <div id="toolbar"></div>
+    </div>
+    <div id="image-insert-dialog"></div>
+    <div id="link-dialog"></div>
+    <div class="headless-editor-surface">
+        <div id="headless-editor"></div>
+    </div>
+</div>
+
+<style>
+    .headless-editor-surface {
+        margin-top: 15px;
+    }
+
+    .e-toolbar .e-toolbar-item.e-active {
+        background-color: #e0e0e0;
+        border-radius: 4px;
+    }
+
+    .headless-toolbar-wrapper {
+        width: 100%;
+        display: block;
+        background: #ffffff;
+        border: 1px solid #d7dce3;
+        border-radius: 8px;
+        box-sizing: border-box;
+        box-shadow:
+            0 1px 2px rgba(0, 0, 0, 0.04),
+            0 2px 6px rgba(0, 0, 0, 0.04);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .e-toolbar .e-toolbar-item.e-active .e-btn {
+        background-color: transparent;
+    }
+
+    .headless-editor-surface {
+        width: 100%;
+        min-height: 420px;
+        padding: 24px;
+        background: #ffffff;
+        border: 1px solid #d7dce3;
+        border-radius: 8px;
+        box-sizing: border-box;
+        box-shadow:
+            0 1px 2px rgba(0, 0, 0, 0.03),
+            0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+</style>
+
+<div id="action-description">
+    <p>This sample demonstrates the default formatting features of the <code>Headless Editor</code>.</p>
+</div>
+<div id="description">
+    <p>The <code>Headless Editor</code> provides a lightweight and flexible editing experience with commonly used text and block formatting options.</p>
+    <p>Key features demonstrated in this sample:</p>
+    <ul>
+        <li>Text formatting with <code>Bold</code>, <code>Italic</code>, <code>Underline</code>, <code>Strikethrough</code>, and <code>Code</code>.</li>
+        <li>Block formatting through the <code>Format</code> menu.</li>
+        <li>Insertion of <code>Horizontal Rules</code> and <code>Block Quotes</code>.</li>
+        <li>Support for <code>Bullet Lists</code> and <code>Numbered Lists</code>.</li>
+    </ul>
+</div>

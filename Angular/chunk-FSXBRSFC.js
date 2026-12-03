@@ -1,0 +1,1 @@
+import{a,b}from"./chunk-A6IW43E6.js";import"./chunk-SX3GKH3M.js";import"./chunk-KIPWUXBN.js";import"./chunk-SVOXAGVK.js";import"./chunk-AI3U7Y3C.js";export{b as BlockEditorSampleModule,a as blockEditorAppRoutes};
